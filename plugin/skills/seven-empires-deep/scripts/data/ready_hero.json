@@ -1,0 +1,98 @@
+{
+ "hero": {
+  "name": "Mara",
+  "level": 1,
+  "xp": 0,
+  "species": "Human",
+  "class": "Fighter",
+  "background": "Soldier",
+  "str": 17,
+  "dex": 13,
+  "con": 15,
+  "int": 8,
+  "wis": 12,
+  "cha": 10,
+  "prof": 2,
+  "hp": 12,
+  "hp max": 12,
+  "ac": 17,
+  "speed": 30,
+  "gold": 18,
+  "gear": [
+   "Chain Mail (Disadvantage on Stealth checks)",
+   "Greatsword",
+   "Flail",
+   "8 Javelins",
+   "Dungeoneer’s Pack",
+   "Spear",
+   "Shortbow",
+   "20 Arrows",
+   "Quiver",
+   "Gaming Set (dice)",
+   "Healer’s Kit",
+   "Traveler’s Clothes"
+  ],
+  "actions": [
+   "Greatsword: +5 to hit, 2d6+3 slashing, two-handed. On a miss, 3 slashing anyway (Graze)",
+   "Javelin: +5 to hit, 1d6+3 piercing, in hand or thrown 30/120 feet. A hit that deals damage can cut the target's Speed by 10 feet until the start of the hero's next turn (Slow)",
+   "Second Wind: as a Bonus Action, regain 1d10+1 hit points. Twice, with one use back after a Short Rest and both after a Long Rest"
+  ],
+  "features": [
+   "Resourceful (Human): Heroic Inspiration after each Long Rest",
+   "Skillful (Human): Insight",
+   "Versatile (Human): the Skilled feat, for Investigation, Medicine and Persuasion",
+   "Fighting Style (Fighter): the Defense feat, +1 to Armor Class while wearing Light, Medium or Heavy armor",
+   "Second Wind (Fighter): see actions",
+   "Weapon Mastery (Fighter): Greatsword (Graze), Javelin (Slow), Flail (Sap)",
+   "Fighter training: Strength and Constitution saves, Perception and Survival, all armor, shields and weapons",
+   "Savage Attacker (Soldier): once a turn, roll a weapon's damage dice twice and use either",
+   "Soldier training: Athletics and Intimidation, dice games"
+  ],
+  "quick": [
+   {
+    "what": "Greatsword",
+    "costs": "your action",
+    "does": "+5 to hit, 2d6+3 damage. On a miss it still does 3."
+   },
+   {
+    "what": "Javelin (8)",
+    "costs": "your action",
+    "does": "+5 to hit, 1d6+3 damage, up close or thrown 30 feet (120 at a disadvantage). A hit can slow the target by 10 feet."
+   },
+   {
+    "what": "Second Wind (2 uses)",
+    "costs": "your bonus action; one use back after a short rest, both after a long rest",
+    "does": "You get back 1d10+1 hit points."
+   },
+   {
+    "what": "Savage Attacker",
+    "costs": "free, once a turn",
+    "does": "Roll a weapon’s damage twice and keep the better."
+   },
+   {
+    "what": "Heroic Inspiration",
+    "costs": "free; back after a long rest",
+    "does": "Roll one of your dice again and keep the new roll."
+   },
+   {
+    "what": "Healer’s Kit",
+    "costs": "your action",
+    "does": "Steadies someone who is down, so they do not die."
+   }
+  ]
+ },
+ "check": {
+  "base": {
+   "str": 15,
+   "dex": 13,
+   "con": 14,
+   "int": 8,
+   "wis": 12,
+   "cha": 10
+  },
+  "bonus": {
+   "str": 2,
+   "con": 1
+  }
+ }
+}

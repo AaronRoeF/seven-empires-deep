@@ -1,0 +1,279 @@
+# Wizard
+
+**Core Wizard Traits**
+
+- **Primary Ability**: Intelligence
+- **Hit Point Die**: D6 per Wizard level
+- **Saving Throw Proficiencies**: Intelligence and Wisdom
+- **Skill Proficiencies**: Choose 2: Arcana, History, Insight, Investigation, Medicine, Nature, or Religion
+- **Weapon Proficiencies**: Simple weapons
+- **Armor Training**: None
+- **Starting Equipment**: Choose A or B: (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar’s Pack, and 5 GP; or (B) 55 GP
+
+## Becoming a Wizard …
+
+### As a Level 1 Character
+
+- Gain all the traits in the Core Wizard Traits table.
+- Gain the Wizard’s level 1 features, which are listed in the Wizard Features table.
+
+## Wizard Class Features
+
+As a Wizard, you gain the following class features when you reach the specified Wizard levels. These features are listed in the Wizard Features table.
+
+### Level 1: Spellcasting
+
+As a student of arcane magic, you have learned to cast spells. See “Spells” for the rules on spellcasting. The information below details how you use those rules with Wizard spells, which appear in the Wizard spell list later in the class’s description.
+
+***Cantrips.*** You know three Wizard cantrips of your choice. *Light*, *Mage Hand*, and *Ray of Frost* are recommended. Whenever you finish a Long Rest, you can replace one of your cantrips from this feature with another Wizard cantrip of your choice.
+
+**Wizard Features**
+
+| Level | Proficiency Bonus | Class Features | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
+|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Ritual Adept, Arcane Recovery | 3 | 4 | 2 | — | — |
+| 2 | +2 | Scholar | 3 | 5 | 3 | — | — |
+| 3 | +2 | Wizard Subclass | 3 | 6 | 4 | 2 | — |
+| 4 | +2 | Ability Score Improvement | 4 | 7 | 4 | 3 | — |
+| 5 | +3 | Memorize Spell | 4 | 9 | 4 | 3 | 2 |
+
+When you reach Wizard levels 4 and 10, you learn another Wizard cantrip of your choice, as shown in the Cantrips column of the Wizard Features table.
+
+***Spellbook.*** Your wizardly apprenticeship culminated in the creation of a unique book: your spellbook. It is a Tiny object that weighs 3 pounds, contains 100 pages, and can be read only by you or someone casting *Identify*. You determine the book’s appearance and materials, such as a gilt-edged tome or a collection of vellum bound with twine.
+
+The book contains the level 1+ spells you know. It starts with six level 1 Wizard spells of your choice. *Detect Magic*, *Feather Fall*, *Mage Armor*, *Magic Missile*, *Sleep*, and *Thunderwave* are recommended.
+
+Whenever you gain a Wizard level after 1, add two Wizard spells of your choice to your spellbook. Each of these spells must be of a level for which you have spell slots, as shown in the Wizard Features table. The spells are the culmination of arcane research you do regularly.
+
+***Spell Slots.*** The Wizard Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.
+
+***Prepared Spells of Level 1+.*** You prepare the list of level 1+ spells that are available for you to cast with this feature. To do so, choose four spells from your spellbook. The chosen spells must be of a level for which you have spell slots.
+
+The number of spells on your list increases as you gain Wizard levels, as shown in the Prepared Spells column of the Wizard Features table. Whenever that number increases, choose additional Wizard spells until the number of spells on your list matches the number in the table. The chosen spells must be of a level for which you have spell slots. For example, if you’re a level 3 Wizard, your list of prepared spells can include six spells of levels 1 and 2 in any combination, chosen from your spellbook.
+
+If another Wizard feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Wizard spells for you.
+
+***Changing Your Prepared Spells.*** Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells there with spells from your spellbook.
+
+***Spellcasting Ability.*** Intelligence is your spellcasting ability for your Wizard spells.
+
+***Spellcasting Focus.*** You can use an Arcane Focus or your spellbook as a Spellcasting Focus for your Wizard spells.
+
+### Level 1: Ritual Adept
+
+You can cast any spell as a Ritual if that spell has the Ritual tag and the spell is in your spellbook. You needn’t have the spell prepared, but you must read from the book to cast a spell in this way.
+
+### Level 1: Arcane Recovery
+
+You can regain some of your magical energy by studying your spellbook. When you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level equal to no more than half your Wizard level (round up), and none of the slots can be level 6 or higher. For example, if you’re a level 4 Wizard, you can recover up to two levels’ worth of spell slots, regaining either one level 2 spell slot or two level 1 spell slots.
+
+Once you use this feature, you can’t do so again until you finish a Long Rest.
+
+### Level 2: Scholar
+
+While studying magic, you also specialized in another field of study. Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.
+
+### Level 3: Wizard Subclass
+
+You gain a Wizard subclass of your choice. The Evoker subclass is detailed after this class’s description. A subclass is a specialization that grants you features at certain Wizard levels. For the rest of your career, you gain each of your subclass’s features that are of your Wizard level or lower.
+
+**Expanding and Replacing a Spellbook**
+
+The spells you add to your spellbook as you gain levels reflect your ongoing magical research, but you might find other spells during your adventures that you can add to the book. You could discover a Wizard spell on a *Spell Scroll*, for example, and then copy it into your spellbook.
+
+***Copying a Spell into the Book.*** When you find a level 1+ Wizard spell, you can copy it into your spellbook if it’s of a level you can prepare and if you have time to copy it. For each level of the spell, the transcription takes 2 hours and costs 50 GP. Afterward you can prepare the spell like the other spells in your spellbook.
+
+***Copying the Book.*** You can copy a spell from your spellbook into another book. This is like copying a new spell into your spellbook but faster, since you already know how to cast the spell. You need spend only 1 hour and 10 GP for each level of the copied spell.
+
+If you lose your spellbook, you can use the same procedure to transcribe the Wizard spells that you have prepared into a new spellbook. Filling out the remainder of the new book requires you to find new spells to do so. For this reason, many wizards keep a backup spellbook.
+
+### Level 4: Ability Score Improvement
+
+You gain the Ability Score Improvement feat (see “Feats”) or another feat of your choice for which you qualify. You gain this feature again at Wizard levels 8, 12, and 16.
+
+### Level 5: Memorize Spell
+
+Whenever you finish a Short Rest, you can study your spellbook and replace one of the level 1+ Wizard spells you have prepared for your Spellcasting feature with another level 1+ spell from the book.
+
+## Wizard Spell List
+
+This section presents the Wizard spell list. The spells are organized by spell level and then alphabetized, and each spell’s school of magic is listed. In the Special column, *C* means the spell requires Concentration, *R* means it’s a Ritual, and *M* means it requires a specific Material component.
+
+**Cantrips (Level 0 Wizard Spells)**
+
+| Spell | School | Special |
+|---|---|---|
+| Acid Splash | Evocation | — |
+| Chill Touch | Necromancy | — |
+| Dancing Lights | Illusion | C |
+| Elementalism | Transmutation | — |
+| Fire Bolt | Evocation | — |
+| Light | Evocation | — |
+| Mage Hand | Conjuration | — |
+| Mending | Transmutation | — |
+| Message | Transmutation | — |
+| Minor Illusion | Illusion | — |
+| Poison Spray | Necromancy | — |
+| Prestidigitation | Transmutation | — |
+| Ray of Frost | Evocation | — |
+| Shocking Grasp | Evocation | — |
+| True Strike | Divination | — |
+
+**Level 1 Wizard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Alarm | Abjuration | R |
+| Burning Hands | Evocation | — |
+| Charm Person | Enchantment | — |
+| Chromatic Orb | Evocation | M |
+| Color Spray | Illusion | — |
+| Comprehend Languages | Divination | R |
+| Detect Magic | Divination | C, R |
+| Disguise Self | Illusion | — |
+| Expeditious Retreat | Transmutation | C |
+| False Life | Necromancy | – |
+| Feather Fall | Transmutation | — |
+| Find Familiar | Conjuration | R, M |
+| Floating Disk | Conjuration | R |
+| Fog Cloud | Conjuration | C |
+| Grease | Conjuration | — |
+| Hideous Laughter | Enchantment | C |
+| Ice Knife | Conjuration | — |
+| Identify | Divination | R, M |
+| Illusory Script | Illusion | R, M |
+| Jump | Transmutation | — |
+| Longstrider | Transmutation | — |
+| Mage Armor | Abjuration | — |
+| Magic Missile | Evocation | — |
+| Protection from Evil and Good | Abjuration | C, M |
+| Ray of Sickness | Necromancy | — |
+| Shield | Abjuration | — |
+| Silent Image | Illusion | C |
+| Sleep | Enchantment | C |
+| Thunderwave | Evocation | — |
+| Unseen Servant | Conjuration | R |
+
+**Level 2 Wizard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Acid Arrow | Evocation | — |
+| Alter Self | Transmutation | C |
+| Arcane Lock | Abjuration | M |
+| Arcanist’s Magic Aura | Illusion | — |
+| Augury | Divination | R, M |
+| Blindness/Deafness | Transmutation | — |
+| Blur | Illusion | C |
+| Continual Flame | Evocation | M |
+| Darkness | Evocation | C |
+| Darkvision | Transmutation | — |
+| Detect Thoughts | Divination | C |
+| Dragon’s Breath | Transmutation | C |
+| Enhance Ability | Transmutation | C |
+| Enlarge/Reduce | Transmutation | C |
+| Flaming Sphere | Evocation | C |
+| Gentle Repose | Necromancy | R, M |
+| Gust of Wind | Evocation | C |
+| Hold Person | Enchantment | C |
+| Invisibility | Illusion | C |
+| Knock | Transmutation | — |
+| Levitate | Transmutation | C |
+| Locate Object | Divination | C |
+| Magic Mouth | Illusion | R, M |
+| Magic Weapon | Transmutation | — |
+| Mind Spike | Divination | C |
+| Mirror Image | Illusion | — |
+| Misty Step | Conjuration | — |
+| Ray of Enfeeblement | Necromancy | C |
+| Rope Trick | Transmutation | — |
+| Scorching Ray | Evocation | — |
+| See Invisibility | Divination | — |
+| Shatter | Evocation | — |
+| Spider Climb | Transmutation | C |
+| Suggestion | Enchantment | C |
+| Web | Conjuration | C |
+
+**Level 3 Wizard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Animate Dead | Necromancy | — |
+| Bestow Curse | Necromancy | C |
+| Blink | Transmutation | — |
+| Clairvoyance | Divination | C, M |
+| Counterspell | Abjuration | — |
+| Dispel Magic | Abjuration | — |
+| Fear | Illusion | C |
+| Fireball | Evocation | — |
+| Fly | Transmutation | C |
+| Gaseous Form | Transmutation | C |
+| Glyph of Warding | Abjuration | M |
+| Haste | Transmutation | C |
+| Hypnotic Pattern | Illusion | C |
+| Lightning Bolt | Evocation | — |
+| Magic Circle | Abjuration | M |
+| Major Image | Illusion | C |
+| Nondetection | Abjuration | M |
+| Phantom Steed | Illusion | R |
+| Protection from Energy | Abjuration | C |
+| Remove Curse | Abjuration | — |
+| Sending | Divination | — |
+| Sleet Storm | Conjuration | C |
+| Slow | Transmutation | C |
+| Speak with Dead | Necromancy | — |
+| Stinking Cloud | Conjuration | C |
+| Tiny Hut | Evocation | R |
+| Tongues | Divination | — |
+| Vampiric Touch | Necromancy | C |
+| Water Breathing | Transmutation | R |
+
+## Wizard Subclass: Evoker
+
+*Create Explosive Elemental Effects*
+
+Your studies focus on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some Evokers find employment in military forces, serving as artillery to blast armies from afar. Others use their power to protect others, while some seek their own gain.
+
+### Level 3: Evocation Savant
+
+Choose two Wizard spells from the Evocation school, each of which must be no higher than level 2, and add them to your spellbook for free.
+
+In addition, whenever you gain access to a new level of spell slots in this class, you can add one Wizard spell from the Evocation school to your spellbook for free. The chosen spell must be of a level for which you have spell slots.
+
+### Level 3: Potent Cantrip
+
+Your damaging cantrips affect even creatures that avoid the brunt of the effect. When you cast a cantrip at a creature and you miss with the attack roll or the target succeeds on a saving throw against the cantrip, the target takes half the cantrip’s damage (if any) but suffers no additional effect from the cantrip.
+
+---
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Changes were made to the text: it was shortened, reorganised, and some proper names were replaced.
+
+Disclaimer of Warranties and Limitation of Liability (Creative Commons Attribution 4.0 International, Section 5):
+
+a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+   EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+   AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+   ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+   IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+   WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+   ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+   KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+   ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+   TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+   NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+   INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+   COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+   USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+   ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+   DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+   IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+c. The disclaimer of warranties and limitation of liability provided
+   above shall be interpreted in a manner that, to the extent
+   possible, most closely approximates an absolute disclaimer and
+   waiver of all liability.

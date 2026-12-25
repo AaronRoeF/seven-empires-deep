@@ -1,0 +1,968 @@
+# Monsters, challenge rating 5 and lower: Giant Shark to Guard Captain
+
+## Giant Shark
+
+*Huge Beast, Unaligned*
+
+**AC** 13 **Initiative** +3 (13)
+
+**HP** 92 (8d12 + 40)
+
+**Speed** 5 ft., Swim 60 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 23 | +6 | +6 |
+| Dex | 11 | +0 | +0 |
+| Con | 21 | +5 | +5 |
+| Int | 1 | −5 | −5 |
+| Wis | 10 | +0 | +0 |
+| Cha | 5 | −3 | −3 |
+
+**Skills** Perception +3
+
+**Senses** Blindsight 60 ft.; Passive Perception 13
+
+**Languages** None
+
+**CR** 5 (XP 1,800; PB +3)
+
+**Traits**
+
+***Water Breathing.*** The shark can breathe only underwater.
+
+**Actions**
+
+***Multiattack.*** The shark makes two Bite attacks.
+
+***Bite.*** *Melee Attack Roll:* +9 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. *Hit:* 22 (3d10 + 6) Piercing damage.
+
+## Giant Spider
+
+*Large Beast, Unaligned*
+
+**AC** 14 **Initiative** +3 (13)
+
+**HP** 26 (4d10 + 4)
+
+**Speed** 30 ft., Climb 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 14 | +2 | +2 |
+| Dex | 16 | +3 | +3 |
+| Con | 12 | +1 | +1 |
+| Int | 2 | −4 | −4 |
+| Wis | 11 | +0 | +0 |
+| Cha | 4 | −3 | −3 |
+
+**Skills** Perception +4, Stealth +7
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** None
+
+**CR** 1 (XP 200; PB +2)
+
+**Traits**
+
+***Spider Climb.*** The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check.
+
+***Web Walker.*** The spider ignores movement restrictions caused by webs, and it knows the location of any other creature in contact with the same web.
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage plus 7 (2d6) Poison damage.
+
+***Web (Recharge 5–6).*** *Dexterity Saving Throw:* DC 13, one creature the spider can see within 60 feet. *Failure:* The target has the Restrained condition until the web is destroyed (AC 10; HP 5; Vulnerability to Fire damage; Immunity to Poison and Psychic damage).
+
+## Giant Toad
+
+*Large Beast, Unaligned*
+
+**AC** 11 **Initiative** +1 (11)
+
+**HP** 39 (6d10 + 6)
+
+**Speed** 30 ft., Swim 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 15 | +2 | +2 |
+| Dex | 13 | +1 | +1 |
+| Con | 13 | +1 | +1 |
+| Int | 2 | −4 | −4 |
+| Wis | 10 | +0 | +0 |
+| Cha | 3 | −4 | −4 |
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** None
+
+**CR** 1 (XP 200; PB +2)
+
+**Traits**
+
+***Amphibious.*** The toad can breathe air and water.
+
+***Standing Leap.*** The toad’s Long Jump is up to 20 feet and its High Jump is up to 10 feet with or without a running start.
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage plus 5 (2d4) Poison damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12).
+
+***Swallow.*** The toad swallows a Medium or smaller target it is grappling. While swallowed, the target isn’t Grappled but has the Blinded and Restrained conditions, and it has Total Cover against attacks and other effects outside the toad. In addition, the target takes 10 (3d6) Acid damage at the end of each of the toad’s turns. The toad can have only one target swallowed at a time, and it can’t use Bite while it has a swallowed target. If the toad dies, a swallowed creature is no longer Restrained and can escape from the corpse using 5 feet of movement, exiting with the Prone condition.
+
+## Giant Venomous Snake
+
+*Medium Beast, Unaligned*
+
+**AC** 14 **Initiative** +4 (14)
+
+**HP** 11 (2d8 + 2)
+
+**Speed** 40 ft., Swim 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 10 | +0 | +0 |
+| Dex | 18 | +4 | +4 |
+| Con | 13 | +1 | +1 |
+| Int | 2 | −4 | −4 |
+| Wis | 10 | +0 | +0 |
+| Cha | 3 | −4 | −4 |
+
+**Skills** Perception +2
+
+**Senses** Blindsight 10 ft.; Passive Perception 12
+
+**Languages** None
+
+**CR** 1/4 (XP 50; PB +2)
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 6 (1d4 + 4) Piercing damage plus 4 (1d8) Poison damage.
+
+## Giant Vulture
+
+*Large Monstrosity, Neutral Evil*
+
+**AC** 10 **Initiative** +0 (10)
+
+**HP** 25 (3d10 + 9)
+
+**Speed** 10 ft., Fly 60 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 15 | +2 | +2 |
+| Dex | 10 | +0 | +0 |
+| Con | 16 | +3 | +3 |
+| Int | 6 | −2 | −2 |
+| Wis | 12 | +1 | +1 |
+| Cha | 7 | −2 | −2 |
+
+**Skills** Perception +3
+
+**Resistances** Necrotic
+
+**Senses** Darkvision 60 ft.; Passive Perception 13
+
+**Languages** Understands Common but can’t speak
+
+**CR** 1 (XP 200; PB +2)
+
+**Traits**
+
+***Pack Tactics.*** The vulture has Advantage on an attack roll against a creature if at least one of the vulture’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.
+
+**Actions**
+
+***Gouge.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 9 (2d6 + 2) Piercing damage, and the target has the Poisoned condition until the end of its next turn.
+
+## Giant Wasp
+
+*Medium Beast, Unaligned*
+
+**AC** 13 **Initiative** +2 (12)
+
+**HP** 22 (5d8)
+
+**Speed** 10 ft., Fly 50 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 10 | +0 | +0 |
+| Dex | 14 | +2 | +2 |
+| Con | 10 | +0 | +0 |
+| Int | 1 | −5 | −5 |
+| Wis | 10 | +0 | +0 |
+| Cha | 3 | −4 | −4 |
+
+**Senses** Passive Perception 10
+
+**Languages** None
+
+**CR** 1/2 (XP 100; PB +2)
+
+**Traits**
+
+***Flyby.*** The wasp doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach.
+
+**Actions**
+
+***Sting.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage plus 5 (2d4) Poison damage.
+
+## Giant Weasel
+
+*Medium Beast, Unaligned*
+
+**AC** 13 **Initiative** +3 (13)
+
+**HP** 9 (2d8)
+
+**Speed** 40 ft., Climb 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 11 | +0 | +0 |
+| Dex | 17 | +3 | +3 |
+| Con | 10 | +0 | +0 |
+| Int | 4 | −3 | −3 |
+| Wis | 12 | +1 | +1 |
+| Cha | 5 | −3 | −3 |
+
+**Skills** Acrobatics +5, Perception +3, Stealth +5
+
+**Senses** Darkvision 60 ft.; Passive Perception 13
+
+**Languages** None
+
+**CR** 1/8 (XP 25; PB +2)
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage.
+
+## Giant Wolf Spider
+
+*Medium Beast, Unaligned*
+
+**AC** 13 **Initiative** +3 (13)
+
+**HP** 11 (2d8 + 2)
+
+**Speed** 40 ft., Climb 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 12 | +1 | +1 |
+| Dex | 16 | +3 | +3 |
+| Con | 13 | +1 | +1 |
+| Int | 3 | −4 | −4 |
+| Wis | 12 | +1 | +1 |
+| Cha | 4 | −3 | −3 |
+
+**Skills** Perception +3, Stealth +7
+
+**Senses** Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 13
+
+**Languages** None
+
+**CR** 1/4 (XP 50; PB +2)
+
+**Traits**
+
+***Spider Climb.*** The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check.
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 5 (2d4) Poison damage.
+
+## Gibbering Mouther
+
+*Medium Aberration, Chaotic Neutral*
+
+**AC** 9 **Initiative** −1 (9)
+
+**HP** 52 (7d8 + 21)
+
+**Speed** 20 ft., Swim 20 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 10 | +0 | +0 |
+| Dex | 8 | −1 | −1 |
+| Con | 16 | +3 | +3 |
+| Int | 3 | −4 | −4 |
+| Wis | 10 | +0 | +0 |
+| Cha | 6 | −2 | −2 |
+
+**Immunities** Prone
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** None
+
+**CR** 2 (XP 450; PB +2)
+
+**Traits**
+
+***Aberrant Ground.*** The ground in a 10-foot Emanation originating from the mouther is Difficult Terrain.
+
+***Gibbering.*** The mouther babbles incoherently while it doesn’t have the Incapacitated condition. *Wisdom Saving Throw:* DC 10, any creature that starts its turn within 20 feet of the mouther while it is babbling. *Failure:* The target rolls 1d8 to determine what it does during the current turn:
+
+**1–4.** The target does nothing.
+
+**5–6.** The target takes no action or Bonus Action and uses all its movement to move in a random direction.
+
+**7–8.** The target makes a melee attack against a randomly determined creature within its reach or does nothing if it can’t make such an attack.
+
+**Actions**
+
+***Bite.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 7 (2d6) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition. The target dies if it is reduced to 0 Hit Points by this attack. Its body is then absorbed into the mouther, leaving only equipment behind.
+
+***Blinding Spittle (Recharge 5–6).*** *Dexterity Saving Throw:* DC 10, each creature in a 10-foot-radius Sphere centered on a point within 30 feet. *Failure:* 7 (2d6) Radiant damage, and the target has the Blinded condition until the end of the mouther’s next turn.
+
+## Gladiator
+
+*Medium or Small Humanoid, Neutral*
+
+**AC** 16 **Initiative** +5 (15)
+
+**HP** 112 (15d8 + 45)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +7 |
+| Dex | 15 | +2 | +5 |
+| Con | 16 | +3 | +6 |
+| Int | 10 | +0 | +0 |
+| Wis | 12 | +1 | +4 |
+| Cha | 15 | +2 | +2 |
+
+**Skills** Athletics +10, Performance +5
+
+**Gear** Shield, Spears (3), Studded Leather Armor
+
+**Senses** Passive Perception 11
+
+**Languages** Common
+
+**CR** 5 (XP 1,800; PB +3)
+
+**Actions**
+
+***Multiattack.*** The gladiator makes three Spear attacks. It can replace one attack with a use of Shield Bash.
+
+***Spear.*** *Melee or Ranged Attack Roll:* +7, reach 5 ft. or range 20/60 ft. *Hit:* 11 (2d6 + 4) Piercing damage.
+
+***Shield Bash.*** *Strength Saving Throw:* DC 15, one creature within 5 feet that the gladiator can see. *Failure:* 9 (2d4 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.
+
+**Reactions**
+
+***Parry.*** *Trigger:* The gladiator is hit by a melee attack roll while holding a weapon. *Response:* The gladiator adds 3 to its AC against that attack, possibly causing it to miss.
+
+## Gnoll Warrior
+
+*Medium Fiend, Chaotic Evil*
+
+**AC** 15 **Initiative** +1 (11)
+
+**HP** 27 (6d8)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 14 | +2 | +2 |
+| Dex | 12 | +1 | +1 |
+| Con | 11 | +0 | +0 |
+| Int | 6 | −2 | −2 |
+| Wis | 10 | +0 | +0 |
+| Cha | 7 | −2 | −2 |
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Gnoll
+
+**CR** 1/2 (XP 100; PB +2)
+
+**Actions**
+
+***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
+
+***Bone Bow.*** *Ranged Attack Roll:* +3, range 150/600 ft. *Hit:* 6 (1d10 + 1) Piercing damage.
+
+**Bonus Actions**
+
+***Rampage (1/Day).*** Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack.
+
+## Goat
+
+*Medium Beast, Unaligned*
+
+**AC** 10 **Initiative** +0 (10)
+
+**HP** 4 (1d8)
+
+**Speed** 40 ft., Climb 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 11 | +0 | +2 |
+| Dex | 10 | +0 | +0 |
+| Con | 11 | +0 | +0 |
+| Int | 2 | −4 | −4 |
+| Wis | 10 | +0 | +0 |
+| Cha | 5 | −3 | −3 |
+
+**Skills** Perception +2
+
+**Senses** Darkvision 60 ft.; Passive Perception 12
+
+**Languages** None
+
+**CR** 0 (XP 10; PB +2)
+
+**Actions**
+
+***Ram.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 1 Bludgeoning damage, or 2 (1d4) Bludgeoning damage if the goat moved 20+ feet straight toward the target immediately before the hit.
+
+## Goblin Boss
+
+*Small Fey (Goblinoid), Chaotic Neutral*
+
+**AC** 17 **Initiative** +2 (12)
+
+**HP** 21 (6d6)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 10 | +0 | +0 |
+| Dex | 15 | +2 | +2 |
+| Con | 10 | +0 | +0 |
+| Int | 10 | +0 | +0 |
+| Wis | 8 | −1 | −1 |
+| Cha | 10 | +0 | +0 |
+
+**Skills** Stealth +6
+
+**Gear** Chain Shirt, Scimitar, Shield, Shortbow
+
+**Senses** Darkvision 60 ft.; Passive Perception 9
+
+**Languages** Common, Goblin
+
+**CR** 1 (XP 200; PB +2)
+
+**Actions**
+
+***Multiattack.*** The goblin makes two attacks, using Scimitar or Shortbow in any combination.
+
+***Scimitar.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had Advantage.
+
+***Shortbow.*** *Ranged Attack Roll:* +4, range 80/320 ft. *Hit:* 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage.
+
+**Bonus Actions**
+
+***Nimble Escape.*** The goblin takes the Disengage or Hide action.
+
+**Reactions**
+
+***Redirect Attack.*** *Trigger:* A creature the goblin can see makes an attack roll against it. *Response:* The goblin chooses a Small or Medium ally within 5 feet of itself. The goblin and that ally swap places, and the ally becomes the target of the attack instead.
+
+## Goblin Minion
+
+*Small Fey (Goblinoid), Chaotic Neutral*
+
+**AC** 12 **Initiative** +2 (12)
+
+**HP** 7 (2d6)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 8 | −1 | −1 |
+| Dex | 15 | +2 | +2 |
+| Con | 10 | +0 | +0 |
+| Int | 10 | +0 | +0 |
+| Wis | 8 | −1 | −1 |
+| Cha | 8 | −1 | −1 |
+
+**Skills** Stealth +6
+
+**Gear** Daggers (3)
+
+**Senses** Darkvision 60 ft.; Passive Perception 9
+
+**Languages** Common, Goblin
+
+**CR** 1/8 (XP 25; PB +2)
+
+**Actions**
+
+***Dagger.*** *Melee or Ranged Attack Roll:* +4, reach 5 ft. or range 20/60 ft. *Hit:* 4 (1d4 + 2) Piercing damage.
+
+**Bonus Actions**
+
+***Nimble Escape.*** The goblin takes the Disengage or Hide action.
+
+## Goblin Warrior
+
+*Small Fey (Goblinoid), Chaotic Neutral*
+
+**AC** 15 **Initiative** +2 (12)
+
+**HP** 10 (3d6)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 8 | −1 | −1 |
+| Dex | 15 | +2 | +2 |
+| Con | 10 | +0 | +0 |
+| Int | 10 | +0 | +0 |
+| Wis | 8 | −1 | −1 |
+| Cha | 8 | −1 | −1 |
+
+**Skills** Stealth +6
+
+**Gear** Leather Armor, Scimitar, Shield, Shortbow
+
+**Senses** Darkvision 60 ft.; Passive Perception 9
+
+**Languages** Common, Goblin
+
+**CR** 1/4 (XP 50; PB +2)
+
+**Actions**
+
+***Scimitar.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had Advantage.
+
+***Shortbow.*** *Ranged Attack Roll:* +4, range 80/320 ft. *Hit:* 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage.
+
+**Bonus Actions**
+
+***Nimble Escape.*** The goblin takes the Disengage or Hide action.
+
+## Gold Dragon Wyrmling
+
+*Medium Dragon (Metallic), Lawful Good*
+
+**AC** 17 **Initiative** +4 (14)
+
+**HP** 60 (8d8 + 24)
+
+**Speed** 30 ft., Fly 60 ft., Swim 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 19 | +4 | +4 |
+| Dex | 14 | +2 | +4 |
+| Con | 17 | +3 | +3 |
+| Int | 14 | +2 | +2 |
+| Wis | 11 | +0 | +2 |
+| Cha | 16 | +3 | +3 |
+
+**Skills** Perception +4, Stealth +4
+
+**Immunities** Fire
+
+**Senses** Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Draconic
+
+**CR** 3 (700 XP; PB +2)
+
+**Traits**
+
+***Amphibious.*** The dragon can breathe air and water.
+
+**Actions**
+
+***Multiattack.*** The dragon makes two Rend attacks.
+
+***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (1d10 + 4) Slashing damage.
+
+***Fire Breath (Recharge 5–6)***. *Dexterity Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage.
+
+***Weakening Breath.*** *Strength Saving Throw:* DC 13, each creature that isn’t currently affected by this breath in a 15-foot Cone. *Failure:* The target has Disadvantage on Strength-based D20 Tests and subtracts 2 (1d4) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
+
+## Gorgon
+
+*Large Construct, Unaligned*
+
+**AC** 19 **Initiative** +0 (10)
+
+**HP** 114 (12d10 + 48)
+
+**Speed** 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 20 | +5 | +5 |
+| Dex | 11 | +0 | +0 |
+| Con | 18 | +4 | +4 |
+| Int | 2 | −4 | −4 |
+| Wis | 12 | +1 | +1 |
+| Cha | 7 | −2 | −2 |
+
+**Skills** Perception +7
+
+**Immunities** Exhaustion, Petrified
+
+**Senses** Darkvision 60 ft.; Passive Perception 17
+
+**Languages** None
+
+**CR** 5 (XP 1,800; PB +3)
+
+**Actions**
+
+***Gore.*** *Melee Attack Roll:* +8, reach 5 ft. *Hit:* 18 (2d12 + 5) Piercing damage. If the target is a Large or smaller creature and the gorgon moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition.
+
+***Petrifying Breath (Recharge 5–6).*** *Constitution Saving Throw:* DC 15, each creature in a 30-foot Cone. *First Failure:* The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. *Second Failure:* The target has the Petrified condition instead of the Restrained condition.
+
+**Bonus Actions**
+
+***Trample.*** *Dexterity Saving Throw:* DC 16, one creature within 5 feet that has the Prone condition. *Failure:* 16 (2d10 + 5) Bludgeoning damage. *Success:* Half damage.
+
+## Gray Ooze
+
+*Medium Ooze, Unaligned*
+
+**AC** 9 **Initiative** −2 (13)
+
+**HP** 22 (3d8 + 9)
+
+**Speed** 10 ft., Climb 10 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 12 | +1 | +1 |
+| Dex | 6 | −2 | −2 |
+| Con | 16 | +3 | +3 |
+| Int | 1 | −5 | −5 |
+| Wis | 6 | −2 | −2 |
+| Cha | 2 | −4 | −4 |
+
+**Skills** Stealth +2
+
+**Resistances** Acid, Cold, Fire
+
+**Immunities** Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained
+
+**Senses** Blindsight 60 ft.; Passive Perception 8
+
+**Languages** None
+
+**CR** 1/2 (XP 100; PB +2)
+
+**Traits**
+
+***Amorphous.*** The ooze can move through a space as narrow as 1 inch without expending extra movement to do so.
+
+***Corrosive Form.*** Nonmagical ammunition is destroyed immediately after hitting the ooze and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the ooze and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the *Mending* spell on the weapon.
+
+The ooze can eat through 2-inch-thick, nonmagical metal or wood in 1 round.
+
+**Actions**
+
+***Pseudopod.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 10 (2d8 + 1) Acid damage. Nonmagical armor worn by the target takes a −1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the *Mending* spell on the armor.
+
+## Green Dragon Wyrmling
+
+*Medium Dragon (Chromatic), Lawful Evil*
+
+**AC** 17 **Initiative** +3 (13)
+
+**HP** 38 (7d8 + 7)
+
+**Speed** 30 ft., Fly 60 ft., Swim 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 15 | +2 | +2 |
+| Dex | 12 | +1 | +3 |
+| Con | 13 | +1 | +1 |
+| Int | 14 | +2 | +2 |
+| Wis | 11 | +0 | +2 |
+| Cha | 13 | +1 | +1 |
+
+**Skills** Perception +4, Stealth +3
+
+**Immunities** Poison; Poisoned
+
+**Senses** Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Draconic
+
+**CR** 2 (XP 450; PB +2)
+
+**Traits**
+
+***Amphibious.*** The dragon can breathe air and water.
+
+**Actions**
+
+***Multiattack.*** The dragon makes two Rend attacks.
+
+***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage.
+
+***Poison Breath (Recharge 5–6).*** *Constitution Saving Throw:* DC 11, each creature in a 15-foot Cone. *Failure:* 21 (6d6) Poison damage. *Success:* Half damage.
+
+## Green Hag
+
+*Medium Fey, Neutral Evil*
+
+**AC** 17 **Initiative** +1 (11)
+
+**HP** 82 (11d8 + 33)
+
+**Speed** 30 ft., Swim 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +4 |
+| Dex | 12 | +1 | +1 |
+| Con | 16 | +3 | +3 |
+| Int | 13 | +1 | +1 |
+| Wis | 14 | +2 | +2 |
+| Cha | 14 | +2 | +2 |
+
+**Skills** Arcana +5, Deception +4, Perception +4, Stealth +3
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Common, Elvish, Sylvan
+
+**CR** 3 (XP 700; PB +2)
+
+**Traits**
+
+***Amphibious.*** The hag can breathe air and water.
+
+***Coven Magic.*** While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell’s normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): *Augury*, *Find Familiar*, *Identify*, *Locate Object*, *Scrying*, or *Unseen Servant*. The hag must finish a Long Rest before using this trait to cast that spell again.
+
+***Mimicry.*** The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations only with a successful DC 14 Wisdom (Insight) check.
+
+**Actions**
+
+***Multiattack.*** The hag makes two Claw attacks.
+
+***Claw.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 8 (1d8 + 4) Slashing damage plus 3 (1d6) Poison damage.
+
+***Spellcasting.*** The hag casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 12, +4 to hit with spell attacks):
+
+**At Will:** *Dancing Lights*, *Disguise Self* (24-hour duration), *Invisibility* (self only, and the hag leaves no tracks while Invisible), *Minor Illusion*, *Ray of Sickness* (level 3 version)
+
+## Grick
+
+*Medium Aberration, Unaligned*
+
+**AC** 14 **Initiative** +2 (12)
+
+**HP** 54 (12d8)
+
+**Speed** 30 ft., Climb 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 14 | +2 | +2 |
+| Dex | 14 | +2 | +2 |
+| Con | 11 | +0 | +0 |
+| Int | 3 | −4 | −4 |
+| Wis | 14 | +2 | +2 |
+| Cha | 5 | −3 | −3 |
+
+**Skills** Stealth +4
+
+**Senses** Darkvision 60 ft.; Passive Perception 12
+
+**Languages** None
+
+**CR** 2 (XP 450; PB +2)
+
+**Actions**
+
+***Multiattack.*** The grick makes one Beak attack and one Tentacles attack.
+
+***Beak.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 9 (2d6 + 2) Piercing damage.
+
+***Tentacles.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12) from all four tentacles.
+
+## Griffon
+
+*Large Monstrosity, Unaligned*
+
+**AC** 12 **Initiative** +2 (12)
+
+**HP** 59 (7d10 + 21)
+
+**Speed** 30 ft., Fly 80 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +4 |
+| Dex | 15 | +2 | +2 |
+| Con | 16 | +3 | +3 |
+| Int | 2 | −4 | −4 |
+| Wis | 13 | +1 | +1 |
+| Cha | 8 | −1 | −1 |
+
+**Skills** Perception +5
+
+**Senses** Darkvision 60 ft.; Passive Perception 15
+
+**Languages** None
+
+**CR** 2 (XP 450; PB +2)
+
+**Actions**
+
+***Multiattack.*** The griffon makes two Rend attacks.
+
+***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 8 (1d8 + 4) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 14) from both of the griffon’s front claws.
+
+## Grimlock
+
+*Medium Aberration, Neutral Evil*
+
+**AC** 11 **Initiative** +1 (11)
+
+**HP** 11 (2d8 + 2)
+
+**Speed** 30 ft., Climb 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 16 | +3 | +3 |
+| Dex | 12 | +1 | +1 |
+| Con | 12 | +1 | +1 |
+| Int | 9 | −1 | −1 |
+| Wis | 8 | −1 | −1 |
+| Cha | 6 | −2 | −2 |
+
+**Skills** Athletics +5, Perception +3, Stealth +5
+
+**Senses** Blindsight 30 ft.; Passive Perception 13
+
+**Languages** None
+
+**CR** 1/4 (XP 50; PB +2)
+
+**Actions**
+
+***Bone Cudgel.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage.
+
+## Guard
+
+*Medium or Small Humanoid, Neutral*
+
+**AC** 16 **Initiative** +1 (11)
+
+**HP** 11 (2d8 + 2)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 13 | +1 | +1 |
+| Dex | 12 | +1 | +1 |
+| Con | 12 | +1 | +1 |
+| Int | 10 | +0 | +0 |
+| Wis | 11 | +0 | +0 |
+| Cha | 10 | +0 | +0 |
+
+**Skills** Perception +2
+
+**Gear** Chain Shirt, Shield, Spear
+
+**Senses** Passive Perception 12
+
+**Languages** Common
+
+**CR** 1/8 (XP 25; PB +2)
+
+**Actions**
+
+***Spear.*** *Melee or Ranged Attack Roll:* +3, reach 5 ft. or range 20/60 ft. *Hit:* 4 (1d6 + 1) Piercing damage.
+
+## Guard Captain
+
+*Medium or Small Humanoid, Neutral*
+
+**AC** 18 **Initiative** +4 (14)
+
+**HP** 75 (10d8 + 30)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +4 |
+| Dex | 14 | +2 | +2 |
+| Con | 16 | +3 | +3 |
+| Int | 12 | +1 | +1 |
+| Wis | 14 | +2 | +2 |
+| Cha | 13 | +1 | +1 |
+
+**Skills** Athletics +6, Perception +4
+
+**Gear** Breastplate, Javelins (6), Longsword, Shield
+
+**Senses** Passive Perception 14
+
+**Languages** Common
+
+**CR** 4 (XP 1,100; PB +2)
+
+**Actions**
+
+***Multiattack.*** The guard makes two attacks, using Javelin or Longsword in any combination.
+
+***Javelin.*** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 14 (3d6 + 4) Piercing damage.
+
+***Longsword.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 15 (2d10 + 4) Slashing damage.
+
+---
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Changes were made to the text: it was shortened, reorganised, and some proper names were replaced.
+
+Disclaimer of Warranties and Limitation of Liability (Creative Commons Attribution 4.0 International, Section 5):
+
+a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+   EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+   AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+   ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+   IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+   WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+   ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+   KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+   ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+   TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+   NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+   INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+   COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+   USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+   ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+   DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+   IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+c. The disclaimer of warranties and limitation of liability provided
+   above shall be interpreted in a manner that, to the extent
+   possible, most closely approximates an absolute disclaimer and
+   waiver of all liability.

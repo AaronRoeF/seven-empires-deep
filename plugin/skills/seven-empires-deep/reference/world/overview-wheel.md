@@ -1,0 +1,86 @@
+# The world: the Wheel and the land between
+
+The game runs on a free, openly licensed rules text ("the open rules"). A **level** is a hero's experience, from 1 up; a **stat block** is a creature's numbers; a **hook** is a trouble that pulls a hero in; the **game master** is the AI running the game. Dates are years before play. An old or formal name is given once; after that the page uses the name people say. Cities keep their own names, and a local nickname is given once. Three tongues have world names that differ from the open rules': Elven (the open rules' Elvish), Dwarven (Dwarvish) and Orcish (Orc).
+
+## 1. The world in six lines
+
+- The country is called the Wheel. Eight free cities sit round it, rich, rival and arguing, joined by the Rim, a rutted ring road they built themselves.
+- Straight roads, the Spokes, run in from every city to the dead capital at the hub. Old Tavers still keeps the books. You can walk there any day. Walking back is what costs.
+- Seven empires have held this ground in twelve thousand years: builders nobody met, then elves, dwarves, orcs, binder-kings, dragons and, last, clerks. The clerks' empire, Orvalane, fell three centuries ago. Its roads, laws and debts did not.
+- Each city was built by one people and is still mostly theirs: a halfling ford town, a gnome lock city, an orc fair city, an elven wood-city, a human lamp city on the binders' old capital, a dwarven hold, a human bankers' town, a dragonborn citadel.
+- The gods, called the Guests, are real and meddlesome, but act only where invited. Nobody agrees why. So they recruit.
+- The Wheel is not the world: there is tundra north and south, an empire in the east that never fell, and a sea in the west. You start at a river ford with a sword, a few coins and a lot of advice.
+
+Episode 1 needs six names: Hopstone, the Fordmoot, Brother Hugh, Sister Ferry, the Sallows, Spanfall. It puts all six on stage in every game, whoever took the stones. The game opens in late spring, the week the thaw-water drops and the stones stand clear.
+
+## 2. The map and the cities
+
+```
+       ^  ^  ^   THE GREYBARS (mountains)   ^  ^  ^  ^  ^
+        Naelrith ========== Veskery ========== Bregdur
+        //      \              |              /      \\
+  THE  //        \       THE GOATBACKS       /        \\
+ NELWOOD          \         (hills)         /     SKIRLMOOR
+     //            \    . . . . . . . .    /         (moor)
+    //              \ .                 . /              \\
+ Zorghun ----------- .    OLD TAVERS     . ----------- Maroveth
+    \\               .   (the Stillmile) .               //
+ THE HOOFMARCH     /  .                 .  \            //
+  (grass) \\      /     . . . . . . . .     \          //
+           \\    /             |             \        //
+          Tinnick ~THE SALLOWS |              Ixarrath
+                \\ ~~(marsh)~~ |              //
+                  \\========= Hopstone ========//
+                               (start)
+
+ = // \\  the Rim      - / \ |  the Spokes      ~  river and marsh
+```
+
+Clockwise from the north: Veskery, Bregdur, Maroveth, Ixarrath, Hopstone, Tinnick, Zorghun, Naelrith. Eight cities, fixed; no ninth, ever. The river Tamble runs from Hopstone through the Sallows to Tinnick, too shallow and braided in the marsh for a laden barge. The name is older than Elven.
+
+**The Rim** (in law, the Rimroad). The free cities built it under the Stone Charter (§4); each keeps its own stretch, badly, and tolls it. Each toll post charges 1 silver for a walker, 2 for a pack animal or rider, 5 for a cart. Days on foot, clockwise from Hopstone: Tinnick 3 (2 by eel-punt downriver, if the Sallows let you), Zorghun 3, Naelrith 4, Veskery 3, Bregdur 3, Maroveth 4, Ixarrath 3, Hopstone 3.
+
+**The Spokes** (in law, the Verethar) are older and straighter, and nobody tolls them today. Any Spoke reaches the Stillmile's edge in four days. Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations; walking round the Stillmile from one Spoke to the next takes half a day. Hopstone's Spoke starts at the ford and runs north through the Wadings; it never touches the Sallows, which lie downriver toward Tinnick. Under Orvalane the Spokes were tolled by the mile, and in its last century toll-farmers set extra milestones short to stretch a toll. Those false milestones stand on Spokes and Rim alike, and somebody is painting new false distances on the Rim now; the true milestones are the first set.
+
+**On the road**, roll a six-sided die each day: on a 1, an encounter (a meeting that may become a fight) from the region's band, its list of likely creatures (§3); on a 6, a true Orvaline milestone, giving the exact distance home and one rumour. The Rim's eight stretches, clockwise from Hopstone, use the bands of the Sallows, the Hoofmarch, the Nelwood, the Goatbacks, the Goatbacks, Skirlmoor, Skirlmoor and the Wadings. A Spoke's four days use the band of the region it crosses: Hopstone's, the Wadings; Tinnick's, the Sallows; Zorghun's, the Hoofmarch; Naelrith's, the Nelwood; Veskery's and Bregdur's, the Goatbacks; Maroveth's and Ixarrath's, Skirlmoor. The crossing to the gate uses the Stillmile's own list.
+
+**Money.** One coin passes everywhere: the tavar, "a tavvy", struck to the old Orvaline weight (the gold piece of the open rules).
+
+The nine peoples of the open rules (dragonborn, dwarf, elf, gnome, goliath, halfling, human, orc, tiefling) are met in every city. But each city has a people who built it, and everyone else is there for a reason. Elves live six or seven centuries; dwarves and gnomes three or four; halflings about a century and a half; dragonborn, goliaths, humans, orcs and tieflings about eighty years. Nobody now living remembers an empire older than Orvalane.
+
+**Hopstone** (south; the start). A halfling ford town, and proud of being a town. The Tamble is crossed by the Forty-One: forty-one stepping stones, each kept by a halfling family that carves its mark on it, charges a copper to stand on it, and hands it to whichever child stays. Together the families are the Stoneholders. The stones sit a halfling's hop apart, so big folk take two at a stride and are charged for both. Houses are low and round-doored, dug into both banks, with bean rows on the roofs. Seven inns, each the first, each with a low door and a tall one.
+- *Who else, and why.* Humans run the carts and half the inns, from the one tall street. One dragonborn registrar from Ixarrath has spent six years asking to register the stones, bent double in every doorway.
+- *From outside the Wheel, tonight.* Something from far off is at the ford every market day (§9). This week: an amber bead from the northern tundra, a fly in it, which the Dry Stocking took for a night's bed. A Ghodhur horse-seller from the southern tundra, stuck on the far bank; his people use no coin, but he has one tavar from his last sale for whoever carries his saddle over. An oiled-silk umbrella for sale, dropped by a clerk of the eastern empire, with a receipt from Old Tavers rolled in the handle. A caravan bell in the Sallows at night, where no caravan goes. And a skipping rhyme from the north: "One tusk, two tusk, three tusk, four, the Grind is knocking at the door."
+- *Run by* the Fordmoot (a town meeting), eighty years arguing about a bridge. Half its seats are Stoneholders, ferrymen and innkeepers, whom a bridge would ruin. It meets in the Dry Stocking, whose public gallery charges admission. A model of one of its forty bridge designs has a cat living on it. The watch is three cousins and a dog.
+- *Life.* Eel pie, and ford-bread that keeps a week. Friends at the door hear "the bread's cut". Nobody at the ford says how many stones there used to be.
+- *Level 1 hook.* Someone steals a stepping stone a night. Each takes a family off the river, and the stones are Sister Ferry's biddings (a bidding is the token that invites a god; §6). A stone gone or cracked ends nothing: the welcome stands, but she cannot act on that stone until it is set back, or recut beside one of her priests. The water at the ford is the town's threshold; the Fordmoot holds it and has welcomed no god there.
+- *Level 5 hook.* The Fordmoot finally votes yes. Ferry families riot, Tinnick hires the hero to stop the bridge, and the Fordmoot has nothing to do with its afternoons.
+- *Why here.* The Stone Charter was signed on the stones and is read from them each spring; every faction keeps an office.
+
+**Tinnick** (south-west; a Gnomish name; bargefolk say "Stepwater"). *Built by* rock gnomes, who cut the canal and its seven locks. Workshops and water-clocks are at gnome height; towpaths are at human height, because the bargefolk are human: somebody has to pull. *Run by* the Risekeepers, the lockkeepers' council of the seven founding families, the Seven Winders (the Nackabrick). Every lock catch is a gnome clockwork that falls apart in eight hours, so the Winders rebuild them three times a day. A lock that misses a winding stays shut. *Landmark:* Old Drip, the water-clock over the top lock. *Life:* lock-families marry along the canal, never across it. *Levels 1 to 2:* a Rust Monster is in the works. *Levels 3 to 5:* Old Drip has lost eleven minutes, no lock opens on a wrong clock, and forty barges wait. *Level 5:* a drained lock shows a Lethren door in the canal bed.
+
+**Zorghun** (west). *Built by* orcs, where the great herd of Urzor stopped one winter and stayed: clan halls of timber and turf round a fairground, and a tent quarter that doubles it in season. The clans, together the Okhur, are many; the three oldest, each named for a founding mother, are Ghoruz, Zukhan and Ruukhar. Doors are cut for folk of seven feet. Humans come to buy cattle and stay as tanners, downwind. *Run by* the Mothers' Ring: clan-mothers in a ring, no head seat. *Landmark:* the Horngate, an arch of cattle horn. *Life:* wealth is counted in calves; refusing milk starts a quarrel; each fair-day ends with a foot race round the fairground, and the losers buy the milk. *Levels 1 to 2:* a clan-mother's herd, her daughter's dowry, is walking toward the Stillmile, a little further each day. *Level 5:* a southern rider claims the old herd-lord's voice and calls the herd home. The proof is a bridle in the Rider-Mounds, and its owner has not let go.
+
+**Naelrith** (north-west). *Built by* wood elves, the Naelei, in the last of the old forest: halls among and in the trees, nothing straight. Stairs are for guests. Humans keep a timber and herb market at its foot, licensed branch by branch; its goods go up by basket, at a toll. *Run by* the Grove Bench (the Syraeth), judges who sit in a grove. Elves do not sleep, so the Bench rests four hours a night, awake, and counsel may keep talking. *Landmark:* the Hearing Tree, a verdict planted forty years ago and already the tallest, which the Naelei think vulgar. *Life:* each verdict is planted as a seedling; lost cases show as dead ones. *Levels 1 to 2:* the Hearing Tree's roots have split an Orvaline strongbox under the bench. *Level 5:* the Bench has reopened a case adjourned when Seinael fell. The summons must be served by hand, in Aernys, under the lake.
+
+**Veskery** (north; worn down from Vezkharoth, the Binder-Kings' capital, which it stands on). *Built by* humans, out of the ruin: glass, lamp-oil, and a night market that welcomes "Come who may", gods included. The tiefling great houses, the Old Crowns (Zethukar), never left, and keep the largest tiefling quarter anywhere. They live in the stumps of the binders' towers, roofed at the second storey. They see in the dark and burn no lamps at home, but sell the city its lamp-oil. A guest in an Old Crown house is given the lit side of the room, and the children can turn a candle flame green before they can read. *Run by* the Lantern Reeve, a citizen drawn by lot each midwinter. *Landmark:* the Chainstump, a snapped binder anchor. *Life:* people work by night; nobody knocks on a shuttered window. *Levels 1 to 2:* a herald reaches Hopstone: the lot fell on the hero, who has a month to arrive. The Reeve holds the city's threshold, so every god starts courting. *Level 5:* a god nobody asked is fixing the lot, through a Lethren-stone bidding buried under the sill of the lot-hall, which refuses every god.
+
+**Bregdur** (north-east; locals say "the Stair"). *Built by* dwarves, into and up the south face of the Greybars: the last living hold of Thakdur. Mines at the bottom, forges in the middle, clan halls on top. Its clans are the Kadgrim. Goliaths of the high pastures, the Hivek (clans Tolvet and Eskit), bring fleece to the lower gate. The hold is mortgaged to Maroveth. Its mines yield silver and copper; Maroveth holds them, so the ore goes down the Rim to Maroveth as Maroveth's own, and the Kadgrim dig it for a miner's share. *Run by* the Landings (the Bregzad), one seat per landing. *Landmark:* the Wool Gate, with a dwarf-height door and, cut later and grudgingly, a goliath-height one. *Life:* you are known by your landing; nobody mentions the bottom one, where Maroveth's clerks live. Above the Wool Gate no lamps burn; visitors buy candles by the landing. *Levels 1 to 2:* someone corrects the clerks' ledgers at night, in very old numerals. The corrections are right. *Level 5:* miners broke into a Vezkhari vault. The chain inside is warm.
+
+**Maroveth** (east). *Built by* humans, as Orvalane's treasury town, over a dragon's hoard-vault. It keeps the debt rolls and strikes the tavar, which every market takes; that is its real power. The moneyers are dwarves, since nobody trusts a banker to strike his own coin. *Run by* the Twelve Scales, its twelve oldest banking houses. *Landmark:* the Great Beam, the balance over the gate, where the true weight hangs. *Life:* the best funeral gift is paying one of the dead person's debts; nobody says "free". *Levels 3 to 5:* a stolen debt roll can call in a whole village, wherever Old Ledger is welcome. *Level 5:* the Great Beam has tipped, and nothing was added. Something under the gate is eating coin: a Xorn, beyond one level 5 hero in a fight (§4). Find it, feed it, or seal the vault on it.
+
+**Ixarrath** (south-east; a Draconic name; outsiders say "the Hasp"). *Built by* dragonborn: the citadel of Clan Shaathek, the last sworn clan, at the Wheel's old south-east gate. The clan is of blue descent: a Keysworn seal is wax fused by a breath of lightning, and the clan lends that breath to the few outsiders it swears in: only a clan sealer fuses a seal, at Ixarrath. When the dragons went, the clan swore again, to keys. Its order, the Keysworn, makes locks and seals lawful biddings for all eight cities. Only the clan sleeps inside the walls, so halflings keep the inns outside. *Run by* the Oathseat: the clan elders, under the old oath-stone. *Landmark:* the Thousand-Lock Gate. *Life:* nobody hands anything across a doorsill; you step out to give it. *Levels 1 to 2:* every lock on the Gate opened at once last night. Nothing was taken, and one key was left. *Level 5:* the clan's second oath falls due this year and can only be renewed at Kaarthax, above Skirlmoor. Something has been keeping the eyrie (§4).
+
+## 3. What lies between
+
+Every creature named is a stat block in the open rules files. Bands suit a lone hero of levels 1 to 2, 3 to 5, or beyond.
+
+| Region | Who works there | Levels 1 to 2 | Levels 3 to 5 | Beyond | Buried there |
+|---|---|---|---|---|---|
+| The Wadings (round Hopstone) | Stoneholders, toll-keepers | Bandit, Giant Frog, Stirge, Swarm of Rats, Wolf, Goblin Minion, Cultist; a Skeleton in Orvaline livery | Bandit Captain; a Ghoul in a grave nobody welcomed Goodnight into | Go further | Spanfall |
+| The Goatbacks (hills, north) | Hivek shepherds; goat-tax men still collecting for a king nobody has seen in 120 years | Goblin Minion, Goblin Warrior, Giant Goat | Goblin Boss, Griffon, Ogre | Hill Giant | Kingsummer; Rukbarr underneath; Lethren doors in the cliffs |
+| Skirlmoor (moor, east) | Pony-catchers | Blood Hawk, Wolf | Dire Wolf, Harpy, Hippogriff | Troll; a Half-Dragon under Kaarthax | A Vezkhari chain-anchor, with something still on the chain; Kaarthax above |
+| The Sallows (marsh, south) | Eel-men renting boats to smugglers and the Turfwardens alike | Giant Frog, Stirge, Bandit, Swarm of Insects | Will-o’-Wisp (the marsh lights), Giant Toad, Green Hag | Giant Crocodile, Shambling Mound | Lullwatch Priory, still asleep |
+| The Hoofmarch (grassland, west) | Okhur herd camps | Bandit, Wolf, Scout (rustlers) | Bandit Captain, Ankheg, Giant Boar | Bulette | Merriwend; the Rider-Mounds; Orvaline waystations robbed to the footings, but for strongrooms that open only to an Orvaline writ |
+| The Nelwood (forest, north-west; Naelys in Elven) | Naelei wardens; human and halfling foresters on licence | Giant Wolf Spider, Wolf, Swarm of Insects | Giant Spider, Owlbear | Awakened Tree, a whole stand at once | Orvaline towns swallowed by trees; one green road the forest leaves open; Aernys |
+| The Stillmile (ring round the capital) | Nobody | Nothing that fights; the score is the danger | One of the Polite (Animated Armor), only if struck | See §5 | Three centuries of carts |

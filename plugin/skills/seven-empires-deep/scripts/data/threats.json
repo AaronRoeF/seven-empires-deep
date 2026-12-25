@@ -1,0 +1,175 @@
+[
+ {
+  "id": "calling-in",
+  "piece": "threat-calling-in",
+  "name": "The Calling-In",
+  "boxes": [
+   {
+    "sees": "A new chalk line on the Spokewrights' board: the edge has passed a milestone painted last spring",
+    "where": "Their road-hut at the ford"
+   },
+   {
+    "sees": "The road-hut below the one the quiet took last spring has no birds round it.",
+    "where": "Hopstone's Spoke, day four"
+   },
+   {
+    "sees": "A carter comes in scored, swearing he never went near. In his cart: one sack of good grain, bought cheap on the Spoke",
+    "where": "The ford, market day"
+   },
+   {
+    "sees": "One of the Polite walks past the Stillmile's edge on an errand, asks the way to the waystation, and gives a receipt for the directions",
+    "where": "Hopstone's Spoke"
+   },
+   {
+    "sees": "A statement on brass foil reaches the Fordmoot, to be read aloud: the ford's line of three hundred years' tithe",
+    "where": "The Dry Stocking"
+   },
+   {
+    "sees": "The Stillmile reaches the waystations. Then the cities start owing",
+    "where": "Every Spoke, then every city"
+   }
+  ],
+  "ends": {
+   "level": 5
+  }
+ },
+ {
+  "id": "greening",
+  "piece": "threat-greening",
+  "name": "The Greening",
+  "boxes": [
+   {
+    "sees": "Mother Bramble's priests sell out of seedlings. The last buyer asks which Wadings fields have a standing stone",
+    "where": "Hopstone's ford, market day"
+   },
+   {
+    "sees": "The Rodbearers stop cutting bramble off the milestones: her priests' bill now runs longer than the Spoke. A Rodbearer asks the hero to carry it to the Fordmoot, which has no slot",
+    "where": "Hopstone's Spoke, the first day out"
+   },
+   {
+    "sees": "A hedge across the Wadings road, grown overnight from a standing stone the farmer has ploughed round all his life",
+    "where": "The Wadings, a day out"
+   },
+   {
+    "sees": "A Giant Wolf Spider in a Wadings hedge, come down out of the Nelwood with it",
+    "where": "The Wadings; the ford"
+   },
+   {
+    "sees": "The Spokewrights vote to fight the hedges openly",
+    "where": "Their road-hut at the ford"
+   },
+   {
+    "sees": "Roads swallowed. The Spokewrights at war with trees",
+    "where": "Every road that passes a claimed stone"
+   }
+  ],
+  "ends": {
+   "level": 5
+  }
+ },
+ {
+  "id": "long-cut",
+  "piece": "threat-long-cut",
+  "name": "The Long Cut",
+  "boxes": [
+   {
+    "sees": "An eel-man will not take a channel he has used all his life. It is staked",
+    "where": "The Sallows, a day out by eel-punt"
+   },
+   {
+    "sees": "Half hidden behind the counter, a map of the Sallows with one straight line ruled through it. Not for sale",
+    "where": "The Spade's shop on the tall street"
+   },
+   {
+    "sees": "The Tamble runs backward for an hour. Sister Ferry's priests wade in to see what it moved, and every stone family answers \"And here.\" for a stone that is not theirs; nobody can say which",
+    "where": "Hopstone's ford"
+   },
+   {
+    "sees": "The eels are late. The inns serve bean pie and call it eel. The oldest halflings go quiet: they date the Hush by \"the year the eels were late\"",
+    "where": "Hopstone"
+   },
+   {
+    "sees": "The fourth lock, the long one, will not hold water. Drained to find the leak, it shows the door (Tinnick's level 5 hook)",
+    "where": "Tinnick"
+   },
+   {
+    "sees": "The Lethren door opens, and stays open",
+    "where": "Under Tinnick's canal"
+   }
+  ],
+  "ends": {
+   "faction": "Towline",
+   "step": 5
+  }
+ },
+ {
+  "id": "unasked",
+  "piece": "threat-unasked",
+  "name": "The Unasked",
+  "boxes": [
+   {
+    "sees": "A pedlar sells \"luck\": river stones, warmed in his pocket",
+    "where": "Hopstone's ford, market day"
+   },
+   {
+    "sees": "The registrar's letter to the Oathseat mentions something besides the ford stones, for the first time in six years",
+    "where": "The Keysworn registrar's room"
+   },
+   {
+    "sees": "A god acts in a Hopstone inn that never welcomed it",
+    "where": "The Heron's Leg"
+   },
+   {
+    "sees": "The registrar goes inn to inn with a pry-bar, kneeling, asking to lift the sills.",
+    "where": "The tall street"
+   },
+   {
+    "sees": "An innkeeper swears she refused a god aloud at her sill, under her Keysworn seal, and it acts there still. The gallery laughs at the seal",
+    "where": "The Dry Stocking"
+   },
+   {
+    "sees": "Gods act wherever a stone bidding lies, with no holder asked. The Keysworn lose their grip. The gods are asked every time; the stone does the asking",
+    "where": "Every city"
+   }
+  ],
+  "ends": {
+   "faction": "Spade and Candle",
+   "step": 4
+  }
+ },
+ {
+  "id": "warm-link",
+  "piece": "threat-warm-link",
+  "name": "The Warm Link",
+  "boxes": [
+   {
+    "sees": "The Vurlings' jar of files is empty. Chalked on their leaning door: back \"if it holds\"",
+    "where": "Their dug room at Hopstone"
+   },
+   {
+    "sees": "The hut-keeper packs a tea-tin and a spade for the moor. The hut nearest the anchor has sent for help",
+    "where": "The Turfwardens' tea hut above the ford"
+   },
+   {
+    "sees": "A storm with no wind. Rain falls straight down, thunder rolls, and a candle on the sill does not flicker. Nobody hears \"sorry\" in this thunder. At Bregdur, a line of the bottom landing's floor stays warm",
+    "where": "Wherever the hero is"
+   },
+   {
+    "sees": "The Telars hire diggers for Bregdur's bottom landing: good pay, no questions, start at once",
+    "where": "Their counting-house on the tall street"
+   },
+   {
+    "sees": "Storms sit on Skirlmoor every night. Wolves come down off the moor onto the Rim road, wet through, running from them",
+    "where": "The Rim from Hopstone to Ixarrath"
+   },
+   {
+    "sees": "The link parts. Storms, and something free that remembers who chained it",
+    "where": "Skirlmoor first"
+   }
+  ],
+  "ends": {
+   "faction": "Turfwardens",
+   "step": 5
+  }
+ }
+]

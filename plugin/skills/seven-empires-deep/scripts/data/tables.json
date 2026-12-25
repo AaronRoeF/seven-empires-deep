@@ -1,0 +1,1898 @@
+{
+ "problems": [
+  {
+   "text": "One of the Ghodhur's horses is on Tansy Crook's roof at Hopstone, eating her early beans, and the beast pen on the south bank was left open in the night."
+  },
+  {
+   "text": "The Tamble has washed a coffin out of the burying ground above Hopstone's ford, where the bank had been dug at, and Goodnight's priests want it back in the ground before its family learns it went downstream."
+  },
+  {
+   "text": "Every inn in Hopstone turned the same stranger away tonight, each having heard the stranger was trouble, and Old Welcome's priests want them in a bed by midnight."
+  },
+  {
+   "text": "The watch has tied a drover to the Dry Stocking's boot-scraper at Hopstone for stone tolls he swears he paid, a storm is coming up the Tamble, and Copper the mastiff guards him."
+  },
+  {
+   "text": "A debtor is held in the Telars' back room at Hopstone on a Maroveth roll someone else sold on, and Yessa, Quits, wants them smuggled out before morning."
+  },
+  {
+   "text": "A cart of Naelrith timber for the bridge is a day out of Hopstone on the Rim, ordered in the Fordmoot's name by nobody who will own to it, and Mother Bramble's folk want it turned back with nothing cut."
+  },
+  {
+   "text": "A boundary stone on a Wadings farm across the ford from Hopstone moved in the night, and the farmer's neighbour ploughs the strip tomorrow."
+  },
+  {
+   "text": "Coll Wain owes the Fordmoot at Hopstone 8 tavars in fines, somebody keeps telling him he need not pay till the vote is taken, and a priest of Orrem, Old Ledger, wants the fines collected politely and in public."
+  },
+  {
+   "text": "A Swarm of Rats has taken the Spokewrights' road-hut on Hopstone's north landing, and the bread with it; the door was left open, and it is never left open."
+  },
+  {
+   "text": "Somebody keeps hooding the ford lamp at Hopstone's watch-house door, the one facing the burying ground, and the Wakeful minds."
+  },
+  {
+   "text": "A Telar is due at a Stoneholder's door in Hopstone at noon with a roll: the Fordmoot gave leave this morning, by mistake, under any other business, and somebody kept the sitting going till it was reached."
+  },
+  {
+   "text": "Neverdry's elders have come down to Hopstone's Fordmoot: no rain for six weeks, the village charges for its Lethren well, and a Telar has just been shown the Orvaline deed to the well-field."
+  },
+  {
+   "text": "A polite stranger at Hopstone's ford holds an Orvaline deed to the Long Rows, family and all, and somebody in Hopstone told him which farm it was."
+  },
+  {
+   "text": "Jory Threewagon's axle pin at Hopstone is a Thakduran nail; a Kadgrim clerk has come from Bregdur for it, two Bandits heard the word said aloud in an inn, and Jory leaves for Tinnick at dawn."
+  },
+  {
+   "text": "Three Kobold Warriors have walked into Hopstone from Skirlmoor with one page of an old inventory, asking very politely for the plate-sized scale a Wadings farmer uses as a pot-lid, and someone told them which farm."
+  },
+  {
+   "text": "A pedlar sold a leaf-brooch at Hopstone's ford, a clerk of the Grove Bench has come ten days from Naelrith to serve papers on whoever holds it, and it has changed hands four times since breakfast."
+  },
+  {
+   "text": "A tinker at Hopstone's market is selling a sealed bronze jar that hums, and the Spade and Candle, the Vurlings and the tinker each want something different done with it."
+  },
+  {
+   "text": "A bronze bridle-bit is for sale at Hopstone's market, ploughed up on the Rim between Tinnick and Zorghun; the farmer who found it says hoofbeats have circled his farmhouse every night since."
+  },
+  {
+   "text": "The Fordmoot's strongbox at Hopstone has been opened under its three Keysworn-made locks, nothing is missing, and one thing has been left in it that the Fordmoot will have to explain."
+  },
+  {
+   "text": "Someone has dug a hole in the burying ground above Hopstone's ford by night, and the Turfwardens want it filled before whoever paid for it comes back."
+  },
+  {
+   "text": "Someone has painted a false distance on the first milestone out of Hopstone on the Rim, and the Spokewrights want to know who."
+  },
+  {
+   "text": "There is a knot on the Hopstone barge's mooring line that its master cannot untie, and the crew blame the Brine, which none of them has seen."
+  },
+  {
+   "text": "A rumour is scratched on the first milestone north of Hopstone's ford: the Glare is nearer than it was. Somebody wants it scratched out before market day, and somebody else wants it kept."
+  },
+  {
+   "text": "A twist of eastern spice has spilled across three of Hopstone's stones, and the three families are charging the spice merchant for the smell."
+  },
+  {
+   "text": "Silk Throne coins heavier than they look are turning up in change at Hopstone's ford, and the counting-house says they do not weigh right."
+  },
+  {
+   "text": "A model has gone from the shelf round the Fordmoot's long room at Hopstone, taken without leave, and the fine is a silver for whoever is found holding it."
+  },
+  {
+   "text": "Somebody keeps putting up a fence across the old drove road where it crosses the Rim, an hour east of Hopstone."
+  },
+  {
+   "text": "Someone is lifting one of the Forty-One out of the Tamble at Hopstone each night. Each stone is one of Sister Ferry's biddings: where one is gone she cannot act, and its family is off the river. The Fordmoot posts 5 tavars a stone set back."
+  }
+ ],
+ "culprits": [
+  {
+   "text": "Anselm Weighley: he wants a Hopstone debt he may call, so he keeps the trouble going through a carter who owes him, and lends to whoever it ruins."
+  },
+  {
+   "text": "Zadruk: he wants every debtor in town able to find his door running, so he let the trouble grow until they would, and listens at the bank's stone for who comes."
+  },
+  {
+   "text": "Hen Ropewell: she will not have Hopstone looking toward the Sallows, where the Towline's cutters dig, so she set her barge crew to make the trouble here."
+  },
+  {
+   "text": "Gil Fairmap: he has an eighteenth licence to sell, so he put it about that something old lies under the trouble, and let the diggers do the rest."
+  },
+  {
+   "text": "Joss Hoodwell: he sells what he sees, so he let the trouble run a week longer than it need have, writing down every face that came near it."
+  },
+  {
+   "text": "Kev: he wants to be seen undoing his house's work, so he undid something with a file that was not his house's work at all, and left the trouble behind him."
+  },
+  {
+   "text": "Vaarrex the registrar: he wants every bidding in Hopstone sealed, so he let the trouble show what an unsealed one costs, and keeps the only record of it to himself."
+  },
+  {
+   "text": "Hulvik: he found the eleventh mile's stone forty yards short and reported a full mile, so he wants Hopstone looking anywhere but at milestones, and made the trouble by night, carrying alone."
+  },
+  {
+   "text": "Pettle Brewis: she is waiting to see which graves the cutters reach, so she let the trouble alone rather than say what her lantern showed her from the rise."
+  },
+  {
+   "text": "Orla Payford: she is 9 tavars into the Telars at interest, so she took what she could to pay it, a little at a time, and was thanked for every copper."
+  },
+  {
+   "text": "Tibby Wade: her knees have gone and the town must not know, so she let the trouble go unreported rather than say she could no longer wade out to see it."
+  },
+  {
+   "text": "Wenna Plumb: she will not have the Fordmoot's sheet of measurements looked at, so she made the trouble to keep the moot busy elsewhere, by night, her rod passing for a walking staff."
+  },
+  {
+   "text": "Maudie Dunnock: the gallery pays her roof, so she let the trouble grow into a matter the Fordmoot must sit on, and charges double for the sitting."
+  },
+  {
+   "text": "Hal Dace: a board on the water is a ferry and ferries are his, so he set the trouble going to send foot traffic onto his ferry flats, through a hired hand."
+  },
+  {
+   "text": "Neiryth: she will not be asked which side she was on when the Knights of the Span split, so she made the trouble to turn talk away from Spanfall, while the town slept and she did not."
+  },
+  {
+   "text": "Ruzgho: he has never been in a fight and the stones going frighten him, so he kept the trouble off the watch's notice and hoped it would end."
+  },
+  {
+   "text": "Osric Hale: carters drink while they wait to cross, so he wants the queue long, and paid a carter to start the trouble at the busiest hour."
+  },
+  {
+   "text": "Smuggling cousins of the eel-men: they move goods before the Wadings fog lifts and want the watch looking elsewhere, so they started the trouble, poling unlit."
+  },
+  {
+   "text": "An old master of the Towline: he will not have the cutters dig the Sallows, so he set the trouble to bring the watch down on the Hopstone barge, and paid a boy to do it."
+  },
+  {
+   "text": "Tuppet Gibbanoll: she has a thing half made and waits to be asked for it, so she let the trouble come to where someone must ask, and went on making it."
+  },
+  {
+   "text": "Nettie Hobb: she wants to see the sea once and needs the fare, so she made the trouble for whoever paid her to, working from her pie stall on market day."
+  },
+  {
+   "text": "A Cultist digging where a Spade map says: he will not be seen, so he started the trouble to keep folk indoors at night, and digs while they talk about it."
+  },
+  {
+   "text": "A Spade licence-holder and the Tough he hired: sure that Spanfall's toll chest fell with the span and lies under the ford, he rolls each stone with a lever and a Mule into the deep pool below the ford, then digs; Sister Ferry says \"down\"."
+  },
+  {
+   "text": "Two of the Towline's cutters: they want the ford deep for a lock basin and hold that a lock is a crossing, so they sink the stones from the Hopstone barge's punt below the ferry ropes; Sister Ferry says \"down\"."
+  },
+  {
+   "text": "A Telar On Approval, with a hired goliath porter: she takes the stones as goods against a Maroveth roll, a family a night, on leave the Fordmoot gave by mistake under any other business, and the porter carries them into the counting-house behind Old Ledger's sill; Sister Ferry says \"over\"."
+  },
+  {
+   "text": "A Hivek goliath down for a season with the Spokewrights, paid a tavar a stone by Coll Wain of the bridge party: Coll Wain wants the ford to fail before a vote, and the goliath, who thinks it is mending work, carries each stone up the Spoke to Spanfall's yard as kerbstones; Sister Ferry says \"over\"."
+  },
+  {
+   "text": "The younger Eel daughter, who does not want to stay: if enough stones go, the Fordmoot must build the bridge and no child need stay, so after cracking her own stone with a lever she takes the next with the Spokewrights' tackle and a borrowed punt, and keeps them in the family's bean store; Sister Ferry says \"over\"."
+  },
+  {
+   "text": "The dead knights of Spanfall, Skeletons in Orvaline livery: keeping their last order, \"make the span good\", they carry the stones two at a time by night up the Spoke and stack them in Spanfall's yard as a pier; Sister Ferry says \"over\"."
+  }
+ ],
+ "twists": [
+  {
+   "text": "Forty Bellfolk camels arrive at the ford behind their bell, the stones are blocked all day, and the families argue what a camel owes for stones it would have stood on."
+  },
+  {
+   "text": "The Tamble rises overnight: the watch wakes both banks, the cups fill, and whatever is on the far side stays there till the water drops."
+  },
+  {
+   "text": "A Wakeman on his round saw the whole thing, has written it in the book, and will sell it to either side: 5 copper, or a tavar with the colour."
+  },
+  {
+   "text": "The autumn fog comes down on the Wadings and does not lift by mid-morning; only smugglers and Rodbearers are out in it."
+  },
+  {
+   "text": "Three days of north wind: Hopstone says the Grind is knocking, and nobody opens a door after dark."
+  },
+  {
+   "text": "Nan Heron sends Copper round the doors for an emergency sitting, and the one matter is the hero's; the gallery charges double."
+  },
+  {
+   "text": "The person the hero is helping owes the Telars, and a Telar On Approval arrives to collect it for a tenth."
+  },
+  {
+   "text": "A licence-holder from the Spade starts digging exactly where the hero has just stood."
+  },
+  {
+   "text": "The caravan bell rings down the Tamble toward the Sallows after dark; talk in the inns stops, and nobody will go out till it does."
+  },
+  {
+   "text": "A Kindlers' debtor asks the hero for a night's hiding, and a Tough the Telars hired is already on the step."
+  },
+  {
+   "text": "A priest of Orrem, Old Ledger, heard the hero's promise and weighed it: from now on it binds."
+  },
+  {
+   "text": "Kev, of the Vurlings, takes the other side, and asks the hero very politely to step out of the way."
+  },
+  {
+   "text": "A Stoneholder handover falls due this week, the child who stays has not yet stood on the stone, and the whole ford has stopped to watch."
+  },
+  {
+   "text": "Coll Wain moves the bridge vote again, the gallery fills, and the Fordmoot will hear nothing else tonight."
+  },
+  {
+   "text": "A Ghodhur rider crosses on the beast flat with news from the south, and every carter at the Two Coppers wants it before the hero does."
+  },
+  {
+   "text": "At dawn on market day Brother Hugh preaches on the north landing at Hopstone. He asks the hero aloud what they keep putting off, and tells the queue the hero has started looking for the stone. The queue applauds."
+  },
+  {
+   "text": "The Eels will not wait for spring's end: they stand their handover on 13 north cracked, and the Banked Fire's priests will not be rushed."
+  },
+  {
+   "text": "Sister Ferry's price falls due: someone asks the hero, at night, to be carried over a gap in the Forty-One."
+  }
+ ],
+ "fights": [
+  {
+   "size": "low",
+   "ground": "A flooded lane in the Wadings, water to a halfling's chest",
+   "aim": "Supper: it swallows anyone Small, which is every halfling, and makes for deep water",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A dead willow at the Sallows' edge, at dusk",
+   "aim": "Blood, then back to the reeds before dark",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "moderate",
+   "ground": "The reeds by the eel-men's landing, on a still afternoon",
+   "aim": "To drive everything off the reeds. Way out: into the Tamble, where it will not follow",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Swarm of Insects",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A dyke lane in the Wadings, one cart wide",
+   "aim": "A toll that is not a toll: 1 silver each, and an Orvaline coin taken gladly",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The Spokewrights' road-hut on the north landing, among the kerbstones",
+   "aim": "To keep the hut, and the bread in it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Swarm of Rats",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "moderate",
+   "ground": "The east Rim toward Ixarrath, behind a carter's wagon",
+   "aim": "The cart's Mule. Way out: cut the Mule loose, and they take it and go",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wolf",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Wolf",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A milestone on Hopstone's Spoke, by day",
+   "aim": "Anything shiny: they throw from the top, then run",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Goblin Minion",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Minion",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The fallen Orvaline toll post at the fourteenth milestone, at night",
+   "aim": "One copper, the old mile toll: pay it and it salutes, refuse and it fights",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "moderate",
+   "ground": "A grave hummock in the Sallows, where a Spade crew lifted a stone",
+   "aim": "To keep the hole they moved into. Way out: back into the punt; they will not leave the hummock for it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A licence-holder's hole in Spanfall's yard, among the spoil heaps",
+   "aim": "To keep his master's hole. Way out: back off; he lets a hero who backs off go",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Tough",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "moderate",
+   "ground": "The hall at Spanfall: two long tables of the dead in Orvaline livery",
+   "aim": "To take back what was taken from their table. Way out: stand up and put it back, and they sit down again",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "high",
+   "ground": "The half-captains' room in Spanfall's tower, by the writ chest",
+   "aim": "To keep the chest shut against anyone without a writ. Way out: shut the lid, or drop a copper in its gauntlet",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Animated Armor",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "low",
+   "ground": "A rope strung across the Rim in the Hoofmarch and called a toll post",
+   "aim": "1 silver a head, the posted rate; asking for their licence starts the fight. Way out: pay the silver; they let a payer by",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 2
+  },
+  {
+   "size": "high",
+   "ground": "Ground in the Sallows that looks firm, at night",
+   "aim": "To lead the hero into deep water. Way out: hood the lamp, as eel-men do, and it drifts past",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Will-o’-Wisp",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A hummock in the Sallows nobody buries on",
+   "aim": "A bargain: she cries in the voice of someone the hero owes, and keeps whatever answer they give",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Green Hag",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "moderate",
+   "ground": "A stretch of the east Rim a Bandit Captain holds",
+   "aim": "Every cart's purse; he will accept a challenge to single combat at an hour he names",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Bandit Captain",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A shepherd's hut in the Goatbacks, the cheese half gone",
+   "aim": "The rest of the cheese, and then the shepherd",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Ogre",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A cliff over a lambing fold in the Goatbacks",
+   "aim": "The pack animal; cut it loose and the Griffon takes it, or it settles for the hero",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Griffon",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "moderate",
+   "ground": "Below the cleared Lethren door in the Goatbacks",
+   "aim": "To hold the door and whatever is behind it",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Goblin Boss",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Warrior",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Warrior",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Warrior",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A ring of dead grass on the Hoofmarch where a camp stood last year",
+   "aim": "Whoever stands still on it; keep off it and it stays down",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Ankheg",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A spring on the Hoofmarch the boar considers its own",
+   "aim": "The spring, and anyone drinking at it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Boar",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "moderate",
+   "ground": "Skirlmoor, behind a pony herd running toward a bog",
+   "aim": "The ponies, then whoever stands between",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Dire Wolf",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Dire Wolf",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "moderate",
+   "ground": "A cutting line in the Nelwood, where a crew worked past its licence",
+   "aim": "To stop the crew, and anyone with them",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Owlbear",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "moderate",
+   "ground": "Spanfall's undercroft, flooded to a human's waist; the dry stair at the far end",
+   "aim": "The toll, one copper, entered in the book. Strike the Wight, or take from the water unpaid, and it fights",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wight",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": true
+    },
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "moderate",
+   "ground": "The great mounds of the Rider-Mounds, at night, as the ring rides",
+   "aim": "Nothing, unless struck or dug up; then whoever did it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wight",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Warhorse Skeleton",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "moderate",
+   "ground": "The Rim in the Nelwood, strung between two oaks; a handcart hangs in the web",
+   "aim": "Whatever walks into the web next",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "high",
+   "ground": "A sunk punt in the Sallows, at night",
+   "aim": "To lead whoever comes near into the channel. Way out: hood the lamp, and they drift past",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Will-o’-Wisp",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Will-o’-Wisp",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "low",
+   "ground": "A fence across an old drove road in the Wadings, the landholder's dogs awake",
+   "aim": "To keep the fence and the road shut",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Mastiff",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Mastiff",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The Hoofmarch grass behind an Okhur herd, at dusk",
+   "aim": "A straggler: it takes the hero for one",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wolf",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The wagon ring at Merriwend, sunk to the hubs",
+   "aim": "To keep the stolen calves hidden till the camp moves on. Way out: back out of the wagon they hide in; they fight only to stay hidden",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Scout",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Bandit",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 2
+  },
+  {
+   "size": "low",
+   "ground": "The works under Old Drip at Tinnick, among the lock catches",
+   "aim": "Iron, any iron. Way out: let it have the iron it is eating; it would rather eat than fight",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Rust Monster",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A farmhouse on the Rim between Tinnick and Zorghun, at night, hoofbeats circling it",
+   "aim": "Its bridle-bit. Way out: hand back the bit, and it goes back to its barrow",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Warhorse Skeleton",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The roofless hall at Kingsummer, a stone throne facing the wrong wall",
+   "aim": "To stay king. Only the king fights; the minions shout advice",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Goblin Warrior",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "A goat-path under a scree slope in the Goatbacks, stones rolling from above",
+   "aim": "The pack, squabbled over. Way out: drop the pack, and they fight each other for it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Goblin Minion",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Minion",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Goblin Minion",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 2
+  },
+  {
+   "size": "low",
+   "ground": "Spanfall's hall, with something taken from both long tables",
+   "aim": "To take back what was taken from each table. Way out: stand up and put it back, and they sit down again",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The Rim from Maroveth toward Ixarrath, on the heels of a thief with a stolen debt roll",
+   "aim": "Whatever falls behind on the road: the thief does not stop for them, or for the hero",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Dire Wolf",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Dire Wolf",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Harpy",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": true,
+     "named": false
+    }
+   ],
+   "from_level": 3
+  },
+  {
+   "size": "moderate",
+   "ground": "A clearing a day into the Nelwood, strung with webs, where an Okhur camp's cattle path runs",
+   "aim": "The cattle, and whoever is between them and the trees; the Owlbear keeps to its path",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Owlbear",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "low",
+   "ground": "The one green road through the Nelwood, by a moon-pool, at dusk",
+   "aim": "Whatever sits still by the pool: the webs close round it, and the Owlbear uses the road",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Spider",
+     "cr": 1.0,
+     "xp": 200,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Owlbear",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "moderate",
+   "ground": "The great mounds of the Rider-Mounds at night, two riders still sitting their horses in the ring",
+   "aim": "Nothing, unless struck or dug up; then whoever did it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wight",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Wight",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Warhorse Skeleton",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Warhorse Skeleton",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 5
+  },
+  {
+   "size": "low",
+   "ground": "The deep pool below the ford, the first night",
+   "aim": "Supper: it came up out of the deep pool with the thaw-water, and takes whoever stands nearest the water",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The deep pool below the ford, the first night",
+   "aim": "Supper, for both of them. Way out: drop the catch, or the lamp, and they take that first",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The eel-men's weirs on the Tamble, half a day west, at dusk",
+   "aim": "Blood, from whoever is bent over the traps",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The eel-men's weirs, half a day west, where the Tamble leaves what it carries",
+   "aim": "The eels in the traps, and a leg. Way out: up the bank; they will not leave the water for long",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Frog",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The reeds round the eel-men's weirs on the Tamble, on a still evening",
+   "aim": "Everything warm on the bank, until dark. Way out: into the Tamble; the swarm keeps to the reeds",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Swarm of Insects",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "The mud at Hopstone's landing, a stone halfway back and the whole town on Maudie Dunnock's gallery benches",
+   "aim": "Blood, from whoever is bent over the stone, as the light goes",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Stirge",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "Hopstone's Spoke at the new moon, a stone on the road",
+   "aim": "To walk their coppers to Spanfall. Way out: step off the Spoke and let them by; they fight only whoever blocks the road",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  },
+  {
+   "size": "low",
+   "ground": "Spanfall's yard at the new moon, by the grating where the coppers go",
+   "aim": "To drop the month's coppers through the grating. Way out: step aside from the grating; they fight only whoever blocks their way",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Skeleton",
+     "cr": 0.25,
+     "xp": 50,
+     "takes_turns": false,
+     "named": false
+    }
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "text": "Crossing the Forty-One at Hopstone in a spring flood with a load on the back, the cups full and the queue watching."
+  },
+  {
+   "text": "Wading the ford at dawn after rain beside Tibby Wade, and reading what the Tamble moved in the night."
+  },
+  {
+   "text": "Getting a word with Nan Heron before the bread is cut at the Fordmoot."
+  },
+  {
+   "text": "Finding a dry way through the Wadings after the spring flood, along the dykes' backs."
+  },
+  {
+   "text": "Poling an eel-punt through the Sallows after noon, when the reeds close in."
+  },
+  {
+   "text": "Buying a sack of dried beans at a Wadings farm gate in a bad year, while the Telars are lending."
+  },
+  {
+   "text": "Reading a Spade licence map against the land, and finding where it has the Tamble wrong."
+  },
+  {
+   "text": "Talking Joss Hoodwell down from a tavar to 5 copper for a sighting in the Wakemen's book."
+  },
+  {
+   "text": "Getting through the Telars' tall door on the tall street, when Anselm Weighley sends anyone owing to the low one."
+  },
+  {
+   "text": "Sitting through the dull half of Tuppet Gibbanoll's lesson to reach the interesting part."
+  },
+  {
+   "text": "Keeping up with Ruzgho's drill on the north landing after dark, with no torch, as Garrim, the Standfast, would have it."
+  },
+  {
+   "text": "Walking a day of Hopstone's Spoke and telling Hulvik the state of each milestone."
+  },
+  {
+   "text": "Knocking at a dark inn door after midnight so that Corm Breadheel knows the knock."
+  },
+  {
+   "text": "Reaching Zadruk's round door at the Kindlers' house at a run, before the Telars' office opens."
+  },
+  {
+   "text": "Getting an eel-man at the weirs to say what the Tamble brought down, for 3 copper and the weather."
+  },
+  {
+   "text": "Climbing Spanfall's broken tower to the half-captains' room without bringing the stair down."
+  },
+  {
+   "text": "Keeping a straight face while Coll Wain moves the bridge vote again, from the Dry Stocking's gallery."
+  },
+  {
+   "text": "Weighing the Silk Throne coin nailed over the Two Coppers' bar by eye, without pulling the nail."
+  },
+  {
+   "text": "Following the ford lamp's light from Hopstone's watch-house door, and seeing what it actually shows."
+  },
+  {
+   "text": "Bending double through a halfling's door at the Heron's Leg with something breakable."
+  },
+  {
+   "text": "Hauling on the Towline's rope with the Hopstone barge's crew, up the Tamble against the thaw-water."
+  },
+  {
+   "text": "Holding a Turfwarden's lantern steady on the burying ground above the ford while the Tamble rises."
+  },
+  {
+   "text": "Saying the right thing at a Stoneholder's door, so the hero hears \"the bread's cut\" and not \"sit by the door\"."
+  },
+  {
+   "text": "Agreeing a price with a Ghodhur horse-seller, in goods, when no coin will do."
+  },
+  {
+   "text": "Getting a cart past a Rim toll post on the old argument that a Spanfall writ excuses the toll."
+  },
+  {
+   "text": "Measuring a field with Wenna Plumb's rod and getting the same figure twice."
+  },
+  {
+   "text": "Knowing when the Wadings' autumn fog has truly lifted, and not an hour before."
+  },
+  {
+   "text": "Swimming the Tamble below the Forty-One in the thaw, where Sister Ferry's priests pull people out."
+  },
+  {
+   "text": "At the eel-punts' landing below the ferry ropes, after the caravan bell has rung down the Tamble toward the Sallows, getting the eel-men to say what they saw at the ford."
+  },
+  {
+   "text": "From Spanfall's tower window, which frames the ford, seeing which bank the light on the stones leaves by."
+  },
+  {
+   "text": "Keeping watch on the Forty-One from dusk to dawn, in plain sight or in cover, without nodding off."
+  },
+  {
+   "text": "Recutting the two eels over the crack in 13 north with a priest of Brund, the Banked Fire, slowly, one of Sister Ferry's priests standing beside."
+  },
+  {
+   "text": "Buying back what the taker dropped from an eel-man at the weirs, 3 copper and the weather, and reading it right."
+  },
+  {
+   "text": "Getting Pettle Brewis, over tea at the Turfwardens' hut, to say what she saw from the rise."
+  },
+  {
+   "text": "Getting four hundred pounds of stone back through the mud to the Forty-One, in front of the whole town."
+  },
+  {
+   "text": "At first light, getting the Eels onto their stone, still arguing, before the whole ford tips off one foot."
+  }
+ ],
+ "vow_moments": [
+  {
+   "text": "Keeping the vow made to Brother Hugh costs a market day: the carters at the Two Coppers want the hero for a paid job across the Forty-One, today only."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means saying it again, aloud, at the Fordmoot's gallery rope, with Coll Wain listening for anything he can move."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means a day out of the way on the Rim toward Tinnick, along the Sallows' edge, to do it where it was promised."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means paying for it: a tavar the Telars' counting-house wants this week, or the vow slips."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means owning to it in front of Joss Hoodwell, who writes it in the Wakemen's book and sells it for 5 copper."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means doing it at night, past the Dry Stocking's boot-scraper, where Copper does not know the hero yet."
+  },
+  {
+   "text": "Keeping the vow made to Brother Hugh means letting a Stoneholder family see the hero do it, and the whole ford hears of it by the bread."
+  }
+ ],
+ "gold": [
+  {
+   "text": "The Fordmoot's thanks, out of the strongbox, voted after the bread.",
+   "per_level": 5
+  },
+  {
+   "text": "A Stoneholder family's coppers, a jar of them, for the stone's sake.",
+   "per_level": 2
+  },
+  {
+   "text": "The Telars' counting-house buys what the hero found, at its own price.",
+   "per_level": 6
+  },
+  {
+   "text": "A purse of Orvaline coin, taken at the ford by weight.",
+   "per_level": 8
+  },
+  {
+   "text": "News sold where it is wanted: Neverdry and Twogates both pay for it.",
+   "per_level": 4
+  },
+  {
+   "text": "A Fordmoot member pays for a night sat outside his door and written down as the Wakemen write it: what was not seen.",
+   "per_level": 1
+  },
+  {
+   "text": "Silk Throne coins in a purse, passing at the ford as a tavar each; the counting-house pays a little more.",
+   "per_level": 1
+  },
+  {
+   "text": "The Spokewrights' pay for mending work, 2 tavars a day.",
+   "per_level": 4
+  },
+  {
+   "text": "A carter's thanks at the Two Coppers, in silver and a plate of salt fish.",
+   "per_level": 2
+  },
+  {
+   "text": "A licence map, sold back to the Spade's shop on the tall street.",
+   "per_level": 3
+  },
+  {
+   "text": "A Ghodhur's goods, salt and needles, sold on at the ford.",
+   "per_level": 5
+  },
+  {
+   "text": "The tax-men's purse from the Goatbacks folds, paid when the kids are back.",
+   "per_level": 5
+  },
+  {
+   "text": "An Okhur camp's milk and a calf, sold at Hopstone's market.",
+   "per_level": 4
+  },
+  {
+   "text": "Unused Knights' writs from Spanfall, sold to the Telars' counting-house on the tall street.",
+   "per_level": 5
+  },
+  {
+   "text": "A debtor's family at the Kindlers' house presses a purse on the hero at the ford.",
+   "per_level": 3
+  },
+  {
+   "text": "The queue at Hopstone's ford presses coppers on the hero, for luck.",
+   "per_level": 1
+  },
+  {
+   "text": "An eel-man's change and a Wadings farmer's thanks, in silver.",
+   "per_level": 3
+  },
+  {
+   "text": "The Fordmoot's posted reward: 5 tavars from the strongbox for each stone set back.",
+   "per_level": 15
+  }
+ ],
+ "lasting_steps": [
+  {
+   "kind": "item",
+   "name": "Potions of Healing",
+   "text": "One of the Potions of Healing, the common kind, pressed on the hero with a loaf by the priests of Mabbet, the Full Basket.",
+   "concerns": "the Full Basket's priests",
+   "rarity": "common"
+  },
+  {
+   "kind": "item",
+   "name": "Potion of Climbing",
+   "text": "A Potion of Climbing, found in the wrong pocket: Jesk, the Latchlifter, likes the hero.",
+   "concerns": "the Latchlifter",
+   "rarity": "common"
+  },
+  {
+   "kind": "item",
+   "name": "Bead of Nourishment",
+   "text": "A Bead of Nourishment from Old Welcome's priests, for the road.",
+   "concerns": "Old Welcome's priests",
+   "rarity": "common"
+  },
+  {
+   "kind": "item",
+   "name": "Sentinel Shield",
+   "text": "The Sentinel Shield off the wall of the half-captains' room in Spanfall's tower.",
+   "concerns": "Spanfall's tower",
+   "rarity": "uncommon"
+  },
+  {
+   "kind": "item",
+   "name": "Bag of Tricks",
+   "text": "A Bag of Tricks from Merriwend's prize row, won on a first throw and sued for at once.",
+   "concerns": "Merriwend's heirs",
+   "rarity": "uncommon"
+  },
+  {
+   "kind": "item",
+   "name": "Robe of Useful Items",
+   "text": "A Robe of Useful Items from the cellarer's peg at Lullwatch Priory, taken without waking a monk.",
+   "concerns": "Lullwatch Priory",
+   "rarity": "uncommon"
+  },
+  {
+   "kind": "item",
+   "name": "Folding Boat",
+   "text": "A Folding Boat from the roof vault of Spanfall's undercroft, bought from the Wight, asked politely, at the night's tally: 41 tavars 17 copper, of which the 40 tavars inside it pay all but 1 tavar 17 copper.",
+   "concerns": "Spanfall's undercroft",
+   "rarity": "rare"
+  },
+  {
+   "kind": "item",
+   "name": "Ring of Animal Influence",
+   "text": "A Ring of Animal Influence, the king's gift at Kingsummer, from the chief tax-man's hand, for settling the flock's future.",
+   "concerns": "the tax-men of Kingsummer",
+   "rarity": "rare"
+  },
+  {
+   "kind": "item",
+   "name": "Horseshoes of Speed",
+   "text": "Horseshoes of Speed from a great mound's horse at the Rider-Mounds, bones and all.",
+   "concerns": "the Rider-Mounds",
+   "rarity": "rare"
+  },
+  {
+   "kind": "item",
+   "name": "Cape of the Mountebank",
+   "text": "A Cape of the Mountebank from the master's wagon at Merriwend, under three locks, one per branch.",
+   "concerns": "Merriwend's heirs",
+   "rarity": "rare"
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Petitioner with the Keysworn: a hearing before the Oathseat.",
+   "concerns": "the Keysworn",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Spark with the Kindlers: a safe house for a night.",
+   "concerns": "the Kindlers",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Shareholder in the Spade and Candle: a map and a share.",
+   "concerns": "the Spade and Candle",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Hut-Guest of the Spokewrights: a free bed at any road-hut on a Spoke.",
+   "concerns": "the Spokewrights",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward On Approval with the Telars: one debt to collect, for a tenth.",
+   "concerns": "the Telars",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Fare with the Towline: one free passage.",
+   "concerns": "the Towline",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Mourner with the Turfwardens: tea and sanctuary at any graveyard.",
+   "concerns": "the Turfwardens",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Latecomer with the Vurlings: a friend in one jail.",
+   "concerns": "the Vurlings",
+   "rarity": null
+  },
+  {
+   "kind": "standing",
+   "text": "A job counted toward Wick with the Wakemen: one rumour a week.",
+   "concerns": "the Wakemen",
+   "rarity": null
+  },
+  {
+   "kind": "bond",
+   "text": "Tansy Crook's friendship: a bed under her bean rows whenever the hero is in Hopstone.",
+   "concerns": "Tansy Crook",
+   "rarity": null
+  },
+  {
+   "kind": "bond",
+   "text": "Copper the mastiff knows the hero, and lets them past the Dry Stocking's boot-scraper at night.",
+   "concerns": "the watch",
+   "rarity": null
+  },
+  {
+   "kind": "bond",
+   "text": "The Ghodhur horse-seller remembers the hero, and tells his people at Zorghun's fair.",
+   "concerns": "the Ghodhur horse-seller",
+   "rarity": null
+  },
+  {
+   "kind": "mark",
+   "text": "Both gates at Twogates say the hero saw their family plot welcomed for Goodnight.",
+   "concerns": "Twogates",
+   "rarity": null
+  },
+  {
+   "kind": "mark",
+   "text": "The Skeleton in Orvaline livery at the fourteenth milestone on the Spoke salutes the hero, paid or not.",
+   "concerns": "the fourteenth milestone on the Spoke",
+   "rarity": null
+  },
+  {
+   "kind": "mark",
+   "text": "Neverdry gives the hero water free, in any drought.",
+   "concerns": "Neverdry",
+   "rarity": null
+  },
+  {
+   "kind": "bond",
+   "text": "Kit Heron of the watch owes the hero a night, and the Heron cousins say so on both landings.",
+   "concerns": "the Heron cousins of the watch",
+   "rarity": null
+  },
+  {
+   "kind": "mark",
+   "text": "The recut eels on 13 north carry the hero's chisel-stroke, and the Eels tell everyone crossing.",
+   "concerns": "the Eels of 13 north",
+   "rarity": null
+  },
+  {
+   "kind": "mark",
+   "text": "A year's free crossing at Hopstone, voted by the Fordmoot; Sister Ferry's priests carry the hero over free, and say so.",
+   "concerns": "the Fordmoot and Sister Ferry",
+   "rarity": null
+  }
+ ],
+ "journey": [
+  {
+   "text": "A true Orvaline milestone on the Spoke: the distance home, and one rumour scratched under it."
+  },
+  {
+   "text": "A Rim toll post an hour out of Hopstone: 1 silver a walker, and the old argument about whether a Spanfall writ excuses it."
+  },
+  {
+   "text": "The Wadings' autumn fog: nobody sets out before it lifts but smugglers and Rodbearers."
+  },
+  {
+   "text": "A Spokewrights' road-hut at nightfall: stone, one room, a step for halflings at the latch."
+  },
+  {
+   "text": "A Wadings farm gate with the year's first bean pod tied to the post: the Full Basket is welcome, and so is anyone who works an hour in the rows."
+  },
+  {
+   "text": "A punt across a flooded meadow in the Wadings, 1 copper a head, the punter full of who owes whom."
+  },
+  {
+   "text": "The eel-men's huts at the Sallows' edge, where the reeds close in by noon."
+  },
+  {
+   "text": "A spice cart up from Ixarrath with a wheel off at the last toll post, its carter glad of a hand."
+  },
+  {
+   "text": "An Okhur herd camp at the edge of the Hoofmarch grass, grazing up to the horse-stones and no further."
+  },
+  {
+   "text": "A Turfwarden tea hut at a burying ground, the kettle on: nobody is taken from a hut while the kettle is on."
+  },
+  {
+   "text": "A Rodbearer touching each milestone with a wrapped rod, who walks with the hero and says nothing about the distances."
+  },
+  {
+   "text": "Bellfolk camels on the Rim toward Ixarrath, an hour behind their bell."
+  },
+  {
+   "text": "A hayloft on the last bean farm before the dry ground, east of Hopstone: 2 copper, or an hour in the bean rows."
+  },
+  {
+   "text": "The Hopstone barge going down the Tamble to Tinnick, its crew singing one of Hopstone's nine songs about the sea."
+  }
+ ],
+ "hugh_steps": [
+  {
+   "steps": [
+    "He asks the hero to name aloud, on the north landing at Hopstone, the thing they keep putting off.",
+    "He asks them to start it before he leaves town, and to tell the queue at the ford that they have.",
+    "He asks for one day's work on it before the next market day.",
+    "He asks them to turn down an easier job to keep at it.",
+    "He asks them to finish the first part of it, and to show him."
+   ]
+  },
+  {
+   "steps": [
+    "He asks the hero to promise one small thing to a stranger at the ford, and to keep it.",
+    "He asks them to promise it again, aloud, before a priest of Orrem, Old Ledger, so that it is weighed.",
+    "He asks them to keep it when it costs a day.",
+    "He asks them to keep it when it costs a tavar.",
+    "He asks them to keep it when it costs a fight they would rather have."
+   ]
+  },
+  {
+   "steps": [
+    "He asks the hero to carry someone's load over the Forty-One without being asked.",
+    "He asks them to pay a stranger's copper at a stone, and to say nothing of it.",
+    "He asks them to find a bed for someone every inn turned away, as Old Welcome's priests do.",
+    "He asks them to give up a reward so that someone else can start something.",
+    "He asks them to start something for someone else, and leave it to that person to finish."
+   ]
+  },
+  {
+   "steps": [
+    "He asks the hero to say at the Dry Stocking's door what they are starting.",
+    "He asks them to say it to the Fordmoot's gallery, between items, as he does.",
+    "He asks them to write it on his list, in their own hand.",
+    "He asks them to start it where the whole ford can see.",
+    "He asks them to ask someone else to start something, and to stand beside them while they do."
+   ]
+  }
+ ],
+ "hugh_wants": [
+  {
+   "label": "open at his visit, row 1"
+  },
+  {
+   "label": "open at his visit, row 2"
+  },
+  {
+   "label": "open at his visit, row 3"
+  },
+  {
+   "label": "open at his visit, row 4"
+  },
+  {
+   "label": "open at his visit, row 5"
+  },
+  {
+   "label": "open at his visit, row 6"
+  }
+ ],
+ "opening": {
+  "problem": 28,
+  "culprits": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "episodes": [
+   {
+    "level": 1,
+    "twist": 16,
+    "fights": [
+     [
+      40,
+      "low"
+     ],
+     [
+      41,
+      "low"
+     ]
+    ],
+    "moments": [
+     [
+      29,
+      "moderate"
+     ],
+     [
+      30,
+      "hard"
+     ],
+     [
+      31,
+      "easy"
+     ]
+    ],
+    "gold": 16,
+    "lasting": 26
+   },
+   {
+    "level": 2,
+    "twist": 17,
+    "fights": [
+     [
+      42,
+      "low"
+     ],
+     [
+      43,
+      "low"
+     ],
+     [
+      44,
+      "low"
+     ]
+    ],
+    "moments": [
+     [
+      32,
+      "moderate"
+     ],
+     [
+      33,
+      "easy"
+     ],
+     [
+      34,
+      "easy"
+     ]
+    ],
+    "gold": 17,
+    "lasting": 27
+   },
+   {
+    "level": 2,
+    "twist": 18,
+    "fights": [
+     [
+      45,
+      "low"
+     ],
+     [
+      46,
+      "low"
+     ],
+     [
+      47,
+      "low"
+     ]
+    ],
+    "moments": [
+     [
+      35,
+      "hard"
+     ],
+     [
+      36,
+      "moderate"
+     ]
+    ],
+    "gold": 18,
+    "lasting": 28
+   }
+  ]
+ }
+}

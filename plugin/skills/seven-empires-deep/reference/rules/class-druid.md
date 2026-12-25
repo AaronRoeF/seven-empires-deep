@@ -1,0 +1,287 @@
+# Druid
+
+**Core Druid Traits**
+
+- **Primary Ability**: Wisdom
+- **Hit Point Die**: D8 per Druid level
+- **Saving Throw Proficiencies**: Intelligence and Wisdom
+- **Skill Proficiencies**: Choose 2: Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival
+- **Weapon Proficiencies**: Simple weapons
+- **Tool Proficiencies**: Herbalism Kit
+- **Armor Training**: Light armor and Shields
+- **Starting Equipment**: Choose A or B: (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer’s Pack, Herbalism Kit, and 9 GP; or (B) 50 GP
+
+## Becoming a Druid …
+
+### As a Level 1 Character
+
+- Gain all the traits in the Core Druid Traits table.
+- Gain the Druid’s level 1 features, which are listed in the Druid Features table.
+
+## Druid Class Features
+
+As a Druid, you gain the following class features when you reach the specified Druid levels. These features are listed in the Druid Features table.
+
+### Level 1: Spellcasting
+
+You have learned to cast spells through studying the mystical forces of nature. See “Spells” for the rules on spellcasting. The information below details how you use those rules with Druid spells, which appear on the Druid spell list later in the class’s description.
+
+**Druid Features**
+
+| Level | Proficiency Bonus | Class Features | Wild Shape | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Druidic, Primal Order | — | 2 | 4 | 2 | — | — |
+| 2 | +2 | Wild Shape, Wild Companion | 2 | 2 | 5 | 3 | — | — |
+| 3 | +2 | Druid Subclass | 2 | 2 | 6 | 4 | 2 | — |
+| 4 | +2 | Ability Score Improvement | 2 | 3 | 7 | 4 | 3 | — |
+| 5 | +3 | Wild Resurgence | 2 | 3 | 9 | 4 | 3 | 2 |
+
+***Cantrips.*** You know two cantrips of your choice from the Druid spell list. *Druidcraft* and *Produce Flame* are recommended.
+
+Whenever you gain a Druid level, you can replace one of your cantrips with another cantrip of your choice from the Druid spell list.
+
+When you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table.
+
+***Spell Slots.*** The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.
+
+***Prepared Spells of Level 1+.*** You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. *Animal Friendship*, *Cure Wounds*, *Faerie Fire*, and *Thunderwave* are recommended.
+
+The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you’re a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.
+
+If another Druid feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.
+
+***Changing Your Prepared Spells.*** Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots.
+
+***Spellcasting Ability.*** Wisdom is your spellcasting ability for your Druid spells.
+
+***Spellcasting Focus.*** You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.
+
+### Level 1: Druidic
+
+You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the *Speak with Animals* spell prepared.
+
+You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message’s presence with a successful DC 15 Intelligence (Investigation) check but can’t decipher it without magic.
+
+### Level 1: Primal Order
+
+You have dedicated yourself to one of the following sacred roles of your choice.
+
+***Magician.*** You know one extra cantrip from the Druid spell list. In addition, your mystical connection to nature gives you a bonus to your Intelligence (Arcana or Nature) checks. The bonus equals your Wisdom modifier (minimum bonus of +1).
+
+***Warden.*** Trained for battle, you gain proficiency with Martial weapons and training with Medium armor.
+
+### Level 2: Wild Shape
+
+The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see “Known Forms” below). You stay in that form for a number of hours equal to half your Druid level or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action.
+
+***Number of Uses.*** You can use Wild Shape twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.
+
+You gain additional uses when you reach certain Druid levels, as shown in the Wild Shape column of the Druid Features table.
+
+***Known Forms.*** You know four Beast forms for this feature, chosen from among Beast stat blocks that have a maximum Challenge Rating of 1/4 and that lack a Fly Speed (see “Animals” in “Monsters” for stat block options). The **Rat, Riding Horse, Spider**, and **Wolf** are recommended. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form.
+
+When you reach certain Druid levels, your number of known forms and the maximum Challenge Rating for those forms increases, as shown in the Beast Shapes table. In addition, starting at level 8, you can adopt a form that has a Fly Speed.
+
+When choosing known forms, you may look in other sources for eligible Beasts if the Game Master permits you to do so.
+
+**Beast Shapes**
+
+| Druid Level | Known Forms | Max CR | Fly Speed |
+|---|---|---|---|
+| 2 | 4 | 1/4 | No |
+| 4 | 6 | 1/2 | No |
+
+***Rules While Shape-Shifted.*** While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:
+
+**Temporary Hit Points.** When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level.
+
+**Game Statistics.** Your game statistics are replaced by the Beast’s stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beast’s stat block is higher than yours, use the one in the stat block.
+
+**No Spellcasting.** You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast.
+
+**Objects.** Your ability to handle objects is determined by the form’s limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the GM decides whether it’s practical for the new form to wear a piece of equipment based on the creature’s size and shape. Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you’re in that form.
+
+### Level 2: Wild Companion
+
+You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the *Find Familiar* spell without Material components.
+
+When you cast the spell in this way, the familiar is Fey and disappears when you finish a Long Rest.
+
+### Level 3: Druid Subclass
+
+You gain a Druid subclass of your choice. The Circle of the Land subclass is detailed after this class’s description. A subclass is a specialization that grants you features at certain Druid levels. For the rest of your career, you gain each of your subclass’s features that are of your Druid level or lower.
+
+### Level 4: Ability Score Improvement
+
+You gain the Ability Score Improvement feat (see “Feats”) or another feat of your choice for which you qualify. You gain this feature again at Druid levels 8, 12, and 16.
+
+### Level 5: Wild Resurgence
+
+Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).
+
+In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can’t do so again until you finish a Long Rest.
+
+## Druid Spell List
+
+This section presents the Druid spell list. The spells are organized by spell level and then alphabetized, and each spell’s school of magic is listed. In the Special column, *C* means the spell requires Concentration, *R* means it’s a Ritual, and *M* means it requires a specific Material component.
+
+**Cantrips (Level 0 Druid Spells)**
+
+| Spell | School | Special |
+|---|---|---|
+| Druidcraft | Transmutation | — |
+| Elementalism | Transmutation | — |
+| Guidance | Divination | C |
+| Mending | Transmutation | — |
+| Message | Transmutation | — |
+| Poison Spray | Necromancy | — |
+| Produce Flame | Conjuration | — |
+| Resistance | Abjuration | C |
+| Shillelagh | Transmutation | — |
+| Spare the Dying | Necromancy | — |
+| Starry Wisp | Evocation | — |
+
+**Level 1 Druid Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Animal Friendship | Enchantment | — |
+| Charm Person | Enchantment | — |
+| Create or Destroy Water | Transmutation | — |
+| Cure Wounds | Abjuration | — |
+| Detect Magic | Divination | C, R |
+| Detect Poison and Disease | Divination | C, R |
+| Entangle | Conjuration | C |
+| Faerie Fire | Evocation | C |
+| Fog Cloud | Conjuration | C |
+| Goodberry | Conjuration | — |
+| Healing Word | Abjuration | — |
+| Ice Knife | Conjuration | — |
+| Jump | Transmutation | — |
+| Longstrider | Transmutation | — |
+| Protection from Evil and Good | Abjuration | C, M |
+| Purify Food and Drink | Transmutation | R |
+| Speak with Animals | Divination | R |
+| Thunderwave | Evocation | — |
+
+**Level 2 Druid Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Aid | Abjuration | — |
+| Animal Messenger | Enchantment | R |
+| Augury | Divination | R, M |
+| Barkskin | Transmutation | — |
+| Continual Flame | Evocation | M |
+| Darkvision | Transmutation | — |
+| Enhance Ability | Transmutation | C |
+| Enlarge/Reduce | Transmutation | C |
+| Find Traps | Divination | — |
+| Flame Blade | Evocation | C |
+| Flaming Sphere | Evocation | C |
+| Gust of Wind | Evocation | C |
+| Heat Metal | Transmutation | C |
+| Hold Person | Enchantment | C |
+| Lesser Restoration | Abjuration | — |
+| Locate Animals or Plants | Divination | R |
+| Locate Object | Divination | C |
+| Moonbeam | Evocation | C |
+| Pass without Trace | Abjuration | C |
+| Protection from Poison | Abjuration | — |
+| Spike Growth | Transmutation | C |
+
+**Level 3 Druid Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Call Lightning | Conjuration | C |
+| Conjure Animals | Conjuration | C |
+| Daylight | Evocation | — |
+| Dispel Magic | Abjuration | — |
+| Meld into Stone | Transmutation | R |
+| Plant Growth | Transmutation | — |
+| Protection from Energy | Abjuration | C |
+| Revivify | Necromancy | M |
+| Sleet Storm | Conjuration | C |
+| Speak with Plants | Transmutation | — |
+| Water Breathing | Transmutation | R |
+| Water Walk | Transmutation | R |
+| Wind Wall | Evocation | C |
+
+## Druid Subclass: Circle of the Land
+
+*Celebrate Connection to the Natural World*
+
+The Circle of the Land comprises mystics and sages who safeguard ancient knowledge and rites. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle’s wisest members preside as the chief priests of their communities.
+
+### Level 3: Circle of the Land Spells
+
+Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate, or tropical. Consult the table below that corresponds to the chosen type; you have the spells listed for your Druid level and lower prepared.
+
+**Arid Land**
+
+| Druid Level | Circle Spells |
+|---|---|
+| 3 | Blur, Burning Hands, Fire Bolt |
+| 5 | Fireball |
+
+**Polar Land**
+
+| Druid Level | Circle Spells |
+|---|---|
+| 3 | Fog Cloud, Hold Person, Ray of Frost |
+| 5 | Sleet Storm |
+
+**Temperate Land**
+
+| Druid Level | Circle Spells |
+|---|---|
+| 3 | Misty Step, Shocking Grasp, Sleep |
+| 5 | Lightning Bolt |
+
+**Tropical Land**
+
+| Druid Level | Circle Spells |
+|---|---|
+| 3 | Acid Splash, Ray of Sickness, Web |
+| 5 | Stinking Cloud |
+
+### Level 3: Land’s Aid
+
+As a Magic action, you can expend a use of your Wild Shape and choose a point within 60 feet of yourself. Vitality-giving flowers and life-draining thorns appear for a moment in a 10-foot-radius Sphere centered on that point. Each creature of your choice in the Sphere must make a Constitution saving throw against your spell save DC, taking 2d6 Necrotic damage on a failed save or half as much damage on a successful one. One creature of your choice in that area regains 2d6 Hit Points.
+
+The damage and healing increase by 1d6 when you reach Druid levels 10 (3d6) and 14 (4d6).
+
+---
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Changes were made to the text: it was shortened, reorganised, and some proper names were replaced.
+
+Disclaimer of Warranties and Limitation of Liability (Creative Commons Attribution 4.0 International, Section 5):
+
+a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+   EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+   AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+   ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+   IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+   WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+   ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+   KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+   ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+   TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+   NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+   INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+   COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+   USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+   ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+   DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+   IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+c. The disclaimer of warranties and limitation of liability provided
+   above shall be interpreted in a manner that, to the extent
+   possible, most closely approximates an absolute disclaimer and
+   waiver of all liability.
