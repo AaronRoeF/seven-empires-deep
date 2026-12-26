@@ -103,6 +103,8 @@ Open this index first, then only the pieces the story has reached.
 - beyond-east.md: East: the Thirst, the Bellfolk, the Silk Throne. Open when something from outside the Wheel turns up.
 - beyond-north.md: North: the Greybars, the Ivesk, the Grind. Open when something from outside the Wheel turns up.
 - beyond-south.md: South: the Uldhagh, the Khurund, the Glare. Open when something from outside the Wheel turns up.
+- beyond-west-rainoc.md: Rainoc: another player's hero, regent at Ashmouth. Open when something from outside the Wheel turns up.
+- beyond-west-saltings.md: The Saltings: the coast down from Kelpmouth, levels 6 to 10. Open when something from outside the Wheel turns up.
 - beyond-west.md: West: the Brine, Kelpmouth, Gullwick. Open when something from outside the Wheel turns up.
 
 ## Other

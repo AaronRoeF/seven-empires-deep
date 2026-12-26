@@ -13,7 +13,7 @@ import worldturn
 
 SEALED = Path(__file__).resolve().parent / "data" / "sealed.json"
 # The one rhythm of his visits. rules.json still lists others; none is offered to the player, who never
-# chooses how often he comes (Aaron, 2026-12-16).
+# chooses how often he comes (the owner, 2026-12-16).
 RHYTHM = "normal"
 
 

@@ -82,6 +82,7 @@ The stake, the worst that losing can cost, is set before the fight and never sai
 
 - Success: the fight ends as lost, with death off the table. Standing companions come too. A companion who is down comes only if someone standing carries them; otherwise "a companion is taken" is the cost, with no roll.
 - Failure: the turn is spent and the fight goes on. The hero may try again next turn.
+- Breaking off is leaving: each foe engaged with the hero takes its free attack first, before the check is settled (section 13). A foe that flees the fight gives the hero's side the same.
 
 **Yield.** Possible only to an enemy whose plan says it takes prisoners. No roll. The fight ends as lost, with death off the table.
 
@@ -120,20 +121,23 @@ If measured rates are far from these, the fix is to sizing, never to the dice.
 
 ## 10. Experience
 
-- **A fight** pays its enemies' experience divided by the weight used to size it. A planned fight pays the same if the player gets past it another way.
-- **A planned moment** and **a thread** pay as Low, Moderate or High from the same per-character table (p.202), read at the hero's level on the day they are paid.
-- **Episode 1** pays 25 for each of its first three scenes, whatever the dice do, and its fights and planned moments pay their own. The fourth scene pays whatever is left of 300, never less than 25, so the hero ends it at level 2.
-- **From episode 2, the story's budget (ours)** is twice the Moderate figure at the hero's level: 300 at level 2, 450 at level 3, 750 at level 4, 1,500 at level 5.
-- **A fight always pays in full**, however many an episode has.
+- **The level table (ours from level 5).** Levels 1 to 4 keep the open rules' figures: 300 at level 2, 900 at 3, 2,700 at 4. From level 5 each level costs a third more: 7,750 at 5, 17,750 at 6, 29,750 at 7, 44,400 at 8, 63,100 at 9, 84,400 at 10.
+- **A level takes hold at the next long rest (ours).** Experience past a level's figure earns it; the next long rest gives every level waiting. Until then the hero is sized, paid and planned for at the level in effect, which never goes down.
+- **A fight** pays its enemies' experience divided by the weight used to size it, by how it ended: all of it when the foes were killed, captured, made to surrender or won over; half when they were driven off, or when the hero got past a planned fight another way. The other half is held under the foe's name, paid once when that foe is dealt with by any means (killed, captured, or peace made), never for a chase. A hero whose limits hold mercy is paid in full for foes driven off. A lost fight, or an unplanned one avoided, pays nothing.
+- **A planned moment** pays once, at its plan's rung, as Low, Moderate or High from the per-character table (p.202), read at the level in effect. It pays only when earned, by a shown roll at Moderate or harder or a choice that cost the hero something; settled any other way, it pays nothing.
+- **A thread** pays from the same table, at the rung its plan gave it, with no roll or cost needed. Nothing else pays experience.
+- **Episode 1 of the opening** pays 25 for each of its first three scenes, whatever the dice do, and its fights and planned moments pay their own. The fourth scene pays whatever is left of 300, never less than 25, so the hero ends it with level 2 earned. A hero brought in plays a drawn episode 1, paid as any later episode.
+- **From episode 2, the story's budget (ours)** is twice the Moderate figure at the level in effect: 300 at level 2, 450 at 3, 750 at 4, 1,500 at 5, 2,000 at 6, 2,600 at 7, 3,400 at 8, 4,000 at 9, 4,600 at 10.
+- **A fight always pays**, however many an episode has.
 - **The ceiling** is what planned moments may pay in one episode: half the budget after the first scene, the whole budget after the second, one and a half times the budget from the third scene on.
 - **Threads** sit outside the ceiling. Only a thread opened by a plan or a lost fight, in an earlier episode, pays. No more than two pay in one episode.
-- **A shortfall**, counted over everything the episode paid, fights included, carries forward as richer planned moments, to at most one episode's budget.
-- **Shown every time:** `+150 experience (640 of 900 to level 3)`. Levels follow the SRD's table (p.23).
+- **A shortfall**, counted over everything the episode paid, fights included, carries forward as richer planned moments, to at most one episode's budget. A moment that paid nothing is not counted as paid.
+- **Shown every time:** `+150 experience (640 of 900 to level 3)`, or, while a level waits, `+300 experience (17,900: level 6 waits for a long rest)`.
 
 ## 11. Companions (ours)
 
 - **Built from** an SRD stat block with a challenge rating of a half or lower while the hero is level 1 to 4; later, no higher than a quarter of the hero's level. Add a want and a bond. At most two.
-- **Toughening.** Each time the hero gains a level, a companion gains one of their stat block's Hit Dice in hit points, and their attack bonuses and save targets rise with the hero's proficiency bonus. When the hero reaches levels 5, 11 and 17, the companion's main attack is made one more time each turn.
+- **Toughening.** At each long rest that gives the hero a level, a companion gains one of their stat block's Hit Dice in hit points, and their attack bonuses and save targets rise with the hero's proficiency bonus. When the hero reaches levels 5, 11 and 17, the companion's main attack is made one more time each turn.
 - **In a fight** they act on their own judgment, in one line a turn, and do what the player tells them to. Their rolls are shown.
 
 ## 12. Reactions, inside one decision per reply (ours)
@@ -159,7 +163,9 @@ A fight has a few named zones, joined by **near** links (one move) or **far** li
 | Speed 40 or more | One far link per move |
 | Speed 20 or less | A near link needs a Dash |
 
-Leaving a zone while engaged draws an opportunity attack from each enemy engaged, unless the character disengages (SRD p.15). Light is tracked by zone: bright, dim or dark.
+**The free attack (an opportunity attack, SRD p.15).** Engaged means within a foe's reach. A creature that leaves a foe it is engaged with by its own movement, to another zone, away inside the same zone or out of the fight, gives that foe one melee attack, made just before it goes, if the foe can see it and still has its reaction. None is given when it withdrew with care (the Disengage action, or a feature that moves it without drawing one), teleported, or was moved by something else, such as a shove. The player's side takes its free attacks unless a standing order holds the reaction for something else (section 12) or the player declines one; foes take theirs. A creature has one reaction a round: one free attack at most, and none once a spell on another's turn has used it. A hero whose limit is mercy spares a foe that runs, unless the player says otherwise.
+
+Light is tracked by zone: bright, dim or dark.
 
 ## 14. Rests and travel
 
@@ -172,10 +178,14 @@ Leaving a zone while engaged draws an opportunity attack from each enemy engaged
 
 **Narrowed:**
 
-- Heroic Inspiration comes only from features that grant it. The game master does not hand it out.
+- Heroic Inspiration comes from features that grant it, and from keeping a limit when that costs the hero something real (a lost chance, harm taken, a foe escaped), at most once a scene. Limits are up to three things this hero will not do, written on the sheet. The game master does not hand it out otherwise.
 - Enemies of one kind share one initiative roll.
 
 **Replaced by this sheet:** the grid and exact distances (zones); what happens at zero hit points when death is not staked; travel pace and navigation (the journey roll); awarding experience outside fights.
+
+**No gunpowder.** This world has no gunpowder. If any text ever names such a thing, it does not exist here, and a foe that would carry one carries a crossbow.
+
+**Spells (ours).** Where a spell's own description and a class's spell list disagree, the description wins. So Phantasmal Force is a Bard, Sorcerer and Wizard spell, and Mind Spike a Sorcerer spell, though the open rules' class lists leave them out; and Flaming Sphere is a Conjuration spell, though the lists call it Evocation.
 
 **Skipped:** carrying weight, unless the load is absurd; counting arrows, rations, water and free spell components; multiclassing, in the first version.
 

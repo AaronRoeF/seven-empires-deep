@@ -1,4 +1,4 @@
-# Monsters, challenge rating 5 and lower: Tiger to Vulture
+# Monsters, challenge rating 10 and lower: Tiger to Vulture
 
 ## Tiger
 
@@ -111,6 +111,49 @@
 
 ***Heavy Crossbow.*** *Ranged Attack Roll:* +4, range 100/400 ft. *Hit:* 13 (2d10 + 2) Piercing damage.
 
+## Treant
+
+*Huge Plant, Chaotic Good*
+
+**AC** 16 **Initiative** +3 (13)
+
+**HP** 138 (12d12 + 60)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 23 | +6 | +6 |
+| Dex | 8 | −1 | −1 |
+| Con | 21 | +5 | +5 |
+| Int | 12 | +1 | +1 |
+| Wis | 16 | +3 | +3 |
+| Cha | 12 | +1 | +1 |
+
+**Vulnerabilities** Fire
+
+**Resistances** Bludgeoning, Piercing
+
+**Senses** Passive Perception 13
+
+**Languages** Common, Druidic, Elvish, Sylvan
+
+**CR** 9 (XP 5,000; PB +4)
+
+**Traits**
+
+***Siege Monster.*** The treant deals double damage to objects and structures.
+
+**Actions**
+
+***Multiattack.*** The treant makes two Slam attacks.
+
+***Slam.*** *Melee Attack Roll:* +10, reach 5 ft. *Hit:* 16 (3d6 + 6) Bludgeoning damage.
+
+***Hail of Bark.*** *Ranged Attack Roll:* +10, range 180 ft. *Hit:* 28 (4d10 + 6) Piercing damage.
+
+***Animate Trees (1/Day).*** The treant magically animates up to two trees it can see within 60 feet of itself. Each tree uses the **Treant** stat block, except it has Intelligence and Charisma scores of 1, it can’t speak, and it lacks this action. The tree takes its turn immediately after the treant on the same Initiative count, and it obeys the treant. A tree remains animate for 1 day or until it dies, the treant dies, or it is more than 120 feet from the treant. The tree then takes root if possible.
+
 ## Triceratops
 
 *Huge Beast (Dinosaur), Unaligned*
@@ -219,6 +262,41 @@
 **Actions**
 
 ***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (2d4 + 4) Slashing damage.
+
+## Tyrannosaurus Rex
+
+*Huge Beast (Dinosaur), Unaligned*
+
+**AC** 13 **Initiative** +3 (13)
+
+**HP** 136 (13d12 + 52)
+
+**Speed** 50 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 25 | +7 | +10 |
+| Dex | 10 | +0 | +0 |
+| Con | 19 | +4 | +4 |
+| Int | 2 | −4 | −4 |
+| Wis | 12 | +1 | +4 |
+| Cha | 9 | −1 | −1 |
+
+**Skills** Perception +4
+
+**Senses** Passive Perception 14
+
+**Languages** None
+
+**CR** 8 (XP 3,900; PB +3)
+
+**Actions**
+
+***Multiattack.*** The tyrannosaurus makes one Bite attack and one Tail attack.
+
+***Bite.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:* 33 (4d12 + 7) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 17). While Grappled, the target has the Restrained condition and can’t be targeted by the tyrannosaurus’s Tail.
+
+***Tail.*** *Melee Attack Roll:* +10, reach 15 ft. *Hit:* 25 (4d8 + 7) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition.
 
 ## Unicorn
 
@@ -442,6 +520,51 @@
 ***Multiattack.*** The fungus makes two Rotting Touch attacks.
 
 ***Rotting Touch.*** *Melee Attack Roll:* +2, reach 10 ft. *Hit:* 4 (1d8) Necrotic damage.
+
+## Vrock
+
+*Large Fiend (Demon), Chaotic Evil*
+
+**AC** 15 **Initiative** +2 (12)
+
+**HP** 152 (16d10 + 64)
+
+**Speed** 40 ft., Fly 60 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 17 | +3 | +3 |
+| Dex | 15 | +2 | +5 |
+| Con | 18 | +4 | +4 |
+| Int | 8 | −1 | −1 |
+| Wis | 13 | +1 | +4 |
+| Cha | 8 | −1 | +2 |
+
+**Resistances** Cold, Fire, Lightning
+
+**Immunities** Poison; Poisoned
+
+**Senses** Darkvision 120 ft.; Passive Perception 11
+
+**Languages** Abyssal; telepathy 120 ft.
+
+**CR** 6 (XP 2,300; PB +3)
+
+**Traits**
+
+***Demonic Restoration.*** If the vrock dies outside the home plane of demons, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the home plane of demons.
+
+***Magic Resistance.*** The vrock has Advantage on saving throws against spells and other magical effects.
+
+**Actions**
+
+***Multiattack.*** The vrock makes two Shred attacks.
+
+***Shred.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 10 (2d6 + 3) Piercing damage plus 10 (3d6) Poison damage.
+
+***Spores (Recharge 6).*** *Constitution Saving Throw:* DC 15, each creature in a 20-foot Emanation originating from the vrock. *Failure:* The target has the Poisoned condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. While Poisoned, the target takes 5 (1d10) Poison damage at the start of each of its turns. Emptying a flask of Holy Water on the target ends the effect early.
+
+***Stunning Screech (1/Day).*** *Constitution Saving Throw:* DC 15, each creature in a 20-foot Emanation originating from the vrock (demons succeed automatically). *Failure:* 10 (3d6) Thunder damage, and the target has the Stunned condition until the end of the vrock’s next turn.
 
 ## Vulture
 

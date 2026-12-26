@@ -231,6 +231,7 @@ This bonus is applied to a D20 Test when the creature has proficiency in a skill
 |---|---|
 | Up to 4 | +2 |
 | 5–8 | +3 |
+| 9–12 | +4 |
 
 ### The Bonus Doesn’t Stack
 

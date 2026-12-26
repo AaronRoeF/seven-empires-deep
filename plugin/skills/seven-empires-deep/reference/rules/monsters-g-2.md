@@ -1,41 +1,4 @@
-# Monsters, challenge rating 5 and lower: Giant Shark to Guard Captain
-
-## Giant Shark
-
-*Huge Beast, Unaligned*
-
-**AC** 13 **Initiative** +3 (13)
-
-**HP** 92 (8d12 + 40)
-
-**Speed** 5 ft., Swim 60 ft.
-
-|  |  | MOD | SAVE |
-|---|---|---|---|
-| Str | 23 | +6 | +6 |
-| Dex | 11 | +0 | +0 |
-| Con | 21 | +5 | +5 |
-| Int | 1 | −5 | −5 |
-| Wis | 10 | +0 | +0 |
-| Cha | 5 | −3 | −3 |
-
-**Skills** Perception +3
-
-**Senses** Blindsight 60 ft.; Passive Perception 13
-
-**Languages** None
-
-**CR** 5 (XP 1,800; PB +3)
-
-**Traits**
-
-***Water Breathing.*** The shark can breathe only underwater.
-
-**Actions**
-
-***Multiattack.*** The shark makes two Bite attacks.
-
-***Bite.*** *Melee Attack Roll:* +9 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. *Hit:* 22 (3d10 + 6) Piercing damage.
+# Monsters, challenge rating 10 and lower: Giant Spider to Guardian Naga
 
 ## Giant Spider
 
@@ -325,6 +288,57 @@
 
 ***Blinding Spittle (Recharge 5–6).*** *Dexterity Saving Throw:* DC 10, each creature in a 10-foot-radius Sphere centered on a point within 30 feet. *Failure:* 7 (2d6) Radiant damage, and the target has the Blinded condition until the end of the mouther’s next turn.
 
+## Glabrezu
+
+*Large Fiend (Demon), Chaotic Evil*
+
+**AC** 17 **Initiative** +6 (16)
+
+**HP** 189 (18d10 + 90)
+
+**Speed** 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 20 | +5 | +9 |
+| Dex | 15 | +2 | +2 |
+| Con | 21 | +5 | +9 |
+| Int | 19 | +4 | +4 |
+| Wis | 17 | +3 | +7 |
+| Cha | 16 | +3 | +7 |
+
+**Skills** Deception +7, Perception +7
+
+**Resistances** Cold, Fire, Lightning
+
+**Immunities** Poison; Poisoned
+
+**Senses** Truesight 120 ft.; Passive Perception 17
+
+**Languages** Abyssal; telepathy 120 ft.
+
+**CR** 9 (XP 5,000; PB +4)
+
+**Traits**
+
+***Demonic Restoration.*** If the glabrezu dies outside the home plane of demons, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the home plane of demons.
+
+***Magic Resistance.*** The glabrezu has Advantage on saving throws against spells and other magical effects.
+
+**Actions**
+
+***Multiattack.*** The glabrezu makes two Pincer attacks and uses Pummel or Spellcasting.
+
+***Pincer.*** *Melee Attack Roll:* +9, reach 10 ft. *Hit:* 16 (2d10 + 5) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 15) from one of two pincers.
+
+***Pummel.*** *Dexterity Saving Throw:* DC 17, one creature Grappled by the glabrezu. *Failure:* 15 (3d6 + 5) Bludgeoning damage. *Success:* Half damage.
+
+***Spellcasting.*** The glabrezu casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 16):
+
+**At Will:** *Darkness*, *Detect Magic*, *Dispel Magic*
+
+**1/Day Each:** *Confusion*, *Fly*, *Power Word Stun*
+
 ## Gladiator
 
 *Medium or Small Humanoid, Neutral*
@@ -592,7 +606,7 @@
 
 ***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (1d10 + 4) Slashing damage.
 
-***Fire Breath (Recharge 5–6)***. *Dexterity Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage.
+***Fire Breath (Recharge 5–6).*** *Dexterity Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:* 22 (4d10) Fire damage. *Success:* Half damage.
 
 ***Weakening Breath.*** *Strength Saving Throw:* DC 13, each creature that isn’t currently affected by this breath in a 15-foot Cone. *Failure:* The target has Disadvantage on Strength-based D20 Tests and subtracts 2 (1d4) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
 
@@ -932,6 +946,53 @@ The ooze can eat through 2-inch-thick, nonmagical metal or wood in 1 round.
 ***Javelin.*** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 14 (3d6 + 4) Piercing damage.
 
 ***Longsword.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 15 (2d10 + 4) Slashing damage.
+
+## Guardian Naga
+
+*Large Celestial, Lawful Good*
+
+**AC** 18 **Initiative** +4 (14)
+
+**HP** 136 (16d10 + 48)
+
+**Speed** 40 ft., Climb 40 ft., Swim 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 19 | +4 | +4 |
+| Dex | 18 | +4 | +8 |
+| Con | 16 | +3 | +7 |
+| Int | 16 | +3 | +7 |
+| Wis | 19 | +4 | +8 |
+| Cha | 18 | +4 | +8 |
+
+**Skills** Arcana +11, History +11, Religion +11
+
+**Immunities** Poison; Charmed, Paralyzed, Poisoned, Restrained
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Celestial, Common
+
+**CR** 10 (XP 5,900; PB +4)
+
+**Traits**
+
+***Celestial Restoration.*** If the naga dies, it returns to life in 1d6 days and regains all its Hit Points unless *Dispel Evil and Good* is cast on its remains.
+
+**Actions**
+
+***Multiattack.*** The naga makes two Bite attacks. It can replace any attack with a use of Poisonous Spittle.
+
+***Bite.*** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 17 (2d12 + 4) Piercing damage plus 22 (4d10) Poison damage.
+
+***Poisonous Spittle.*** *Constitution Saving Throw:* DC 16, one creature the naga can see within 60 feet. *Failure:* 31 (7d8) Poison damage, and the target has the Blinded condition until the start of the naga’s next turn. *Success:* Half damage only.
+
+***Spellcasting.*** The naga casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 16):
+
+**At Will:** *Thaumaturgy*
+
+**1/Day Each:** *Clairvoyance*, *Cure Wounds* (level 6 version), *Flame Strike* (level 6 version), *Geas*, *True Seeing*
 
 ---
 

@@ -28,13 +28,18 @@ You have learned to cast spells through studying the mystical forces of nature. 
 
 **Druid Features**
 
-| Level | Proficiency Bonus | Class Features | Wild Shape | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | +2 | Spellcasting, Druidic, Primal Order | — | 2 | 4 | 2 | — | — |
-| 2 | +2 | Wild Shape, Wild Companion | 2 | 2 | 5 | 3 | — | — |
-| 3 | +2 | Druid Subclass | 2 | 2 | 6 | 4 | 2 | — |
-| 4 | +2 | Ability Score Improvement | 2 | 3 | 7 | 4 | 3 | — |
-| 5 | +3 | Wild Resurgence | 2 | 3 | 9 | 4 | 3 | 2 |
+| Level | Proficiency Bonus | Class Features | Wild Shape | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Druidic, Primal Order | — | 2 | 4 | 2 | — | — | — | — |
+| 2 | +2 | Wild Shape, Wild Companion | 2 | 2 | 5 | 3 | — | — | — | — |
+| 3 | +2 | Druid Subclass | 2 | 2 | 6 | 4 | 2 | — | — | — |
+| 4 | +2 | Ability Score Improvement | 2 | 3 | 7 | 4 | 3 | — | — | — |
+| 5 | +3 | Wild Resurgence | 2 | 3 | 9 | 4 | 3 | 2 | — | — |
+| 6 | +3 | Subclass feature | 3 | 3 | 10 | 4 | 3 | 3 | — | — |
+| 7 | +3 | Elemental Fury | 3 | 3 | 11 | 4 | 3 | 3 | 1 | — |
+| 8 | +3 | Ability Score Improvement | 3 | 3 | 12 | 4 | 3 | 3 | 2 | — |
+| 9 | +4 | — | 3 | 3 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 10 | +4 | Subclass feature | 3 | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
 
 ***Cantrips.*** You know two cantrips of your choice from the Druid spell list. *Druidcraft* and *Produce Flame* are recommended.
 
@@ -90,6 +95,7 @@ When choosing known forms, you may look in other sources for eligible Beasts if 
 |---|---|---|---|
 | 2 | 4 | 1/4 | No |
 | 4 | 6 | 1/2 | No |
+| 8 | 8 | 1 | Yes |
 
 ***Rules While Shape-Shifted.*** While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:
 
@@ -120,6 +126,14 @@ You gain the Ability Score Improvement feat (see “Feats”) or another feat of
 Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).
 
 In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can’t do so again until you finish a Long Rest.
+
+### Level 7: Elemental Fury
+
+The might of the elements flows through you. You gain one of the following options of your choice.
+
+***Potent Spellcasting.*** Add your Wisdom modifier to the damage you deal with any Druid cantrip.
+
+***Primal Strike.*** Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).
 
 ## Druid Spell List
 
@@ -208,6 +222,49 @@ This section presents the Druid spell list. The spells are organized by spell le
 | Water Walk | Transmutation | R |
 | Wind Wall | Evocation | C |
 
+**Level 4 Druid Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Blight | Necromancy | — |
+| Charm Monster | Enchantment | — |
+| Confusion | Enchantment | C |
+| Conjure Minor Elementals | Conjuration | C |
+| Conjure Woodland Beings | Conjuration | C |
+| Control Water | Transmutation | C |
+| Divination | Divination | R, M |
+| Dominate Beast | Enchantment | C |
+| Fire Shield | Evocation | — |
+| Freedom of Movement | Abjuration | — |
+| Giant Insect | Conjuration | C |
+| Hallucinatory Terrain | Illusion | — |
+| Ice Storm | Evocation | — |
+| Locate Creature | Divination | C |
+| Polymorph | Transmutation | C |
+| Stone Shape | Transmutation | — |
+| Stoneskin | Transmutation | C, M |
+| Wall of Fire | Evocation | C |
+
+**Level 5 Druid Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Antilife Shell | Abjuration | C |
+| Awaken | Transmutation | M |
+| Commune with Nature | Divination | R |
+| Cone of Cold | Evocation | — |
+| Conjure Elemental | Conjuration | C |
+| Contagion | Necromancy | — |
+| Geas | Enchantment | — |
+| Greater Restoration | Abjuration | M |
+| Insect Plague | Conjuration | C |
+| Mass Cure Wounds | Abjuration | — |
+| Planar Binding | Abjuration | M |
+| Reincarnate | Necromancy | M |
+| Scrying | Divination | C, M |
+| Tree Stride | Conjuration | C |
+| Wall of Stone | Evocation | C |
+
 ## Druid Subclass: Circle of the Land
 
 *Celebrate Connection to the Natural World*
@@ -224,6 +281,8 @@ Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate
 |---|---|
 | 3 | Blur, Burning Hands, Fire Bolt |
 | 5 | Fireball |
+| 7 | Blight |
+| 9 | Wall of Stone |
 
 **Polar Land**
 
@@ -231,6 +290,8 @@ Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate
 |---|---|
 | 3 | Fog Cloud, Hold Person, Ray of Frost |
 | 5 | Sleet Storm |
+| 7 | Ice Storm |
+| 9 | Cone of Cold |
 
 **Temperate Land**
 
@@ -238,6 +299,8 @@ Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate
 |---|---|
 | 3 | Misty Step, Shocking Grasp, Sleep |
 | 5 | Lightning Bolt |
+| 7 | Freedom of Movement |
+| 9 | Tree Stride |
 
 **Tropical Land**
 
@@ -245,12 +308,31 @@ Whenever you finish a Long Rest, choose one type of land: arid, polar, temperate
 |---|---|
 | 3 | Acid Splash, Ray of Sickness, Web |
 | 5 | Stinking Cloud |
+| 7 | Polymorph |
+| 9 | Insect Plague |
 
 ### Level 3: Land’s Aid
 
 As a Magic action, you can expend a use of your Wild Shape and choose a point within 60 feet of yourself. Vitality-giving flowers and life-draining thorns appear for a moment in a 10-foot-radius Sphere centered on that point. Each creature of your choice in the Sphere must make a Constitution saving throw against your spell save DC, taking 2d6 Necrotic damage on a failed save or half as much damage on a successful one. One creature of your choice in that area regains 2d6 Hit Points.
 
 The damage and healing increase by 1d6 when you reach Druid levels 10 (3d6) and 14 (4d6).
+
+### Level 6: Natural Recovery
+
+You can cast one of the level 1+ spells that you have prepared from your Circle Spells feature without expending a spell slot, and you must finish a Long Rest before you do so again.
+
+In addition, when you finish a Short Rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your Druid level (round up), and none of them can be level 6+. For example, if you’re a level 6 Druid, you can recover up to three levels’ worth of spell slots. You can recover a level 3 spell slot, a level 2 and a level 1 spell slot, or three level 1 spell slots. Once you recover spell slots with this feature, you can’t do so again until you finish a Long Rest.
+
+### Level 10: Nature’s Ward
+
+You are immune to the Poisoned condition, and you have Resistance to a damage type associated with your current land choice in the Circle Spells feature, as shown in the Nature’s Ward table.
+
+**Nature’s Ward**
+
+| Land Type | Resistance | Land Type | Resistance |
+|---|---|---|---|
+| Arid | Fire | Temperate | Lightning |
+| Polar | Cold | Tropical | Poison |
 
 ---
 

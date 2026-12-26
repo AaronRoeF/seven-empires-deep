@@ -1,4 +1,4 @@
-# Monsters, challenge rating 5 and lower: Baboon to Bulette
+# Monsters, challenge rating 10 and lower: Baboon to Bulette
 
 ## Baboon
 
@@ -120,7 +120,7 @@
 
 **Skills** Athletics +4, Deception +4
 
-**Gear** Pistol, Scimitar, Studded Leather Armor
+**Gear** Hand Crossbow, Scimitar, Studded Leather Armor
 
 **Senses** Passive Perception 10
 
@@ -130,11 +130,11 @@
 
 **Actions**
 
-***Multiattack.*** The bandit makes two attacks, using Scimitar and Pistol in any combination.
+***Multiattack.*** The bandit makes two attacks, using Scimitar and Hand Crossbow in any combination.
 
 ***Scimitar.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Slashing damage.
 
-***Pistol.*** *Ranged Attack Roll:* +5, range 30/90 ft. *Hit:* 8 (1d10 + 3) Piercing damage.
+***Hand Crossbow.*** *Ranged Attack Roll:* +5, range 30/90 ft. *Hit:* 8 (1d10 + 3) Piercing damage.
 
 **Reactions**
 
@@ -586,6 +586,51 @@ In 1 minute, the pudding can eat through 2 feet of nonmagical wood or metal.
 
 ***Gore.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature and the boar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 3 (1d6) Piercing damage and has the Prone condition.
 
+## Bone Devil
+
+*Large Fiend (Devil), Lawful Evil*
+
+**AC** 16 **Initiative** +7 (17)
+
+**HP** 161 (17d10 + 68)
+
+**Speed** 40 ft., Fly 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +8 |
+| Dex | 16 | +3 | +3 |
+| Con | 18 | +4 | +4 |
+| Int | 13 | +1 | +5 |
+| Wis | 14 | +2 | +6 |
+| Cha | 16 | +3 | +7 |
+
+**Skills** Deception +7, Insight +6
+
+**Resistances** Cold
+
+**Immunities** Fire, Poison; Poisoned
+
+**Senses** Darkvision 120 ft. (unimpeded by magical Darkness); Passive Perception 12
+
+**Languages** Infernal; telepathy 120 ft.
+
+**CR** 9 (XP 5,000; PB +4)
+
+**Traits**
+
+***Diabolical Restoration.*** If the devil dies outside the home plane of devils, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the home plane of devils.
+
+***Magic Resistance.*** The devil has Advantage on saving throws against spells and other magical effects.
+
+**Actions**
+
+***Multiattack.*** The devil makes two Claw attacks and one Infernal Sting attack.
+
+***Claw.*** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 13 (2d8 + 4) Slashing damage.
+
+***Infernal Sting.*** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil’s next turn. While Poisoned, the target can’t regain Hit Points.
+
 ## Brass Dragon Wyrmling
 
 *Medium Dragon (Metallic), Chaotic Good*
@@ -662,7 +707,7 @@ In 1 minute, the pudding can eat through 2 feet of nonmagical wood or metal.
 
 ***Rend.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 8 (1d10 + 3) Slashing damage.
 
-***Lightning Breath (Recharge 5–6)***. *Dexterity Saving Throw:* DC 12, each creature in a 40-foot-long, 5-foot-wide Line. *Failure:* 16 (3d10) Lightning damage. *Success:* Half damage.
+***Lightning Breath (Recharge 5–6).*** *Dexterity Saving Throw:* DC 12, each creature in a 40-foot-long, 5-foot-wide Line. *Failure:* 16 (3d10) Lightning damage. *Success:* Half damage.
 
 ***Repulsion Breath.*** *Strength Saving Throw:* DC 12, each creature in a 30-foot Cone. *Failure:* The target is pushed up to 30 feet straight away from the dragon and has the Prone condition.
 

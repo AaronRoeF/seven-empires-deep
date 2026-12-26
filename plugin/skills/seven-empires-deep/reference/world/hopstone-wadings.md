@@ -69,6 +69,8 @@ Roll a six-sided die when the road die shows 1. Each creature is the open rules'
 
 A farmer swears the fourteenth milestone's Skeleton walked his copper north at the new moon. Neverdry pays 3 tavars to know where; Twogates 5, half from each gate.
 
+A sealed letter from the Brine's coast came round the Rim with a salt-fish barrel, addressed to Neverdry. The carter would not walk the Spoke, so it waits behind the Two Coppers' bar for anyone going north. Inside, a duke's niece on the coast asks Neverdry to post her list of names at its well, since in a dry spell every farm for a day round queues there. Neverdry pays the carrier 1 tavar; when it is charging for water, the carrier drinks free.
+
 The Greening, a slow threat kept on a clock of six boxes, reaches the Wadings by the Spoke. Before box 3 of the Greening's clock: brambles have been planted over a milestone north of Neverdry. Offer only once the clock reaches box 3: a hedge across the Wadings road, grown overnight.
 
 ## Game master only

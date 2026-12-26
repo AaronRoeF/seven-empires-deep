@@ -36,6 +36,11 @@ Whenever you gain a Fighter level, you can replace the feat you chose with a dif
 | 3 | +2 | Fighter Subclass | 2 | 3 |
 | 4 | +2 | Ability Score Improvement | 3 | 4 |
 | 5 | +3 | Extra Attack, Tactical Shift | 3 | 4 |
+| 6 | +3 | Ability Score Improvement | 3 | 4 |
+| 7 | +3 | Subclass feature | 3 | 4 |
+| 8 | +3 | Ability Score Improvement | 3 | 4 |
+| 9 | +4 | Indomitable (one use), Tactical Master | 3 | 4 |
+| 10 | +4 | Subclass feature | 4 | 5 |
 
 ### Level 1: Second Wind
 
@@ -77,6 +82,16 @@ You can attack twice instead of once whenever you take the Attack action on your
 
 Whenever you activate your Second Wind with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks.
 
+### Level 9: Indomitable
+
+If you fail a saving throw, you can reroll it with a bonus equal to your Fighter level. You must use the new roll, and you can’t use this feature again until you finish a Long Rest.
+
+You can use this feature twice before a Long Rest starting at level 13 and three times before a Long Rest starting at level 17.
+
+### Level 9: Tactical Master
+
+When you attack with a weapon whose mastery property you can use, you can replace that property with the Push, Sap, or Slow property for that attack.
+
 ## Fighter Subclass: Champion
 
 *Pursue Physical Excellence in Combat*
@@ -92,6 +107,14 @@ Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a
 Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks.
 
 In addition, immediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.
+
+### Level 7: Additional Fighting Style
+
+You gain another Fighting Style feat of your choice.
+
+### Level 10: Heroic Warrior
+
+The thrill of battle drives you toward victory. During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.
 
 ---
 

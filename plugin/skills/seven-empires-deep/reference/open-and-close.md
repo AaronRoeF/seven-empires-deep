@@ -1,7 +1,7 @@
 # Opening and closing
 
 Opening, stopping, the slow threats and days during play, and the close. Every document call is in
-`book.md`; this file names its sections and never restates one.
+`book.md`; this file only names its sections.
 
 ## Opening a sitting
 
@@ -14,11 +14,10 @@ name to the player, and never retitle it.
 3. Where the episode stands, before any plan is read:
    - The resume block says `episode is: closed`. Give the recap (step 4) first, drawing also on the
      story's last paragraph and the sheet as it stands, so what changed last episode is in it even if its
-     closing card was never told. From episode 3's close on, when this chat holds no choice of road, offer
+     closing card was never told. From the opening's end on, when this chat holds no choice of road, offer
      the three roads from Start here's "Where you could go next" table: what each offers, risks, and what
-     may happen if it is left alone. End on that choice. After episodes 1 and 2 the next `Episode` row is the
-     plan. Then the next episode starts (Starting an episode); the closed episode's
-     plan is not read again.
+     may happen if it is left alone. End on that choice. Then the next episode starts (Starting an episode);
+     the closed episode's plan is not read again.
    - It says `open`, but the last row's "true" says the episode ends: a close was cut off after its last
      row. Resume the close recipe at step 3 (the check), with step 2's reads made now as one batch of reads.
      Do not run `clocks` again: its cells and `Signs` were saved in that last row.
@@ -41,7 +40,7 @@ The player may stop at any moment.
 - Begin the stop reply with one line on coming back:
   `To come back, here or in a new chat, paste this and say "continue": <the book's link>`. If you no longer
   hold the link, say the book's title and that it is under Artifacts.
-- Then the stop card, three lines, from the book: how far to the next level, what this sitting gained, and
+- Then the stop card, three lines, from the book: how far to the next level, or that it waits for a long rest, what this sitting gained, and
   last the question left open. The reply ends on that question; nothing follows it.
 - An open episode stays open for next time. After a close, the next opening recaps and offers the roads
   (Opening a sitting, step 3).
@@ -57,11 +56,12 @@ row in the table as read, since a book may hold two clocks or three.
 Every clock and day cell goes to the notes tab in that exchange's save, never into What happened. The
 neutral lines `clocks` prints are folded into that exchange's row (`game-master.md`, "Rolls").
 
-**The road.** On any journey, `journey --days K`, once, as the party sets out, out of sight: its `event`, and
-in `meetings` whom or what the party meets and on which day. Play each: a fight is sized and pays as any other,
-and the player may talk, hide or go round. Fit it to the country (the region's world piece).
+**The road.** On any journey, `journey --from <place> --to <place>` (with `--pace`, `--by` or the player's `--way`
+as needed), once, as the party sets out, out of sight: its days, its `event`, and in `meetings` whom or what the
+party meets and on which day. Play each: a fight is sized and pays as any other, and the player may talk, hide or
+go round. Fit it to the country.
 
-**Days.** `days --add K` for each night, journey or wait, K days on. A season is 90 days, counted from day 1
+**Days.** `days --add K` for each night, journey (its `nights`) or wait, K days on. A season is 90 days, counted from day 1
 (late spring), and is used only for the Stillmile score: `days --add K --since <the day it was last paid>`
 prints `seasons_since`. Keep that day in the score's row in Unfinished business. A collector comes after
 three unpaid seasons (`world/region-stillmile.md`).
@@ -86,8 +86,8 @@ prints that is owed to the next episode goes into `Signs` in that exchange's sav
 ## Signs, out of the player's sight
 
 `clocks` prints `signs`: each clock that moved, its new box, what the hero sees (`sees`) and where
-(`where`). Play each in the next episode's first scenes as something seen or heard: never as a roll, a
-clock or a box.
+(`where`). Play each in the first scene, from the next episode on, where the hero could see or hear it:
+never as a roll, clock or box.
 
 - Boxes 1 and 2 show only to a hero who looks: offer each once, as a sight or a rumour.
 - Box 6 comes as the piece's "What it costs to ignore" says.
@@ -100,47 +100,49 @@ clock or a box.
 
 After the last scene's last exchange, in this order:
 
-1. **The world's turn:** `clocks --tab "Game master's notes, in code" --episode E --level N`. From episode
-   4's close, add `--passed-lead <letter>` for each road not taken: the letter in the Plans table's Clock
+1. **The world's turn:** `clocks --tab "Game master's notes, in code" --episode E --level N`. When `Playing`
+   is a road's code, add `--passed-lead <letter>` for each road not taken: the letter in the Plans table's Clock
    column of each `Road` row whose Code is not `Playing`, each letter once, leaving out the taken road's
    letter.
 2. **The last row:** `turn --force-save`, whose `"true"` says the episode ends. Its save carries the clock
    cells and `Signs` with step 1's refs added, and ends with reads, each whole unless named: the resume
-   block's `chronicle tab`, Your hero and companions, the notes tab and, from episode 3's close, Unfinished
+   block's `chronicle tab`, Your hero and companions, the notes tab and, from the opening's end, Unfinished
    business's `Open` table (the resume block's `open business table` id) and People and places. Its reply goes to step 7's `--landed`.
-3. **The check:** `close-check --tab "<chronicle tab>" --plan <Playing> --anchor <stamp at last close>`,
+3. **The check:** `close-check --tab "<chronicle tab>" --plan <Playing> --anchor <stamp at last close> --level N`,
    with the first two reads' acks pasted; add `--narrated` for any award told that `award` did not print.
    Mend anything its `verify` names, and any `save_in_players_favour`, with a `correction` row before going on.
+   Each `untagged` name gets its tag at step 7.
 4. **The audit:** `audit --plans '["<older>", "<newer>", "<Playing>"]' --tab "<chronicle tab>"`, the same
    paste, with no anchor: it reads every row the tab holds. The codes are `Played`'s two, older first (fewer
-   before episode 3; `-` gives none), then `Playing`'s. It alone flags too many moments settled without a
+   early on; `-` gives none), then `Playing`'s. It alone flags too many moments settled without a
    roll. A flag is yours alone; at the next open, check your own rungs, rolls not called and costs that
    never landed. It moves no rung or target.
-5. **The roads**, at episode 3's close and every close after it (After the opening).
+5. **The roads**, at the opening's end and every close after it (After the opening).
 6. **The next tab:** `chronicle-tab`, for episode E + 1, as `book.md`, "A new What happened tab every ten
    episodes", gives it. When it prints `"new_tab": true`, the close batch is the shape given there.
-7. **The resume block:** `resume-block`, with `experience carried` from `close-check`'s `card.carry`
-   (`book.md`, "Closing an episode: one batch", part 3).
-8. **Build the closing card**, from `close-check`'s `card`: what changed (experience, items, allies,
+7. **The resume block:** `resume-block`, with `experience carried` from `close-check`'s `card.carry`, and
+   `--names` for any `untagged` (`book.md`, "Closing an episode: one batch", part 3).
+8. **Build the closing card**, from `close-check`'s `card`: what changed (experience and `next_level`, items, allies,
    discoveries, what was lost, the lasting step earned, told in your own words) and one question left
-   hanging. From episode 3's close on, it also gives the roads open from here (what each offers, risks, and
+   hanging. From the opening's end on, it also gives the roads open from here (what each offers, risks, and
    what may happen if it is left alone) and ends on the player's choice of road. With no experience this
-   episode, `experience_total` is empty: use the xp row of Start here's progress table, its Now and the
-   next level's figure in its meaning.
+   episode, `experience_total` and `next_level` are empty: use the xp row of Start here's progress table,
+   its Now and its meaning.
 9. **The close batch** (`book.md`, "Closing an episode: one batch"), with the story's paragraph and the
    roads' cells, ending with a read of the notes tab whole. Its reply goes to the next `turn`'s `--landed`.
-10. **Tell the card**, only once the close batch is accepted. If the batch is refused,
+10. **Tell the card** once the close batch is accepted. If it is refused or unanswered,
     tell nothing: `book.md`, "A refused save", says what to do.
 
 ## After the opening
 
-- Episodes 1 to 3 run their fixed plans: the Plans table's `Episode 1` to `Episode 3` rows.
-- At episode 3's close, `roads` with no `--keep`, so all three are drawn at the hero's level.
+- At the opening's end, the last `Episode` row's close, `roads` with no `--keep`, so all three are drawn at
+  the hero's level.
 - At each later close, `roads` keeps every road whose Code is not `Playing`: `--keep "Road N"` once for each.
   The player then picks the next road on the closing card, once it is told, or at the next opening.
+- A way down offered: `dungeon.md`.
 
 `roads --tab "Game master's notes, in code" --level N --weight W --episode <E + 1> --book-rows '<json>'`,
-the notes tab pasted.
+the notes tab pasted, with `--at <place> --to "Road N=<place>"` for a road leading to a place.
 
 - `--weight` is 1, plus each companion's `weight`. `--carry` is `card.carry`.
 - `--vow`: leave `--vow` out until the hero takes Brother Hugh's vow; `--vow taken` from then until a
@@ -153,8 +155,8 @@ the notes tab pasted.
 
 It prints:
 
-- `changes`: each redrawn road's new code, field `Road N`. Each is a cell in the notes tab's Plans table:
-  Road N is row N + 3, column 1.
+- `changes`: each redrawn road's new code, field `Road N`. Each is the Code cell of the `Road N`
+  row of the notes tab's Plans table.
 - `cards`: each road's card, a row of Start here's "Where you could go next" table: Road N is row N,
   columns 1 to 3.
 - `rumour`: the new line under "A rumoured item" on Start here, replacing the old one.
@@ -163,7 +165,7 @@ Write them all in the close batch, as cell changes are written at a save (`book.
 
 ## Starting an episode
 
-1. The plan: the next `Episode` row for episodes 2 and 3, or, from episode 4, the code of the road the
+1. The plan: the next `Episode` row while one is left, else the code of the road the
    player chose (Opening a sitting, step 3). Run `read-plan`. It prints `book_slots`: none, or one with its
    `category` and `row`. Read that row (Unfinished business's `Open` table, What your hero knows, the first
    or second companion, or the hero's background) and build that thread, person, companion's want or piece

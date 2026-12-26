@@ -315,7 +315,14 @@ The Character Advancement table lists the XP you need to advance to a level and 
 | 2 | 300 | +2 |
 | 3 | 900 | +2 |
 | 4 | 2,700 | +2 |
-| 5 | 6,500 | +3 |
+| 5 | 7,750 | +3 |
+| 6 | 17,750 | +3 |
+| 7 | 29,750 | +3 |
+| 8 | 44,400 | +3 |
+| 9 | 63,100 | +4 |
+| 10 | 84,400 | +4 |
+
+These are this game's figures, not the open rules': from level 5 on, each level costs a third more experience. The Proficiency Bonus is the open rules'.
 
 ### Gaining a Level
 
@@ -346,13 +353,13 @@ Your GM might start your group’s characters at a level higher than 1. It is pa
 
 ### Creating Your Character
 
-Creating a higher-level character uses the same character-creation steps outlined in this chapter and the rules for advancing beyond level 1 provided in the “Level Advancement” section. You begin with the minimum amount of XP required to reach your starting level. For example, if the GM starts you at level 10, you have 64,000 XP.
+Creating a higher-level character uses the same character-creation steps outlined in this chapter and the rules for advancing beyond level 1 provided in the “Level Advancement” section. You begin with the minimum amount of XP required to reach your starting level. For example, if the GM starts you at level 10, you have 84,400 XP.
 
 ### Starting Equipment
 
 The GM decides whether your character starts with more than the standard equipment for a level 1 character, possibly even one or more magic items. The Starting Equipment at Higher Levels table is a guide for the GM.
 
-Also, check with your GM about what equipment is available for you to buy with your starting money. For example, the firearms described in “Equipment” are too expensive for level 1 characters, but they might be available for purchase if your GM allows them.
+Also, check with your GM about what equipment is available for you to buy with your starting money.
 
 **Starting Equipment at Higher Levels**
 

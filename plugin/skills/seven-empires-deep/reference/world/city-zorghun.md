@@ -46,6 +46,8 @@ The Horngate on a fair-day eve, to watch the bowl. The milk stalls, where bargai
 
 **Levels 1 to 2: the walking herd.** Ghurna's herd walks a little further up Zorghun's Spoke toward the Stillmile each day. Herders bring it back; at dawn it sets off again. Rustlers (the rules' Scouts) trail it, and Wolves. Find out why, and turn it before it reaches the Stillmile's edge, four days out.
 
+**Levels 1 to 2, from the Brine: the brother on paper.** A woman from the Brine's coast waits by Khoru at the fairground with a voided sale paper. Her brother was sold on it and brought inland to a tannery to work off his price. The paper never bound him in Zorghun, since he owed nothing, but nobody told him. He thanks the tanner for every meal, and in Zorghun thanks is a debt, so by the tanner's sums he owes more each year. The tanner paid 40 tavars for the paper, wants them back from somebody, and keeps two Mastiffs. She also carries the coast's list of names: anyone on it sent west with a salt camp earns the finder 10 tavars, half what a duke's niece pays on the coast, since the camp does the carrying.
+
 **Levels 3 to 4: the sinking course.** The race course caves in under the runners: an Ankheg (challenge 2, the rules' measure of danger) is digging under the fairground. The Ring will not move the race. The tanners want it dead; Quits's priests want it fed. Whoever ends it is asked to run that evening.
 
 **Level 5: the herd-lord's voice.** A rider from the south claims the old herd-lord's voice and calls the herd home. His proof is a bridle in the Rider-Mounds, and its owner has not let go.

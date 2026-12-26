@@ -9,6 +9,10 @@ from pathlib import Path
 import dice
 
 RULES = Path(__file__).resolve().parent / "data" / "rules.json"
+# The highest level this game plays (the owner). The level table in rules.json runs on to 20 so a book an earlier build
+# carried past 10 still opens; no level above this one is earned, waits for a long rest or takes hold (xp.py), and a
+# hero card above it arrives at it (herocard.py).
+TOP_LEVEL = 10
 
 
 @lru_cache(maxsize=1)

@@ -27,10 +27,15 @@ Copyright © 2026 Aaron Fulkerson. All rights reserved.
 - `skills/seven-empires-deep/reference/opening-episode.md`
 - `skills/seven-empires-deep/reference/feedback.md`
 - `skills/seven-empires-deep/reference/telling.md`
+- `skills/seven-empires-deep/reference/player-words.md`
+- `skills/seven-empires-deep/reference/dungeon.md`
+- `skills/seven-empires-deep/reference/hero-card.md`
+- `skills/seven-empires-deep/reference/crossing.md`
 - `skills/seven-empires-deep/scripts/*.py`
 - `skills/seven-empires-deep/scripts/data/sealed.json`
 - `skills/seven-empires-deep/scripts/data/threats.json`
 - `skills/seven-empires-deep/scripts/data/maker.json`
+- `skills/seven-empires-deep/scripts/data/places.json`
 - `README.md`
 
 ## Mixed
@@ -44,3 +49,4 @@ Files that hold both. Which parts are which is said for each below. The rules te
 - `skills/seven-empires-deep/reference/rules-sheet.md`: the rules we play by. Each rule from the System Reference
   Document 5.2.1 gives its page; each number of ours is marked ours.
 - `skills/seven-empires-deep/scripts/data/tables.json`: from the System Reference Document 5.2.1 come a fight's creatures (each one's name, challenge rating and experience points), the magic items among the lasting steps (each one's name and rarity: Potions of Healing, Potion of Climbing, Bead of Nourishment, Sentinel Shield, Bag of Tricks, Robe of Useful Items, Folding Boat, Ring of Animal Influence, Horseshoes of Speed and Cape of the Mountebank), and the stat-block names a few lines use for the people and beasts in them (Cultist, Mule, Skeleton); everything else in it, the lines themselves included, is ours.
+- `skills/seven-empires-deep/scripts/data/dungeons.json`: from the System Reference Document 5.2.1 come the names of the creatures each ruin's groups are drawn from, the magic items its treasure names (each one's name and rarity), and the traps' names; the patterns, the stocking table, the wandering and rest rules and every other word are ours, and the lines quoted from the world's files are the world's, which is ours.

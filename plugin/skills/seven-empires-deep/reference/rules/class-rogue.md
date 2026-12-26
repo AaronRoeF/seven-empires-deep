@@ -41,6 +41,11 @@ You know how to strike subtly and exploit a foe’s distraction. Once per turn, 
 | 3 | +2 | Rogue Subclass, Steady Aim | 2d6 |
 | 4 | +2 | Ability Score Improvement | 2d6 |
 | 5 | +3 | Cunning Strike, Uncanny Dodge | 3d6 |
+| 6 | +3 | Expertise | 3d6 |
+| 7 | +3 | Evasion, Reliable Talent | 4d6 |
+| 8 | +3 | Ability Score Improvement | 4d6 |
+| 9 | +4 | Subclass feature | 5d6 |
+| 10 | +4 | Ability Score Improvement | 5d6 |
 
 You don’t need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn’t have the Incapacitated condition, and you don’t have Disadvantage on the attack roll.
 
@@ -90,6 +95,14 @@ To use this effect, you must have a Poisoner’s Kit on your person.
 
 When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack’s damage against you (round down).
 
+### Level 7: Evasion
+
+You can nimbly dodge out of the way of certain dangers. When you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can’t use this feature if you have the Incapacitated condition.
+
+### Level 7: Reliable Talent
+
+Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.
+
 ## Rogue Subclass: Thief
 
 *Hunt for Treasure as a Classic Adventurer*
@@ -111,6 +124,12 @@ You’ve trained to get into especially hard-to-reach places, granting you these
 ***Climber.*** You gain a Climb Speed equal to your Speed.
 
 ***Jumper.*** You can determine your jump distance using your Dexterity rather than your Strength.
+
+### Level 9: Supreme Sneak
+
+You gain the following Cunning Strike option.
+
+***Stealth Attack (Cost: 1d6).*** If you have the Hide action’s Invisible condition, this attack doesn’t end that condition on you if you end the turn behind Three-Quarters Cover or Total Cover.
 
 ---
 

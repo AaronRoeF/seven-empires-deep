@@ -79,6 +79,16 @@
     "costs": "your action",
     "does": "Steadies someone who is down, so they do not die."
    }
+  ],
+  "limits": [
+   {
+    "tag": "keeps-word",
+    "words": "keeps a promise once it is given"
+   },
+   {
+    "tag": "no-abandon",
+    "words": "never leaves the helpless in danger"
+   }
   ]
  },
  "check": {

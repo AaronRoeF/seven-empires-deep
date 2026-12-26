@@ -38,6 +38,11 @@ You have unearthed Eldritch Invocations, pieces of forbidden knowledge that imbu
 | 3 | +2 | Warlock Subclass | 3 | 2 | 4 | 2 | 2 |
 | 4 | +2 | Ability Score Improvement | 3 | 3 | 5 | 2 | 2 |
 | 5 | +3 | — | 5 | 3 | 6 | 2 | 3 |
+| 6 | +3 | Subclass feature | 5 | 3 | 7 | 2 | 3 |
+| 7 | +3 | — | 6 | 3 | 8 | 2 | 4 |
+| 8 | +3 | Ability Score Improvement | 6 | 3 | 9 | 2 | 4 |
+| 9 | +4 | Contact Patron | 7 | 3 | 10 | 2 | 5 |
+| 10 | +4 | Subclass feature | 7 | 4 | 10 | 2 | 5 |
 
 When you gain certain Warlock levels, you gain more invocations of your choice, as shown in the Invocations column of the Warlock Features table.
 
@@ -78,6 +83,12 @@ You gain a Warlock subclass of your choice. The Fiend Patron subclass is detaile
 ### Level 4: Ability Score Improvement
 
 You gain the Ability Score Improvement feat (see “Feats”) or another feat of your choice for which you qualify. You gain this feature again at Warlock levels 8, 12, and 16.
+
+### Level 9: Contact Patron
+
+In the past, you usually contacted your patron through intermediaries. Now you can communicate directly; you always have the *Contact Other Plane* spell prepared. With this feature, you can cast the spell without expending a spell slot to contact your patron, and you automatically succeed on the spell’s saving throw.
+
+Once you cast the spell with this feature, you can’t do so in this way again until you finish a Long Rest.
 
 ## Eldritch Invocation Options
 
@@ -147,6 +158,16 @@ You can breathe underwater, and you gain a Swim Speed equal to your Speed.
 
 You can also cast *Water Breathing* once without expending a spell slot. You regain the ability to cast it in this way again when you finish a Long Rest.
 
+### Gift of the Protectors
+
+*Prerequisite: Level 9+ Warlock, Pact of the Tome Invocation*
+
+A new page appears in your *Book of Shadows* when you conjure it. With your permission, a creature can take an action to write its name on that page, which can contain a number of names equal to your Charisma modifier (minimum of one name).
+
+When any creature whose name is on the page is reduced to 0 Hit Points but not killed outright, the creature magically drops to 1 Hit Point instead. Once this magic is triggered, no creature can benefit from it until you finish a Long Rest.
+
+As a Magic action, you can erase a name on the page by touching it.
+
 ### Investment of the Chain Master
 
 *Prerequisite: Level 5+ Warlock, Pact of the Chain Invocation*
@@ -170,6 +191,12 @@ When you cast *Find Familiar*, you infuse the summoned familiar with a measure o
 You have received knowledge from an elder entity of the multiverse, allowing you to gain one Origin feat of your choice (see “Feats”).
 
 ***Repeatable.*** You can gain this invocation more than once. Each time you do so, choose a different Origin feat.
+
+### Lifedrinker
+
+*Prerequisite: Level 9+ Warlock, Pact of the Blade Invocation*
+
+Once per turn when you hit a creature with your pact weapon, you can deal an extra 1d6 Necrotic, Psychic, or Radiant damage (your choice) to the creature, and you can expend one of your Hit Point Dice to roll it and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point).
 
 ### Mask of Many Faces
 
@@ -239,6 +266,18 @@ Choose one of your known Warlock cantrips that requires an attack roll. When you
 
 You gain the Extra Attack feature for your pact weapon only. With that feature, you can attack twice with the weapon instead of once when you take the Attack action on your turn.
 
+### Visions of Distant Realms
+
+*Prerequisite: Level 9+ Warlock*
+
+You can cast *Arcane Eye* without expending a spell slot.
+
+### Whispers of the Grave
+
+*Prerequisite: Level 7+ Warlock*
+
+You can cast *Speak with Dead* without expending a spell slot.
+
 ## Warlock Spell List
 
 This section presents the Warlock spell list. The spells are organized by spell level and then alphabetized, and each spell’s school of magic is listed. In the Special column, *C* means the spell requires Concentration, *R* means it’s a Ritual, and *M* means it requires a specific Material component.
@@ -303,6 +342,28 @@ This section presents the Warlock spell list. The spells are organized by spell 
 | Tongues | Divination | — |
 | Vampiric Touch | Necromancy | C |
 
+**Level 4 Warlock Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Banishment | Abjuration | C |
+| Blight | Necromancy | — |
+| Charm Monster | Enchantment | — |
+| Dimension Door | Conjuration | — |
+| Hallucinatory Terrain | Illusion | — |
+
+**Level 5 Warlock Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Contact Other Plane | Divination | R |
+| Dream | Illusion | — |
+| Hold Monster | Enchantment | C |
+| Mislead | Illusion | C |
+| Planar Binding | Abjuration | M |
+| Scrying | Divination | C, M |
+| Teleportation Circle | Conjuration | M |
+
 ## Warlock Subclass: Fiend Patron
 
 *Make a Deal with the lower planes*
@@ -323,6 +384,18 @@ The magic of your patron ensures you always have certain spells ready; when you 
 |---|---|
 | 3 | Burning Hands, Command, Scorching Ray, Suggestion |
 | 5 | Fireball, Stinking Cloud |
+| 7 | Fire Shield, Wall of Fire |
+| 9 | Geas, Insect Plague |
+
+### Level 6: Dark One’s Own Luck
+
+You can call on your fiendish patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add 1d10 to your roll. You can do so after seeing the roll but before any of the roll’s effects occur.
+
+You can use this feature a number of times equal to your Charisma modifier (minimum of once), but you can use it no more than once per roll. You regain all expended uses when you finish a Long Rest.
+
+### Level 10: Fiendish Resilience
+
+Choose one damage type, other than Force, whenever you finish a Short or Long Rest. You have Resistance to that damage type until you choose a different one with this feature.
 
 ---
 

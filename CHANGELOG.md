@@ -5,6 +5,10 @@ carries over to every later one.
 
 ---
 
+## [2026-12-26] — v0.7.0 — Heroes reach level 10, with levels slower after level 4. Dungeons with a map. A new coast in the far west. Bring a hero from another game, and let two players' heroes meet. A hit point bar, dice lines that are easier to read, and the words settings, help, status and "Where can I go?". No gunpowder.
+- Source commit: e4102cc
+
+
 ## [2026-12-25] — v0.6.0 — The game is renamed Seven Empires Deep; Brother Hugh stays the character. First public release.
 - Source commit: c91b8e7
 

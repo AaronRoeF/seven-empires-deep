@@ -1,7 +1,8 @@
 # The book
 
-The player's saved game is one Claude doc of eight tabs. You, the game master, read it and write it with the
-document tools; the player stays in the chat and never needs to open it. Every call below was run, in
+The player's saved game is one Claude doc of eight tabs, and a ninth once the hero goes into a dungeon.
+You, the game master, read it and write it with the document tools; the player stays in the chat and never
+needs to open it. Every call below but the Map tab's and the Dungeon row's (not yet run live) was run, in
 exactly the form given, against a real doc (tests/live/book-recipe.md has each one by number), with one
 exception: the creation call. The one that ran made the tabs of the first layout; the layout now has two
 more tables, the names table in People and places and the rulings row in How you like to play, and both
@@ -25,10 +26,11 @@ book").
 | a1 | Your hero and companions | One heading and one table per character: Saved as, Now, What it means |
 | a2 | What happened | One heading and one table per episode; one row per saved moment |
 | a3 | Unfinished business | Open quests, promises and debts with what each is worth; finished ones |
-| a4 | People and places | Everyone so far: one table of names only. What your hero knows: name, who or what, where, notes |
+| a4 | People and places | Everyone so far: each name, its tag and what that person thinks of the hero. What your hero knows: name, who or what, where, notes |
 | a5 | The story so far | One paragraph per finished episode |
-| a6 | How you like to play | The player's choices, the last row naming the rulings' topics; rulings, one line each under a heading for the topic |
+| a6 | How you like to play | The player's choices, the Rulings row naming the rulings' topics; rulings, one line each under a heading for the topic |
 | a7 | Game master's notes, in code | Plans, Counts, Steps, Sealed notes, all under neutral labels |
+| a601 | Map | Only once the hero has gone into a dungeon: one heading and table per dungeon, a row per room seen |
 
 Every tab opens with one plain sentence saying what it is for. Nothing the player sees uses the words of
 the bookkeeping.
@@ -83,12 +85,45 @@ In a new chat, the first `turn` takes `--n <last entry + 1>` (The check).
 - `"kind"`: the row's Kind. `play` is the default and every ordinary turn; the others are `correction`,
   `player-edit`, `player-rolled` and `feedback` (`feedback.md`).
 - `"tests"`: the d20 tests, each one that passes or fails (below).
-- `"rolls"`: the other dice, damage or a world roll, each `{"label", "expr", "side"}`.
+- `"rolls"`: the other dice, damage or a world roll, each `{"label", "expr", "side"}`, and `"damage": true` on
+  damage, so it is shown as damage (a free `roll` takes `--damage`).
 - `"changes"`: what changed, each `{"field", "before", "after"}`.
+- `"limits"`: the hero's limit tags, as the opening's check prints them (`limits`); `[]` for a hero with none.
+- `"acts"`: with any limit but `other`: the tags of every limit what the hero does here would break, whether
+  this hero holds it or not; `[]` for none. A lie is `no-lies`, striking a foe who has not seen the hero is
+  `unseen-strike` (The character sheet, "Limits").
+- `"agreed"`: the tags in `"acts"` the player chose to break, once asked and told what each breaks. An act that
+  breaks one of the hero's limits without it is refused.
+- `"kept"`: the hero kept a limit and it cost something real (a lost chance, harm taken, a foe escaped):
+  `{"limit": "<tag>", "cost": "<a few words>", "inspiration": "<the sheet's inspiration cell: yes or no, - with no
+  such row>"}`. `turn` writes `inspiration: no → yes` and prints `inspiration`, a line to show whole; or
+  `no_inspiration`, why none (the hero has it, or gained it so this scene).
+- `"leaves"`: who left a foe it fought hand to hand; `"casts"`: each spell slot spent, in a fight or not ("In a
+  fight" gives both).
+- `"names"`: each name this exchange adds to People and places, and each old name it offers with no tag yet:
+  `{"name", "tag"}` ("Names and rulings"). In a chat opened under this build a name without a tag is refused.
+  Add `"thinks"`, a few plain words, at most eight, on how that person sees the hero, when it is first clear
+  and whenever it changes, with the name and its tag again (`telling.md`, "The world answers"). A place the
+  world holds takes its tag from the script: leave the tag out, or give the script's. A place the story makes
+  adds `"far"` once, how far it lies from a place the world holds, in days on foot:
+  `{"from": "Hopstone", "days": 0.5}`. The script writes it in the How far cell and counts from it after.
+- `"at"`: where the hero is, a place the world or the book holds, or `{"place": "...", "spot": "<a few words
+  for where in it>"}` when that matters. When a scene opens or the place changes, `turn` prints `where_line`
+  (`telling.md`, "How it looks") and `ways`, the places one road away with their tags and days on foot. A turn
+  with no `"at"` gets neither.
+- `"dungeon"`: what the hero does in a dungeon offered or open, `{}` to look about (`dungeon.md`).
+
+In a chat whose opening check ran under this build, every turn gives `"limits"`, and `"casts"` whenever a slot
+count goes down, in a fight or not; every fight round gives all three, each `[]` when empty. Only a chat begun
+under an older build may leave them out, outside a fight. Outside a fight an exchange is one turn: a second slot
+spell by one caster is its own exchange.
 
 A test takes:
 
-- `"label"`: the words shown before its dice (`Mara climbs the wall`).
+- `"label"`: the words shown before its dice (`Mara climbs the wall`). On a roll behind the screen (`"side":
+  "other"`), a neutral label: `Roll`, `Foe roll` or `World roll`, with a capital letter or a number after it if
+  wanted (`Foe roll A`). As the player can open the call, `turn` refuses any other, and a free `roll` or `test`
+  behind the screen takes its `--label` in the same form.
 - `"mod"`: a number already recorded as a modifier, added to the d20 as it is: an action's to-hit as the sheet
   gives it, a companion's as its sheet or stat block records it, or an enemy's from its stat block.
 - `"score"`: in place of `"mod"`, for a hero's ability roll with no recorded to-hit: the ability score as this
@@ -102,7 +137,8 @@ A test takes:
 - `"rung"`, or `"target"` with `"attack"` or `"against"`: what it is rolled against (below).
 - `"mode"`: advantage or disadvantage (below).
 - `"hidden"`: true for a roll the player does not see; it is logged under `"neutral"`.
-- `"neutral"`: the label a hidden roll is logged under (`World roll A`); text, and only with `"hidden"`.
+- `"neutral"`: the label a hidden roll is logged under (`World roll A`), a neutral label like its `"label"`; only
+  with `"hidden"`.
 - `"side"`: whose the roll is, never left out: `"player"` for the hero's or a companion's, shown in `lines`;
   `"other"` for anyone else's (a foe's, a bystander's, a hidden world roll), written whole in the Dice cell
   and left out of `lines` (`game-master.md`, "Behind the screen"). An initiative roll and a death save are always
@@ -111,6 +147,7 @@ A test takes:
   takes `--side player` or `--side other`.
 - `"planned"`: the id of the planned moment the roll settles (the row reads `planned moment <id>`).
 - `"bypass"`: why a planned moment was settled without a roll (the row reads `no roll needed: <reason>`).
+- `"free_attack"`: on a free attack (an attack, `"attack": true`), the name of the one that left ("In a fight").
 - `"rolled"`: in reduced mode, the dice the player rolled and told you, in order: one whole number, or two for
   advantage or disadvantage (`[4, 17]`). Only with kind `player-rolled`, where every test and roll must carry
   it; any other kind refuses it.
@@ -141,13 +178,25 @@ typed. Each of these refusals comes before any die is rolled.
 
 What `turn` prints, besides `rows` and the resume block's text (below):
 
-- `lines`: the player's side's rolls, each as it is to be shown; a roll with `"side": "other"` is not in it.
+- `lines`: the player's side's rolls, each as the Dice cell keeps it; a roll with `"side": "other"` is not in it.
+- `shown`: the same rolls in the same order, each as it is to be shown (`telling.md`, "How it looks"). A free
+  `roll` or `test` prints its own `shown` beside its `line`. With no `shown` printed (an older script), show
+  `lines`.
 - `save_now`: true when this exchange is saved now.
 - `folded`: how many rolls made since the last row it took into this row: those of `roll`, `test`, `fate`,
   `defeat`, `death-saves` and `journey`, and the world's out-of-sight lines (`World roll A: 4`). They are in
-  the row; they are not in `lines`, and are not shown again.
+  the row; they are not in `lines` or `shown`, and are not shown again.
 - `message`, only when there is one: something to tell the player plainly, in your own words. It says when
   rolls made before the last save were dropped, or when held fight rounds were lost.
+- `notes`, only when there are any: for you, never said, such as a slot count to write as a number in this save.
+- `status_lines`: in every round of a fight, and whenever a change moves hit points: the hero's hit point line,
+  then each companion's, each shown whole, as printed (`telling.md`, "How it looks").
+- `card`: the settings card, once in a book's life (`telling.md`, "How it looks").
+- `names_ops` and `talk_ops`, at a save only: the ops of one member each, on People and places and on How you
+  like to play, put in this save as given ("Names and rulings"). `--resend` gives them again for the save it
+  sends again. `names_note`: the script could not build `names_ops`; it says what to do.
+- `dungeon_members`, at a save only: whole members, on Game master's notes and the Map tab, put in this save as
+  given; `--resend` gives them again. With `"dungeon"`, also `dungeon` and `ways_on` (`dungeon.md`).
 
 ## The character sheet
 
@@ -165,6 +214,43 @@ level-up, and add or take out a row when a usable thing is gained or lost, in th
 - **A book with no such table** (any made before 0.5.0): add it in the first save after the opening. One member on
   Your hero and companions:
   `{"op": "insert", "target": {"kind": "blocks", "ids": ["<the tab's first paragraph>"]}, "side": "after", "source": {"as": "markdown", "from": {"kind": "inline", "content": "## Ready for a fight\n\n| What | Costs | What it does |\n| --- | --- | --- |\n| ... | ... | ... |"}}}`.
+### Limits
+
+The hero's limits are things this hero will not do: up to three lines under the hero's table, `Limit: <tag>: <plain
+words>`, such as `Limit: unseen-strike: never strikes a foe who has not seen him`. The tag comes from this table;
+`other` may be on more than one line.
+
+| Tag | What it means |
+| --- | --- |
+| `unseen-strike` | Never strikes a foe who has not seen the hero |
+| `mercy` | Spares a foe who yields or runs |
+| `no-lies` | Never tells a lie |
+| `keeps-word` | Never breaks a promise once given |
+| `no-abandon` | Never leaves the helpless in danger |
+| `no-theft` | Takes nothing that is not the hero's |
+| `no-innocents` | Never harms someone who is no threat |
+| `no-flight` | Never runs from a fight while a friend still stands |
+| `other` | A limit in the player's own words, which no script can check |
+
+- A limit counts in talk as in a fight. For `other`, and anything a script cannot see, read the limits before
+  any act that might touch one, and ask.
+- A new hero: when the hero is made, propose up to three that fit the hero's alignment and background, in plain
+  words; the player may take, change or refuse each. The hero object holds them as `"limits": [{"tag": "...",
+  "words": "..."}]`. The ready hero's are on its sheet.
+- Every hero made from 0.7.0 has an `inspiration` row: `yes` while the hero has Heroic Inspiration. A new hero
+  starts with what the open rules give its kind ("Human characters start each day with Heroic Inspiration"): a
+  Human `yes`, any other `no`; `new-book` writes it. Spending it to roll a die again is `inspiration: yes → no`; a
+  feature that gives it (Resourceful, after a long rest) is `no → yes`.
+- `mercy`: a free attack on a foe running from the hero is an act against it ("In a fight", `"leaves"`).
+- **A sheet with no Limit lines** (any book before 0.7.0) plays as before. At an opening whose check prints a
+  `game_version` book older than the one running, if the sheet's own words already say something the hero never
+  does, write it as a limit line with the closest tag in the next save, and tell the player so in one sentence.
+  One member on Your hero and companions:
+  `{"op": "insert", "target": {"kind": "blocks", "ids": ["<the hero's table>"]}, "side": "after", "source": {"as": "markdown", "from": {"kind": "inline", "content": "Limit: <tag>: <the sheet's words>"}}}`.
+- **A sheet with no inspiration row:** the save that first changes `inspiration` adds it at the end of the
+  hero's table, with that value in place of `yes`:
+  `{"op": "insert", "target": {"kind": "blocks", "ids": ["<the hero's table>"]}, "side": "end", "source": {"as": "blocks", "from": {"kind": "inline", "content": [{"type": "row", "content": [{"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "inspiration"}]}]}, {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "yes"}]}]}, {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "Heroic Inspiration: yes while the hero has it"}]}]}]}]}}}`.
+
 - **A Ruling that gives another page as the sheet**, made in play by an older version: that page is no longer kept.
   Give `sheet_link` instead, say so once, and put it in the Ruling in place of the old link. A map page the player
   asked for is kept as the Ruling says.
@@ -181,6 +267,7 @@ level-up, and add or take out a row when a usable thing is gained or lost, in th
 
    The hero object may hold `"quick"`, the rows of "Ready for a fight" (The character sheet), each
    `{"what": "...", "costs": "...", "does": "..."}`: a hero the player built always has it; the ready hero has its own.
+   It may hold `"limits"` (The character sheet, "Limits") and `"inspiration"` (`yes` or `no`; left out, a Human starts with `yes` and any other hero `no`).
 
    A party is the hero and up to two companions, each of weight 1 or 0.5; more is refused before any die
    is rolled.
@@ -212,10 +299,14 @@ campaign has run.
 3. One `batch` of seven reads, which `hugh.py` builds from the first two results, pasted as they came:
 
    ```
-   hugh.py opening-reads <<'READ'
+   hugh.py opening-reads <<'<fresh end word>'
    <the results of calls 1 and 2, pasted>
-   READ
+   <fresh end word>
    ```
+
+   `<fresh end word>` is never used as written. For each call, make up an end word of ten letters and digits,
+   never one written in any file; check that no line of the pasted text is that word; keep it in single quotes,
+   so nothing in the block is read.
 
    Send what it prints as it is: `batch` with its `container` and its `batch`. The seven reads, in order:
 
@@ -224,9 +315,9 @@ campaign has run.
    | Your hero and companions | whole | the party |
    | The resume block's `chronicle tab` | from the `episode table` on | the current episode's table; just after a close, the old table, then the new heading and its empty table |
    | Unfinished business | the `open business table` only | what is still open, not what is finished |
-   | People and places | the `names table` only | the names, not what the hero knows of each |
+   | People and places | the `names table` only | the names, their tags and what each thinks of the hero, not what the hero knows of each |
    | The story so far | from `story from` on | the last two paragraphs |
-   | How you like to play | the `choices table` only | the choices; its last row, "Rulings so far, by topic", names the rulings' headings |
+   | How you like to play | the `choices table` only | the choices; its Rulings row, "Rulings so far, by topic", names the rulings' headings |
    | Game master's notes, in code | whole | the plans, counts, steps and sealed notes |
 
    A read member is `{"verb": "read", "ref": {"object": "node", "id": "<the tab's node>"}, "engine": "prose",
@@ -235,8 +326,8 @@ campaign has run.
 
 Where the resume block gives an id as `-` (a new book, or a new What happened tab) or short (`.89`), the read
 is of that tab whole. At the next save, write in each id the whole read showed. The rulings themselves are not
-part of the opening: when a topic on that last row comes up in play, read How you like to play whole. The design asks
-an opening for the rulings' headings and the topics in play; this reads the headings from that last row,
+part of the opening: when a topic on the Rulings row comes up in play, read How you like to play whole. The design asks
+an opening for the rulings' headings and the topics in play; this reads the headings from that row,
 and the topics only once one is in play, because which topics are in play is not known until the scene
 starts.
 
@@ -259,12 +350,13 @@ short id is refused.
 ### The check
 
 Paste the whole results of calls 2 and 3 into one command, every ack in them, as they came, xml and all: the
-sheets in call 3's reply are what the entries are checked against. Nothing is retyped:
+sheets in call 3's reply are what the entries are checked against. Nothing is retyped (the end word: Opening,
+step 3):
 
 ```
-hugh.py verify --tab "<chronicle tab>" <<'READ'
+hugh.py verify --tab "<chronicle tab>" <<'<fresh end word>'
 <the results of calls 2 and 3, pasted>
-READ
+<fresh end word>
 ```
 
 The anchor is the resume block's `stamp at last close`, taken from the paste (`--anchor` overrides it). The
@@ -284,6 +376,9 @@ that tab whole. Anything else names the rows at fault. Mend it in three steps:
    stamp) and, in a new chat, `--n <last entry + 1>`. A row the check names again after its correction is not
    mended twice.
 
+When it gives `card` (a book past its first scene that has never shown it), show it at this opening, after the
+recap, above the choices; the next save writes its row (`talk_ops`).
+
 Its `versions` are each tab's revision as read: keep them for the next save's `tab versions`. `audit --tab` and
 `close-check --tab` take the same paste, and refuse a tab name that is not a What happened tab.
 
@@ -294,9 +389,18 @@ came out in words, and its `changes`. Never roll it again, and never let what th
 Quote marks need no care: a row is stamped as the book will hold it, and a row from before 0.5.0 whose straight
 marks the book turned curly passes. An old book's earlier rows, before the last close, are never checked again.
 
-The check also prints `game_version`, the version that last saved the book and the one running: it is for the
-scripts, and is never said. When it prints `note`, say the note once, as it stands, in a line of its own before
+The check also prints `limits`, the sheet's limit tags (The character sheet, "Limits"): give them to every turn as
+`"limits"` and to `award` as `--limits`. And it prints `game_version`, the version that last saved the book and
+the one running: it is for the scripts, and is never said. When it prints `note`, say the note once, as it stands, in a line of its own before
 the recap; the game plays on as usual.
+
+When it also prints `ruling` (a book last saved before 0.7.0), that `note` is all the player is told of it. The
+`ruling` is one Ruling, given once in a book's life: the first save's `talk_ops` write it at the end of How you like
+to play, after every ruling already there, with its topic, `Settled by the rules`, on the Rulings row. No ruling
+already in the book is changed or removed. Only when that save gives no `talk_ops`, write it yourself in that
+save, as a ruling on a new topic ("Names and rulings"), its words exactly as printed. A save carrying it that is
+refused is mended as any other ("A refused save"): built again, it holds the Ruling's heading and line alone. A
+"None yet." sentence left beside it stays; leave it.
 
 ### A book made by an older version
 
@@ -309,6 +413,13 @@ in Start here's "Where you could go next". Where such a road's risk would be tol
 `hugh.py leads <the road's code in the Plans table>` instead. From episode 3's close on, the roads the close draws
 still write every card afresh. Find every row by what the read shows, never by a fixed number: a book made by
 0.1.0 holds one more choice row.
+
+A book made before 0.7.0 has a names table of one column, and no settings card row: `turn`'s `names_ops` adds
+each column the table lacks (Tag, Thinks of the hero, How far) the first time a name is written, and the check
+gives `card` and `ruling` at its first opening (The check). An empty or `-` Thinks of the hero or How far cell means no view yet, or no
+place the story made. A pace
+written in other words than `brisk`, `steady` or `slow` is read as the nearest of the three and left as written
+until the player changes it.
 
 ## Saving: one batch, three parts
 
@@ -373,12 +484,13 @@ tab that changes, usually these three. A refusal of any part refuses the whole b
 ```
 
 Leave out a member with nothing to change. The resume block keeps its id when replaced as text. The next turn's
-`--landed` takes the reply (part 3). Only in the long form, paste the batch you sent and its reply into one command:
+`--landed` takes the reply (part 3). Only in the long form, paste the batch you sent and its reply into one command
+(the end word: Opening, step 3):
 
 ```
-hugh.py saved --versions '<the turn's resume.state.versions: what this save wrote into the block>' <<'SAVE'
+hugh.py saved --versions '<the turn's resume.state.versions: what this save wrote into the block>' <<'<fresh end word>'
 <the batch sent, then its reply, as they are>
-SAVE
+<fresh end word>
 ```
 
 It gives `versions`, each tab's revision after the save (from each written member's `rev` in the reply's
@@ -399,23 +511,32 @@ write, so a read-back can ride in the save itself.
 
 ### Names and rulings
 
-- Someone or somewhere new: in the save that first names them, add a row to the names table, as the turn's
-  rows are added, with one cell. Their details go in What your hero knows.
+- Someone or somewhere new: the turn that first names them gives `"names"`; so does a turn that offers an
+  old name with no tag yet. In the save, `turn` gives `names_ops`: the ops of one member on People and places,
+  as given. They add each new row with its Tag, two to six plain words (the world file's own words for a name
+  it holds), give an old row its tag, write or change a Thinks of the hero cell, write a made place's How far
+  cell, and first add any column the table lacks. Their details go in What your hero knows. Only when `turn` gives `names_note` instead, add the rows by hand, as
+  below, with a cell for each column the table has:
 
   ```json
   {"verb": "update", "ref": {"object": "node", "id": "<People and places node>"}, "engine": "prose",
    "payload": {"ops": [
      {"op": "insert", "target": {"kind": "blocks", "ids": ["<names table>"]}, "side": "end",
       "source": {"as": "blocks", "from": {"kind": "inline", "content": [{"type": "row", "content": [
-        {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "Old Tam"}]}]}]}]}}}
+        {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "Twogates"}]}]},
+        {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "a halfling farm on the road south"}]}]},
+        {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "-"}]}]},
+        {"type": "cell", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "-"}]}]}]}]}}}
    ]}}
   ```
 - A ruling on a topic not yet in the book: one member on How you like to play, in the save that makes it.
-  Insert the topic's heading and the ruling at the end of the tab, and replace the choices table's last cell
-  (`none yet`, or the topics so far) with the topics so far and the new one. The choices table's last row is
-  its row count, one more than the number of choices it holds, counted from the read: row 2 in a ready book,
+  Insert the topic's heading and the ruling at the end of the tab, and replace the Rulings row's second cell
+  (`none yet`, or the topics so far) with the topics so far and the new one. The Rulings row ("Rulings so far,
+  by topic") is one more than the number of choices above it, counted from the read: row 2 in a ready book,
   which has one choice, row 6 in a book made from all five questions, and row 4 in this example, whose book has
-  three; a book made by 0.1.0 holds one choice more. The first ruling also replaces the sentence that says
+  three; a book made by 0.1.0 holds one choice more. A row added later goes at the end of the table, after the
+  Rulings row, and never moves it: the settings card's (`turn`'s `talk_ops`), or a setting the book has no row
+  for, inserted as a names row is, with its two cells. The first ruling also replaces the sentence that says
   there are none:
 
   ```json
@@ -453,39 +574,100 @@ and `staked`: whether death is staked. A fight that is not `ok` is changed until
 hero's or a companion's hit points reach 0. When it saves, its `rows` hold every held round; insert them all. A
 player who stops in between is saved first (`open-and-close.md`, "Stopping").
 
+Every round's spec gives `"limits"` (What `hugh.py turn` is given), `"leaves"` and `"casts"`, each `[]` when empty:
+
+- `"leaves"`: every creature that left a foe it fought hand to hand by its own movement, fleeing and breaking off
+  included (`rules-sheet.md`, sections 7 and 13): `{"who": "<the one leaving>", "left": "<the foe left>", "seen":
+  true or false (the foe left can see it), "careful": true or false (it withdrew with care: the Disengage action,
+  or a feature that moves it without drawing a free attack)}`. Each one seen and not careful gives the one left a
+  free attack: put it in `"tests"`, `"attack": true` and `"free_attack": "<who>"`, before the rest. `turn` refuses
+  a round that lacks one, or has one no leave gives. Foes take theirs; the player's side takes its own unless a
+  standing order holds it. A leave may add:
+  - `"reaction": "spent"` when the one left has no reaction this round (it took a free attack already, cast a
+    spell on another's turn, or cannot act), or `"held"` when a standing order keeps it for something else. A
+    creature takes one free attack a round: when two leave it, it strikes at one and the other leave is `"spent"`.
+  - `"declined": "<why, in a few words>"` when the free attack is not taken: the player's choice, a standing
+    order, a limit.
+  - `"runs_from_hero"`: true or false, on every leave while the hero's limits hold `mercy`: whether it is a foe
+    running from the hero. Such a foe is spared unless the player is asked and says yes (`"acts"` and `"agreed"`
+    both `["mercy"]`, with the attack); spared at a real cost, the limit is kept (`"kept"`).
+- `"casts"`: each spell slot spent, in a fight or not, `{"who": "<the caster>", "spell": "<its name>", "slot":
+  "<the sheet field spent from, such as level 1 slots or Wren level 1 slots; none for a cantrip or a spell cast
+  without one>"}`, with `"turn": "<whose turn>"` for a spell on another's turn, which spends the caster's
+  reaction. A creature spends one slot a turn to cast a spell; `turn` refuses a second, a slot from a count at 0,
+  and a slot whose count does not go down by one in `"changes"`. Name slot counts `level 1 slots`, `level 2 slots`
+  and so on. A slot a feature spends without casting (a Sorcerer's Font of Magic, a Bard's slot for Bardic
+  Inspiration) adds `"casting": false`: its count goes down, and it is not the turn's one slot. A foe's cast adds
+  `"side": "other"`, its slot is `"level <n>"`, and nothing changes: a foe's slot counts are never written anywhere
+  the player reads; only the hero's and companions' counts, on the sheet, go down. An older sheet's count written
+  in words (`2 of 3`) is read; one that cannot be read is taken, and `notes` says to write it as a number.
+
+### Paying experience
+
+`hugh.py award --state '<the record>' --kind <kind> ...` (`game-master.md`, "Experience"), by kind:
+
+- `fight`: `--amount` the enemies' experience, `--weight` as `size-fight` printed, and `--outcome`: `won`
+  (killed, captured, yielded or won over), `driven-off` (fled and got away) or `bypassed` (a planned fight the
+  hero got past another way: `--plan <the Playing code> --fight <its F id in that code, like F42>` in place of
+  `--amount` and `--weight`; a dungeon's group got past takes `--group <its letter>` instead, `dungeon.md`). A planned fight won or driven off also takes `--plan` and `--fight`, so it pays once;
+  an unplanned one takes neither. With `driven-off` or `bypassed`, `--foe '<the name People and places gives it>'`; with
+  `driven-off`, `--limits '<the hero's limit tags, as a JSON list>'`. A fight won against a foe that got away
+  before: add `--foe`, and its held half is paid too.
+- `held`: `--foe '<name>' --outcome killed`, `captured` or `peace`, once a foe that got away is dealt with.
+  It pays only for a name the record holds.
+- `planned`: `--plan <the Playing code> --moment <its id, from read-plan>`, and how it was settled: `--roll
+  <the rung of the shown roll>`, or `--cost '<what the choice cost the hero, in a few words>'`. No `--amount`:
+  the plan gives the rung.
+- `thread`: `--amount low`, `moderate` or `high`, as Unfinished business has it. `opening-scene`:
+  `opening-episode.md`.
+
+`--level` (the level on Start here) is needed only by a record with no `level`. `hugh.py rest --long --state
+'<the record>' --companion '<numbers>'` is the long rest (`game-master.md`, "Level-ups").
+
 ### A refused save
 
 If the batch comes back `"reason": "guard_mismatch"`, another chat wrote the book after your last read and
 nothing of your batch was written. Tell nothing yet, and do not send that batch again. Make the opening's
 calls 2 and 3 again and run the check on them (The check). Then, by what the book now says:
 
-- The moment you hold still fits it. Build the save again on the book as read, from the same paste:
+- The moment you hold still fits it. Build the save again on the book as read, from the same paste (the end
+  word: Opening, step 3):
 
   ```
-  hugh.py turn --resend "<chronicle tab>" --set '<json>' <<'READ'
+  hugh.py turn --resend "<chronicle tab>" --set '<json>' <<'<fresh end word>'
   <the results of calls 2 and 3, pasted again>
-  READ
+  <fresh end word>
   ```
 
   `--set` is this moment's lines, over the block the check has just read (the long form: `--resume`, the block from
   this read by `parse-book --tab "Start here"`, and `--versions`, the check's). It puts the entry this chat holds after the book's last, its roll
   as it was; it makes no new entry and rolls nothing. Send its `rows`, `sheet_changes` and `resume.text` as a save, built
   afresh from this read: the guard, and each cell's old text as the book now shows it. Once it is accepted,
-  tell the moment, with the roll lines the first `turn` printed. If it prints `note` instead, what you sent
+  tell the moment, with the roll lines the first `turn` printed, and its `card` if it gave one. If it prints `note` instead, what you sent
   is in the book already: send none of it again.
 - It does not fit: the other chat moved the hero, ended the fight the moment belongs to, or changed a value
   the moment changes (the book no longer shows its `before`). Run `hugh.py state --drop`, which forgets the
-  entry this chat holds, say in one plain line that the game moved on in another chat, and play from the book
+  entry this chat holds, and the names and card row it held for that save, say in one plain line that the game moved on in another chat, and play from the book
   as read: the next turn takes `--prev-from-book <last stamp>` and `--n <last entry + 1>`.
 
 A refused close batch holds no `turn` rows: run `--resend` all the same, which prints `note` and sets the
 script to where the book ends, then build the close batch again on this read. A `turn` given a `--spec` while
 a save it made is not in the book is refused, and rolls nothing.
 
-A save sent with no reply at all: make calls 2 and 3 again and run the check. If the book's last entry is the
-one you sent, the save landed: tell the moment, and take the next save's guard and `--versions` from this
-read and check, and `--prev-from-book <last stamp>` for the next turn. If not, it did not land: send the same
-batch again.
+A save sent with no reply at all: make calls 2 and 3 again and run the check. A close batch landed only if
+the block now reads `episode is: closed`. For any other save, look at the entries. If the book's last entry is
+the one you sent, the save landed. A save that landed: tell it, and take the next guard and `--versions` from
+this read and check, and `--prev-from-book <last stamp>` for the next turn. One that did not (the check prints
+`mend`): build it again on this read, as for a refused one. Only send the same batch again when no check has run
+since it was built, as in the refusals below. Sent again after a check all the same, the next `turn` or
+`resume-block` is refused: make calls 2 and 3 again and run the check.
+
+A refusal that names the People and places member (an older book's new column, most often): send the
+same save again without that member, built from the same `turn` output, and run `hugh.py state
+--names-refused`. A save is never held back for its names. From then on `turn` gives `names_note` in
+place of `names_ops` and asks no tag of a name; still offer each name with its tag, in words (`telling.md`,
+"Choices"). The mark lasts until a check finds no save to mend, or finds every column; then the names are
+tried again.
 
 Any other refusal: nothing was written. The refusal names the fault (a short id is the usual one). Mend the
 call and send it again, built from the same `turn` output. Never run `turn` again for that moment: a second
@@ -507,6 +689,13 @@ After `close-check` passes:
    Keep `episode table` on the old id until the next episode's first save. At a later close, set `story
    from` to the id of the paragraph the opening showed last in The story so far, so the next opening reads
    it and the new one; at the first close leave it as it is.
+4. Names: when `close-check` gave `untagged`, add `--names '[{"name": "<name>", "tag": "<its tag>"}]'` to
+   `resume-block`, one entry for each, its tag taken from the world file or the row's What your hero knows
+   words. Its `names_ops` is one more member, on People and places, and its `talk_ops`, when given, one on
+   How you like to play, as at a save.
+5. A dungeon: `resume-block`'s `dungeon_members`, when given, are more members, as at a save. When `roads`
+   printed a change with field `Dungeon` (a chat that keeps no record), write it in the Steps table: the
+   Dungeon row's Code cell, or, with no such row, a row `| Dungeon | <its after> |` added at the table's end.
 
 ```json
 {
@@ -596,7 +785,8 @@ reads that tab whole and the first save writes the new table's id. The reply giv
 
 ## Game master's notes, in code
 
-- Plans: `Episode 1` to `Episode 3` first, the opening's fixed plans, each with its code and Clock `-`;
+- Plans: `Episode 1` to `Episode 3` first, the opening's fixed plans, each with its code and Clock `-` (a hero
+  brought in has one drawn `Episode 1` row instead, `hero-card.md`);
   then one row per road, its plan code and its clock (a game with two clocks gives Road 3 `Clock A`).
   `hugh.py read-plan <code>` rebuilds the plan.
 - Counts: two or three clocks, `Clock A`, `Clock B` and perhaps `Clock C`, each `N of 6`,
@@ -608,7 +798,8 @@ reads that tab whole and the first save writes the new table's id. The reply giv
   writes episode 1's). `Played`: the codes of the two episodes before it, older first, with a space between,
   or `-`. `Signs`: the signs a close printed that are not yet played, like `T3.2 T1.4`, or `-`. Each is saved
   as the clock cells are, a cell replace in this tab, never through `turn` or `mint`, which refuse them by
-  name (`open-and-close.md` says when each changes).
+  name (`open-and-close.md` says when each changes). Last, once a dungeon is offered, `Dungeon`: its code and
+  where the hero stands in it. The script writes that row, in `dungeon_members`; never write it yourself.
 - `hugh.py clocks`, `clock-hold`, `clock-back`, `clock-end`, `clock-tick` and `days` read this tab, pasted on
   standard input with `--tab "Game master's notes, in code"`, and print the changed cells as `changes`; write
   each as a cell replace in the Counts table of this tab, in the same save batch as the exchange, never through

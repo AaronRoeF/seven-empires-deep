@@ -152,7 +152,7 @@ The following features can make a combat encounter more interesting or challengi
 
 **Mixed Monster Groups.** When different types of monsters work together, they can combine their abilities—just like characters with different classes and origins. A diverse force is more powerful.
 
-**Reasons to Move.** Use features that encourage characters and their enemies to move around, such as chandeliers, kegs of gunpowder or oil, and rolling stone traps.
+**Reasons to Move.** Use features that encourage characters and their enemies to move around, such as chandeliers, kegs of oil, and rolling stone traps.
 
 ### Combat Encounter Difficulty
 
@@ -181,6 +181,11 @@ Using the XP Budget per Character table, cross-reference the party’s level wit
 | 3 | 150 | 225 | 400 |
 | 4 | 250 | 375 | 500 |
 | 5 | 500 | 750 | 1,100 |
+| 6 | 600 | 1,000 | 1,400 |
+| 7 | 750 | 1,300 | 1,700 |
+| 8 | 1,000 | 1,700 | 2,100 |
+| 9 | 1,300 | 2,000 | 2,600 |
+| 10 | 1,600 | 2,300 | 3,100 |
 
 #### Step 3: Spend Your Budget
 

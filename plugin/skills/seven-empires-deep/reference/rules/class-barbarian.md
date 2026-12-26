@@ -36,6 +36,11 @@ You can enter your Rage the number of times shown for your Barbarian level in th
 | 3 | +2 | Barbarian Subclass, Primal Knowledge | 3 | +2 | 2 |
 | 4 | +2 | Ability Score Improvement | 3 | +2 | 3 |
 | 5 | +3 | Extra Attack, Fast Movement | 3 | +2 | 3 |
+| 6 | +3 | Subclass feature | 4 | +2 | 3 |
+| 7 | +3 | Feral Instinct, Instinctive Pounce | 4 | +2 | 3 |
+| 8 | +3 | Ability Score Improvement | 4 | +2 | 3 |
+| 9 | +4 | Brutal Strike | 4 | +3 | 3 |
+| 10 | +4 | Subclass feature | 4 | +3 | 4 |
 
 While active, your Rage follows the rules below.
 
@@ -95,6 +100,22 @@ You can attack twice instead of once whenever you take the Attack action on your
 
 Your speed increases by 10 feet while you aren’t wearing Heavy armor.
 
+### Level 7: Feral Instinct
+
+Your instincts are so honed that you have Advantage on Initiative rolls.
+
+### Level 7: Instinctive Pounce
+
+As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed.
+
+### Level 9: Brutal Strike
+
+If you use Reckless Attack, you can forgo any Advantage on one Strength-based attack roll of your choice on your turn. The chosen attack roll mustn’t have Disadvantage. If the chosen attack roll hits, the target takes an extra 1d10 damage of the same type dealt by the weapon or Unarmed Strike, and you can cause one Brutal Strike effect of your choice. You have the following effect options.
+
+***Forceful Blow.*** The target is pushed 15 feet straight away from you. You can then move up to half your Speed straight toward the target without provoking Opportunity Attacks.
+
+***Hamstring Blow.*** The target’s Speed is reduced by 15 feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time—the most recent one.
+
 ## Barbarian Subclass: Path of the Berserker
 
 *Channel Rage into Violent Fury*
@@ -104,6 +125,14 @@ Barbarians who walk the Path of the Berserker direct their Rage primarily toward
 ### Level 3: Frenzy
 
 If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack. To determine the extra damage, roll a number of d6s equal to your Rage Damage bonus, and add them together. The damage has the same type as the weapon or Unarmed Strike used for the attack.
+
+### Level 6: Mindless Rage
+
+You have Immunity to the Charmed and Frightened conditions while your Rage is active. If you’re Charmed or Frightened when you enter your Rage, the condition ends on you.
+
+### Level 10: Retaliation
+
+When you take damage from a creature that is within 5 feet of you, you can take a Reaction to make one melee attack against that creature, using a weapon or an Unarmed Strike.
 
 ---
 

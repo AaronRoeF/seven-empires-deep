@@ -20,6 +20,7 @@ from pathlib import Path
 
 import book
 import dice
+import limits
 import rules
 
 START = "START"
@@ -71,7 +72,7 @@ def _flat(text):
 
 
 # The document tools turn a straight quote mark into a curly one as a row is saved, so a row stamped over straight
-# marks failed its check on the next read (Aaron's game, entries 129 to 389). `curl` writes them curly before the
+# marks failed its check on the next read (the owner's game, entries 129 to 389). `curl` writes them curly before the
 # stamp is made; `_holds` still reads the rows made before 0.5.0.
 _OPENS = re.compile(r"(^|[\s(\[{“‘/-])(['\"])")
 _STRAIGHT = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})
@@ -491,8 +492,11 @@ def record_made(lines: list, hidden: bool = False, success=None, behind: bool = 
 
 def kept(out: dict, key: str, hidden: bool = False, success=None) -> dict:
     """A command's output, after keeping what it printed under `key` (a line or a list of lines) for the next row,
-    with a free test's outcome when `success` is given. What it printed under `behind` is behind the screen."""
+    with a free test's outcome when `success` is given. What it printed under `behind` is behind the screen. Its
+    shown form (`dice.SHOWN`) is for the player alone, never kept."""
     out[key] = [curl(x) for x in out[key]] if isinstance(out[key], list) else curl(out[key])  # said as saved
+    if dice.SHOWN in out:
+        out[dice.SHOWN] = curl(out[dice.SHOWN])  # its label as the line says it
     printed = out[key]
     record_made(printed if isinstance(printed, list) else [printed], hidden=bool(hidden), success=success,
                 behind=key == BEHIND)
@@ -515,8 +519,9 @@ ALWAYS_BEHIND = re.compile(r"(?i)\binitiative\b(?!.*\((?:[^()]*\b)?(?:Persuasion
 
 def behind(out: dict) -> dict:
     """A command's output with its roll or rolls behind the screen: its `line` (or `lines`) printed as `behind`, so
-    it is never shown."""
+    it is never shown, and no shown form."""
     out[BEHIND] = out.pop("line") if "line" in out else out.pop("lines")
+    out.pop(dice.SHOWN, None)
     return out
 
 
@@ -648,10 +653,15 @@ def _open_chain(st, doc_rev, prev_from_book, n, fight_round, every):
     return base, st["last_stamp"], st["last_n"] + 1, unsaved, None
 
 
-def _state(base, entry, unsaved, awaiting, doc_rev):
-    return {"base_stamp": base, "last_stamp": entry["stamp"], "last_n": entry["n"],
-            "episode": entry["episode"], "scene": entry["scene"], "awaiting_rev": awaiting,
-            "doc_rev": doc_rev, "unsaved": unsaved}
+def _state(base, entry, unsaved, awaiting, doc_rev, inspired=None):
+    """The record kept between calls. `inspired` is the [episode, scene] a limit kept at a cost last gave Heroic
+    Inspiration in, so it is given once a scene; a new chat starts without it."""
+    st = {"base_stamp": base, "last_stamp": entry["stamp"], "last_n": entry["n"],
+          "episode": entry["episode"], "scene": entry["scene"], "awaiting_rev": awaiting,
+          "doc_rev": doc_rev, "unsaved": unsaved}
+    if inspired:
+        st["inspired"] = inspired
+    return st
 
 
 def _json_arg(value, what):
@@ -684,7 +694,15 @@ def mint_command(true, rolls, changes, kind="play", episode=None, scene=None, n=
     return _folded({"entry": e, "cells": cells(e)}, made, dropped)
 
 
-_SPEC_KEYS = {"tests", "rolls", "true", "changes", "kind", "episode", "scene"}
+# The last six are task 5 of 0.7.0 (limits.py): a fight round names "limits", "leaves" and "casts"; in a chat whose
+# opening ran under this build every turn names "limits"; a chat begun under an older build may leave them out
+# outside a fight.
+# "names" is task 6's (names.py): the names this exchange adds to People and places, or offers with no tag yet.
+# "at" is task 8's (places.py): where the hero is, a place name or {"place", "spot"}.
+# "dungeon" is task 9's (dungeon.py): what the hero does in an open dungeon, read by hugh.py before any die.
+_SPEC_KEYS = {"tests", "rolls", "true", "changes", "kind", "episode", "scene",
+              "limits", "acts", "agreed", "kept", "leaves", "casts", "names", "at", "dungeon"}
+_NEW_KEYS = ("limits", "acts", "agreed", "kept", "leaves", "casts")
 
 
 def _whole_number(v) -> bool:
@@ -709,8 +727,8 @@ def _text_or_none(item, key, label):
 # The keys a test and a roll may carry. A roll that is not a pass-or-fail test (damage, a world roll) has no
 # difficulty, target or sort, so those keys on it are refused, as is any key neither knows.
 TEST_KEYS = {"label", "mod", "score", "prof", "rung", "target", "attack", "against", "mode", "hidden", "neutral",
-             "planned", "bypass", "rolled", SIDE}
-ROLL_KEYS = {"label", "expr", "hidden", "neutral", "planned", "bypass", "rolled", SIDE}
+             "planned", "bypass", "rolled", "free_attack", SIDE}
+ROLL_KEYS = {"label", "expr", "hidden", "neutral", "planned", "bypass", "rolled", "damage", SIDE}
 # A planned moment's id (`M31`, a vow moment's `V2`): it belongs in the Dice cell's notes, never in a label, which is
 # the line the player may be shown.
 _MOMENT_ID = re.compile(r"\b[MV]\d+\b")
@@ -721,12 +739,17 @@ UNSAVABLE = {"[": "an opening bracket", "]": "a closing bracket", ";": "a semico
              "\n": "a line break", "\t": "a tab"}
 
 
-def _label(item, what, keys) -> str:
+def _label(item, what, keys, n=None) -> str:
     if not isinstance(item, dict):
         raise ValueError(f"each {what} in the spec must be an object")
     label = item.get("label")
     if not isinstance(label, str) or not label.strip():
         raise ValueError(f'each {what} in the spec needs a "label": the words shown before its dice')
+    if item.get(SIDE) == OTHER or item.get("hidden") is True:   # behind the screen: first, so nothing repeats it
+        where = f"{what} {n} in the spec" if n is not None else f"a {what} in the spec"
+        dice.check_neutral(label, where, '"label":')
+        if item.get("neutral") is not None:
+            dice.check_neutral(item["neutral"], where, '"neutral":')
     for key in ("label", "neutral"):
         text = item.get(key)
         for ch, name in UNSAVABLE.items():
@@ -748,13 +771,13 @@ def _label(item, what, keys) -> str:
     return label
 
 
-def _on_the_ladder(t) -> dict:
+def _on_the_ladder(t, n=None) -> dict:
     """A test settled before any die is rolled (rules sheet section 3), every field checked. A test that names
     a difficulty (`rung`) is a roll against the ladder: its target comes from rules.json, filled in when the
     spec leaves it out and refused when the spec gives another number. A test with no difficulty is a roll
     against a number the rules give elsewhere (an attack against a creature's armour, a saving throw against a
     stated number, a contest): it gives its target, which is taken as it stands, and says which it is."""
-    label = _label(t, "test", TEST_KEYS)
+    label = _label(t, "test", TEST_KEYS, n)
     # the sheet's ability score (and "prof") in place of "mod": the modifier is worked out, never by hand (12d)
     t = {**{k: v for k, v in t.items() if k not in ("score", "prof")},
          "mod": dice.modifier(t.get("mod"), t.get("score"), t.get("prof"), ('"mod"', '"score"', '"prof"'), label)}
@@ -809,11 +832,12 @@ def _sort_of(t, label) -> str:
                      f"number the rules state, or \"against\": \"contest\" for a contest; {said}. Nothing was rolled")
 
 
-def _a_roll(r) -> dict:
+def _a_roll(r, n=None) -> dict:
     """A roll that is not a test (damage, a world roll), checked before any die is rolled."""
-    label = _label(r, "roll", ROLL_KEYS)
+    label = _label(r, "roll", ROLL_KEYS, n)
     dice.parse(r.get("expr"))
     dice.check_hidden(_flag(r, "hidden", label), r.get("neutral"))
+    _flag(r, "damage", label)  # shown as damage; nothing saved says it
     for key in ("planned", "bypass"):
         _text_or_none(r, key, label)
     return r
@@ -897,10 +921,14 @@ def _player_dice(kind, tests, rolls) -> None:
         fixed.finish()
 
 
-def settle_spec(spec) -> dict:
+def settle_spec(spec, fight_round=None, marked=False, tags=None) -> dict:
     """Everything `turn` will refuse, refused here, before any die is rolled or the state file is read: the
-    spec's keys, what is now true, episode and scene, kind, each change, and each test and roll whole. Gives
-    the tests with their targets settled, the rolls, and the changes as they will be written."""
+    spec's keys, what is now true, episode and scene, kind, each change, each test and roll whole, and the fight
+    rules and limits (limits.py; a fight round, `fight_round`, must name them). Gives the tests with their targets
+    settled, the rolls, the changes as they will be written, `kept`, a limit kept at a cost (or None), and `notes`
+    for the game master. `marked`: this chat's opening ran under this build (session.py), so every turn says
+    "limits", and "casts" whenever a slot count goes down. `tags`: whether a name in "names" needs its tag (by
+    default as `marked`; session.py says no once the document tool refused the names table in this chat)."""
     if not isinstance(spec, dict) or not isinstance(spec.get("true"), str) or not spec["true"].strip():
         raise ValueError('the spec needs "true": what is now true in the scene')
     extra = set(spec) - _SPEC_KEYS
@@ -912,25 +940,30 @@ def settle_spec(spec) -> dict:
         raise ValueError(f"kind must be one of {KINDS}: {kind!r}")
     true = spec["true"]
     if kind == FEEDBACK:
-        carried = [k for k in ("tests", "rolls", "changes") if spec.get(k)]
+        carried = [k for k in ("tests", "rolls", "changes", *_NEW_KEYS, "names") if spec.get(k)]
         if carried:
             raise ValueError(f"a feedback note is the player's words for the game's maker, never play: it takes no "
                              f"{', '.join(carried)}. Play the action in a turn of its own. Nothing was rolled")
         true = feedback_true(true)
     _no_day_number(kind, true)
+    import names
+    named = names.check(spec.get("names"), marked=marked if tags is None else tags)
     changes = []
     for c in _list(spec, "changes"):
         if not isinstance(c, dict) or not {"field", "before", "after"} <= set(c):
             raise ValueError(f'each change needs "field", "before" and "after": {c!r}')
         changes.append(_change(c))
-    tests = [_on_the_ladder(t) for t in _list(spec, "tests")]
-    rolls = [_a_roll(r) for r in _list(spec, "rolls")]
+    tests = [_on_the_ladder(t, n) for n, t in enumerate(_list(spec, "tests"), 1)]
+    rolls = [_a_roll(r, n) for n, r in enumerate(_list(spec, "rolls"), 1)]
     _player_dice(kind, tests, rolls)
+    # a note for the maker is never a round: `turn` refuses one with --fight-round (_note_flags)
+    fought = limits.settle(spec, None if kind == FEEDBACK else fight_round, tests, changes,
+                           marked=marked and kind != FEEDBACK)
     return {"episode": ep, "scene": sc, "kind": kind, "true": true, "changes": changes, "tests": tests,
-            "rolls": rolls}
+            "rolls": rolls, "kept": fought["kept"], "notes": fought["notes"], "names": named}
 
 
-# "Don't show a day number" (Aaron, 2026-12-22): What happened is the player's to read, so its rows say when in plain
+# "Don't show a day number" (the owner, 2026-12-22): What happened is the player's to read, so its rows say when in plain
 # words too. The count of days stays on the notes tab.
 _DAY_NUMBER = re.compile(r"(?i)\bday \d+\b")
 
@@ -942,13 +975,17 @@ def _no_day_number(kind: str, true: str) -> None:
 
 
 def _make_rolls(settled: dict, rng):
-    """The dice, for a spec `settle_spec` has passed: nothing here refuses."""
-    records, lines, results = [], [], []
+    """The dice, for a spec `settle_spec` has passed: nothing here refuses. A roll the player sees has its shown
+    form in `shown`, in the order of `lines`; it is never saved."""
+    records, lines, results, shown = [], [], [], []
 
     def done(res, item, fail):
         hidden = bool(item.get("hidden"))
         screened = hidden or item.get(SIDE) != PLAYER  # a foe's, a bystander's or the world's: saved, never shown
-        line = curl(dice.hide(res, hidden, item.get("neutral"))["line"])  # shown as it will be saved
+        if not screened:
+            shown.append(curl(dice.shown_test(res, bool(item.get("attack"))) if fail is not None
+                              else dice.shown_roll(res, bool(item.get("damage")))))
+        line = curl(dice.hide(res, hidden, item.get("neutral"))["line"])  # as it will be saved
         records.append({"line": line, "rung": item.get("rung"),
                         "against": item.get("against") if fail is not None else None, "fail": fail,
                         "success": res["success"] if fail is not None else None,
@@ -966,7 +1003,7 @@ def _make_rolls(settled: dict, rng):
         res["label"] = r["label"]
         res["line"] = dice.roll_line(res, r["label"])
         done(res, r, None)
-    return records, lines, results
+    return records, lines, results, shown
 
 
 def _is_hp(field: str) -> bool:
@@ -981,7 +1018,7 @@ def _drops_to_zero(changes) -> bool:
 def _play_saves(st, unsaved: list, e: dict) -> bool:
     """Whether an exchange outside a fight is saved now: every second one (rules.json, `play_save_every`), and at once
     whenever losing it would hurt: the first of a chat, a new scene or episode, any row that is not ordinary play,
-    and a change to experience or level (Aaron, 2026-12-22: "save every other turn if possible")."""
+    and a change to experience or level (the owner, 2026-12-22: "save every other turn if possible")."""
     if st is None or e["kind"] != "play" or (st.get("episode"), st.get("scene")) != (e["episode"], e["scene"]):
         return True
     if any(c["field"] in ("xp", "level") for c in e["changes"]):
@@ -995,9 +1032,11 @@ def sheet_changes(pending: list) -> list:
     """The cells a save writes for the rows it holds, in order: a field changed more than once, each change going on
     from the last, is one change from its first value to its last."""
     out, at = [], {}
-    # a player's own edit is in the cell already, and a cost at stake is never on a sheet
+    # a player's own edit is in the cell already; a cost at stake, and a planned moment or fight paid (the award's
+    # mark), are the row's alone, never on a sheet; so are another player's hero's hit points in a fight (`guest <name>
+    # hp`, crossing.py), who has no table on this book's sheet
     for c in (c for e in pending if e["kind"] != "player-edit" for c in e["changes"]
-              if not c["field"].startswith("cost ")):
+              if not c["field"].startswith(("cost ", "planned moment ", "planned fight ", "dungeon group ", "guest "))):
         i = None if _is_gear(c["field"]) else at.get(c["field"])
         if i is not None and _same(out[i]["after"], c["before"]):
             out[i] = {**out[i], "after": c["after"]}
@@ -1023,8 +1062,26 @@ def _note_flags(note: bool, fight_round, force_save, hold) -> None:
                          "Nothing was rolled")
 
 
+def _ready(spec, n, doc_rev, prev_from_book, fight_round, force_save, hold, marked, tags):
+    """Every refusal `turn` makes, in its order, reading the state and writing nothing: the spec settled whole, the
+    note's flags, and the chain opened. Gives (settled, note, cadence, state, the chain)."""
+    settled = settle_spec(spec, fight_round, marked, tags)
+    note = settled["kind"] == FEEDBACK
+    _note_flags(note, fight_round, force_save, hold)
+    every = _cadence()
+    st = load_state()
+    return settled, note, every, st, _open_chain(st, doc_rev, prev_from_book, n, fight_round, every)
+
+
+def check_turn(spec: dict, n=None, doc_rev=None, prev_from_book=None, fight_round=None, force_save=False,
+               hold=False, marked=False, tags=None) -> None:
+    """Refuse now whatever `turn_command` would refuse with these arguments, rolling and writing nothing: for a
+    caller that rolls its own dice into this turn's row first (a dungeon's wandering check)."""
+    _ready(spec, n, doc_rev, prev_from_book, fight_round, force_save, hold, marked, tags)
+
+
 def turn_command(spec: dict, n=None, doc_rev=None, prev_from_book=None, fight_round=None,
-                 force_save=False, rng=None, hold=False) -> dict:
+                 force_save=False, rng=None, hold=False, marked=False, tags=None) -> dict:
     """Roll everything an exchange needs, mint the entry, and say whether to save now. Every refusal comes
     before the first die and before the state file is written: the spec is settled whole, then the chain is
     opened (which reads the state, and writes nothing), and only then are the dice rolled.
@@ -1032,13 +1089,14 @@ def turn_command(spec: dict, n=None, doc_rev=None, prev_from_book=None, fight_ro
     A note for the maker (kind `feedback`) rolls nothing and takes no rolls made since the last row: they are
     kept for the next row of play. It is saved now, or, with `hold`, kept for the save of the action its message
     also holds, which writes it first."""
-    settled = settle_spec(spec)
-    note = settled["kind"] == FEEDBACK
-    _note_flags(note, fight_round, force_save, hold)
-    every = _cadence()
-    st = load_state()
-    base, prev, next_n, unsaved, lost = _open_chain(st, doc_rev, prev_from_book, n, fight_round, every)
-    records, lines, results = _make_rolls(settled, rng)
+    settled, note, every, st, (base, prev, next_n, unsaved, lost) = _ready(spec, n, doc_rev, prev_from_book,
+                                                                           fight_round, force_save, hold, marked, tags)
+    inspired = (st or {}).get("inspired")
+    gained, inspiration, no_inspiration = limits.grant(settled["kept"], inspired, settled["episode"], settled["scene"])
+    if gained:
+        settled["changes"].append(_change(gained))
+        inspired = [settled["episode"], settled["scene"]]
+    records, lines, results, shown = _make_rolls(settled, rng)
     made, dropped = ([], 0) if note else take_made(made_anchor(st))
     records += [{"line": r["line"], "success": r["success"]} for r in made]  # after the turn's own rolls; a folded
     # line is not shown again, and a folded test says passed or failed, with no difficulty or chance
@@ -1051,9 +1109,15 @@ def turn_command(spec: dict, n=None, doc_rev=None, prev_from_book=None, fight_ro
     unsaved.append(e)
     due = _play_saves(st, unsaved, e) if fight_round is None else fight_round == 1 or fight_round % every == 0
     save = not hold and (due or force_save or _drops_to_zero(e["changes"]))
-    _save_state(_state(base, e, unsaved, save, doc_rev))
-    out = {"lines": lines, "entry": e, "save_now": save, "pending": list(unsaved) if save else [],
+    _save_state(_state(base, e, unsaved, save, doc_rev, inspired))
+    out = {"lines": lines, dice.SHOWN: shown, "entry": e, "save_now": save, "pending": list(unsaved) if save else [],
            "held": 0 if save else _held(unsaved), "results": results}
+    if inspiration:
+        out["inspiration"] = inspiration
+    if no_inspiration:
+        out["no_inspiration"] = no_inspiration
+    if settled["notes"]:
+        out["notes"] = settled["notes"]
     if save:
         out["sheet_changes"] = sheet_changes(unsaved)
     hint = _episode_length(st, e)
@@ -1068,7 +1132,7 @@ def turn_command(spec: dict, n=None, doc_rev=None, prev_from_book=None, fight_ro
 
 
 def _episode_length(st, e):
-    """A word to the game master, as a new scene opens, once an episode has run its length (Aaron, 2026-12-22: his
+    """A word to the game master, as a new scene opens, once an episode has run its length (the owner, 2026-12-22: his
     episode 5 ran 21 scenes and "should have ended back ... before the beetle")."""
     cfg, scene = rules.data()["episode_scenes"], e["scene"]
     if is_feedback(e) or scene < cfg["look_to_close"] or (st and (st.get("episode"), st.get("scene"))
@@ -1124,12 +1188,21 @@ def resend_command(tab: str, text: str, given: dict) -> dict:
         raise ValueError("no saved state: this chat holds no save to send again. Play from the book: give the next "
                          "turn --prev-from-book <its last stamp> and --n <its last entry + 1>")
     held = list(st.get("unsaved", []))
+    out = {"lines": [], dice.SHOWN: [], "results": [], "held": 0, "folded": 0}
+    if not st.get("awaiting_rev") and not held:
+        # nothing of this chat's is unsent: a close batch holds no rows, and one refused or lost a second time
+        # finds the first --resend's work done. The chat is set to where the book ends, as that one set it.
+        if st["last_stamp"] != s:
+            _save_state({**st, "base_stamp": s, "last_stamp": s, "last_n": last_n, "doc_rev": None})
+            _reanchor_made(st["last_stamp"], s)
+        return {**out, "entry": None, "save_now": False, "pending": [], "resent": 0,
+                "note": "this chat holds no rows to send again, and ends where the book does. A close batch is "
+                        f"built again with `resume-block`; the next turn takes --prev-from-book {s}"}
     if not st.get("awaiting_rev") or not held:
         raise ValueError(f"nothing was sent: this chat's last turn was not due a save ({_held(held)} round(s) held "
                          "for the next one). --resend is for a save the book refused")
     in_book = {r["stamp"] for r in rows}
     landed = [e for e in held if e["stamp"] in in_book]
-    out = {"lines": [], "results": [], "held": 0, "folded": 0}
     if landed:
         if len(landed) != len(held):
             raise ValueError(f"only part of what this chat sent is in the book ({_span(landed)} of {_span(held)}): "
@@ -1141,7 +1214,7 @@ def resend_command(tab: str, text: str, given: dict) -> dict:
                 "note": f"{_span(held)} is in the book already: that save landed, and this chat now ends where the "
                         f"book does. Send none of its rows again; the next turn takes --prev-from-book {s}"}
     pending = _remint(held, s, last_n + 1)[0]
-    _save_state(_state(s, pending[-1], pending, True, None))
+    _save_state(_state(s, pending[-1], pending, True, None, st.get("inspired")))
     _reanchor_made(st["last_stamp"], pending[-1]["stamp"])
     return {**out, "entry": pending[-1], "save_now": True, "pending": pending, "resent": len(pending),
             "sheet_changes": sheet_changes(pending)}

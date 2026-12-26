@@ -30,13 +30,18 @@ You can supernaturally inspire others through words, music, or dance. This inspi
 
 **Bard Features**
 
-| Level | Proficiency Bonus | Class Features | Bardic Die | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | +2 | Bardic Inspiration, Spellcasting | D6 | 2 | 4 | 2 | — | — |
-| 2 | +2 | Expertise, Jack of All Trades | D6 | 2 | 5 | 3 | — | — |
-| 3 | +2 | Bard Subclass | D6 | 2 | 6 | 4 | 2 | — |
-| 4 | +2 | Ability Score Improvement | D6 | 3 | 7 | 4 | 3 | — |
-| 5 | +3 | Font of Inspiration | D8 | 3 | 9 | 4 | 3 | 2 |
+| Level | Proficiency Bonus | Class Features | Bardic Die | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Bardic Inspiration, Spellcasting | D6 | 2 | 4 | 2 | — | — | — | — |
+| 2 | +2 | Expertise, Jack of All Trades | D6 | 2 | 5 | 3 | — | — | — | — |
+| 3 | +2 | Bard Subclass | D6 | 2 | 6 | 4 | 2 | — | — | — |
+| 4 | +2 | Ability Score Improvement | D6 | 3 | 7 | 4 | 3 | — | — | — |
+| 5 | +3 | Font of Inspiration | D8 | 3 | 9 | 4 | 3 | 2 | — | — |
+| 6 | +3 | Subclass feature | D8 | 3 | 10 | 4 | 3 | 3 | — | — |
+| 7 | +3 | Countercharm | D8 | 3 | 11 | 4 | 3 | 3 | 1 | — |
+| 8 | +3 | Ability Score Improvement | D8 | 3 | 12 | 4 | 3 | 3 | 2 | — |
+| 9 | +4 | Expertise | D8 | 3 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 10 | +4 | Magical Secrets | D10 | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
 
 Once within the next hour when the creature fails a D20 Test, the creature can roll the Bardic Inspiration die and add the number rolled to the d20, potentially turning the failure into a success. A Bardic Inspiration die is expended when it’s rolled.
 
@@ -93,6 +98,14 @@ You gain the Ability Score Improvement feat (see “Feats”) or another feat of
 You now regain all your expended uses of Bardic Inspiration when you finish a Short or Long Rest.
 
 In addition, you can expend a spell slot (no action required) to regain one expended use of Bardic Inspiration.
+
+### Level 7: Countercharm
+
+You can use musical notes or words of power to disrupt mind-influencing effects. If you or a creature within 30 feet of you fails a saving throw against an effect that applies the Charmed or Frightened condition, you can take a Reaction to cause the save to be rerolled, and the new roll has Advantage.
+
+### Level 10: Magical Secrets
+
+You’ve learned secrets from various magical traditions. Whenever you reach a Bard level (including this level) and the Prepared Spells number in the Bard Features table increases, you can choose any of your new prepared spells from the Bard, Cleric, Druid, and Wizard spell lists, and the chosen spells count as Bard spells for you (see a class’s section for its spell list). In addition, whenever you replace a spell prepared for this class, you can replace it with a spell from those lists.
 
 ## Bard Spell List
 
@@ -190,6 +203,43 @@ This section presents the Bard spell list. The spells are organized by spell lev
 | Tiny Hut | Evocation | R |
 | Tongues | Divination | — |
 
+**Level 4 Bard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Charm Monster | Enchantment | — |
+| Compulsion | Enchantment | C |
+| Confusion | Enchantment | C |
+| Dimension Door | Conjuration | — |
+| Freedom of Movement | Abjuration | — |
+| Greater Invisibility | Illusion | C |
+| Hallucinatory Terrain | Illusion | — |
+| Locate Creature | Divination | C |
+| Phantasmal Killer | Illusion | C |
+| Polymorph | Transmutation | C |
+
+**Level 5 Bard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Animate Objects | Transmutation | C |
+| Awaken | Transmutation | M |
+| Dominate Person | Enchantment | C |
+| Dream | Illusion | — |
+| Geas | Enchantment | — |
+| Greater Restoration | Abjuration | M |
+| Hold Monster | Enchantment | C |
+| Legend Lore | Divination | M |
+| Mass Cure Wounds | Abjuration | — |
+| Mislead | Illusion | C |
+| Modify Memory | Enchantment | C |
+| Planar Binding | Abjuration | M |
+| Raise Dead | Necromancy | M |
+| Scrying | Divination | C, M |
+| Seeming | Illusion | — |
+| Telepathic Bond | Divination | R |
+| Teleportation Circle | Conjuration | M |
+
 ## Bard Subclass: College of Lore
 
 *Plumb the Depths of Magical Knowledge*
@@ -203,6 +253,12 @@ You gain proficiency with three skills of your choice.
 ### Level 3: Cutting Words
 
 You learn to use your wit to supernaturally distract, confuse, and otherwise sap the confidence and competence of others. When a creature that you can see within 60 feet of yourself makes a damage roll or succeeds on an ability check or attack roll, you can take a Reaction to expend one use of your Bardic Inspiration; roll your Bardic Inspiration die, and subtract the number rolled from the creature’s roll, reducing the damage or potentially turning the success into a failure.
+
+### Level 6: Magical Discoveries
+
+You learn two spells of your choice. These spells can come from the Cleric, Druid, or Wizard spell list or any combination thereof (see a class’s section for its spell list). A spell you choose must be a cantrip or a spell for which you have spell slots, as shown in the Bard Features table.
+
+You always have the chosen spells prepared, and whenever you gain a Bard level, you can replace one of the spells with another spell that meets these requirements.
 
 ---
 

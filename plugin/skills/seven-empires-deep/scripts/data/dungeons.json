@@ -1,0 +1,213 @@
+{
+ "about": "This game's own dungeon numbers and words (0.7.0, task 9), read by dungeon.py. Every pattern, table and rule here is this game's; the ruins' kinds of place, zones, creatures and treasure are quoted from the world files (each `quote` is checked against its file), and every creature is one of the fight tables' (tables.json). A dungeon says nothing new about a ruin's past.",
+ "lair_from": 2,
+ "full_from": 3,
+ "offer_every": 2,
+ "most_areas": 30,
+ "sizes": {
+  "lair": {"2": [1, 7, 9], "3": [1, 7, 9], "4": [1, 8, 9], "5": [1, 8, 10], "6": [1, 8, 10], "7": [1, 9, 10], "8": [1, 9, 10], "9": [1, 9, 10], "10": [1, 9, 10]},
+  "full": {"3": [2, 12, 15], "4": [2, 13, 17], "5": [2, 15, 19], "6": [2, 17, 21], "7": [3, 19, 23], "8": [3, 21, 25], "9": [3, 24, 28], "10": [3, 26, 30]}
+ },
+ "turn_minutes": 10,
+ "wandering": {"every": 2, "die": 6, "meet": 1, "sign": 2},
+ "rest": {
+  "short": {"turns": 6, "checks": 1, "meet_on": 2, "meet_on_in_the_rest_place": 1},
+  "long": {"turns": 48, "checks": 3, "meet_on": 3, "meet_on_in_the_rest_place": 1}
+ },
+ "stocking": {
+  "die": 12,
+  "rows": [
+   {"to": 5, "is": "empty"},
+   {"to": 8, "is": "creatures"},
+   {"to": 9, "is": "creatures with treasure"},
+   {"to": 10, "is": "trap"},
+   {"to": 12, "is": "work out or talk"}
+  ],
+  "moderate_in": 5
+ },
+ "work_out": [
+  "a door swollen shut, to be forced or worked loose",
+  "a locked chest bolted to the floor",
+  "a way half blocked by fallen stone, to be cleared or squeezed through",
+  "a gate held by a rusted winch",
+  "a floor gone soft, to be crossed with care",
+  "a heavy slab that a lever might shift"
+ ],
+ "traps": [
+  {"name": "Hidden Pit", "severity": "nuisance"},
+  {"name": "Falling Net", "severity": "nuisance"},
+  {"name": "Poisoned Needle", "severity": "nuisance"},
+  {"name": "Collapsing Roof", "severity": "deadly"},
+  {"name": "Fire-Casting Statue", "severity": "deadly"},
+  {"name": "Poisoned Darts", "severity": "deadly"},
+  {"name": "Spiked Pit", "severity": "deadly"}
+ ],
+ "trap_signs": {
+  "Hidden Pit": "a stretch of floor that sounds hollow underfoot",
+  "Falling Net": "a rope end hanging from a crack overhead",
+  "Poisoned Needle": "a lock with a fresh scratch beside the keyhole",
+  "Collapsing Roof": "grit trickling from the ceiling, and a cracked beam",
+  "Fire-Casting Statue": "a statue with a scorched floor in front of it",
+  "Poisoned Darts": "small holes in a row along the wall",
+  "Spiked Pit": "a stretch of floor that sounds hollow underfoot"
+ },
+ "items_anywhere": [{"name": "Potion of Healing", "rarity": "common"}],
+ "rarity_order": ["common", "uncommon", "rare"],
+ "wants": [
+  "the best thing in its deepest room, brought out",
+  "one of the groups in it driven out or talked round",
+  "word of what waits at its bottom",
+  "something lost there, found and carried out"
+ ],
+ "clues": [
+  "a warning scratched into the wall: keep away from {danger}, where the way ends",
+  "the remains of someone who ran from {danger}, fallen facing away from the deeper rooms",
+  "from deeper in, now and then: {sign}",
+  "tracks of {danger}, going deeper and coming back",
+  "a dropped pack holding a scrap that names {danger} and the room it keeps"
+ ],
+ "directions": ["north", "east", "south", "west", "northeast", "southeast", "southwest", "northwest"],
+ "patterns": [
+  {"name": "the ring of rooms", "shape": "ring", "second": "same", "secret": "shortcut", "rest": "dead end", "landmark": "busiest", "cross": false,
+   "structure": "Each level is one loop of rooms with short side rooms off it; the two ways in sit at opposite sides of the loop on the first level."},
+  {"name": "the crossroads", "shape": "hub", "second": "same", "secret": "around", "rest": "side", "landmark": "busiest", "cross": false,
+   "structure": "One room where most ways meet, with spokes running out from it and joined in pairs at their far ends."},
+  {"name": "the two loops", "shape": "eight", "second": "same", "secret": "shortcut", "rest": "dead end", "landmark": "busiest", "cross": false,
+   "structure": "Two loops of rooms that share a single room, so every way from one loop to the other passes through it."},
+  {"name": "the ladder", "shape": "ladder", "second": "same", "secret": "around", "rest": "side", "landmark": "middle", "cross": false,
+   "structure": "Two long ways side by side, joined across at intervals, so there is always a way round."},
+  {"name": "the long way round", "shape": "line", "second": "deep", "secret": "shortcut", "rest": "dead end", "landmark": "middle", "cross": false,
+   "structure": "One main way from end to end, with loops that leave it and rejoin it a little further on; the second way in comes in lower down."},
+  {"name": "the open middle", "shape": "court", "second": "same", "secret": "around", "rest": "dead end", "landmark": "busiest", "cross": false,
+   "structure": "A large open space in the middle that most rooms open onto, and a passage round the outside joining them."},
+  {"name": "the loop within a loop", "shape": "nested", "second": "same", "secret": "shortcut", "rest": "side", "landmark": "busiest", "cross": false,
+   "structure": "An outer loop and an inner loop, joined by two ways across."},
+  {"name": "the branches", "shape": "tree", "second": "same", "secret": "around", "rest": "dead end", "landmark": "busiest", "cross": true,
+   "structure": "Ways that branch and branch again, with a few joins between the branches, and a second way between the levels."},
+  {"name": "the winding way", "shape": "spiral", "second": "deep", "secret": "shortcut", "rest": "side", "landmark": "middle", "cross": false,
+   "structure": "A way that winds round on itself, each turn joined to the one before it; the second way in comes in lower down."},
+  {"name": "the two halves", "shape": "halves", "second": "same", "secret": "shortcut", "rest": "dead end", "landmark": "busiest", "cross": false,
+   "structure": "Two small loops joined at one room, each half with its own way in."},
+  {"name": "the floors one above another", "shape": "ring", "second": "deep", "secret": "around", "rest": "side", "landmark": "busiest", "cross": true,
+   "structure": "Small loops on each level, joined by two ways up and down, so the levels make a loop of their own; the second way in comes in lower down."},
+  {"name": "the back way in", "shape": "hub", "second": "deep", "secret": "shortcut", "rest": "dead end", "landmark": "middle", "cross": false,
+   "structure": "Spokes from one busy room, with the second way in coming in on a lower level, behind everything."}
+ ],
+ "talkers": ["Tough", "Bandit", "Scout", "Goblin Boss", "Goblin Warrior", "Goblin Minion", "Ogre", "Wight"],
+ "ruins": [
+  {"name": "Spanfall", "file": "hopstone-spanfall.md",
+   "kind": "a sunken keep, its crypt and its undercroft",
+   "quote": "a square keep sunk to its first-floor windows in meadow grass",
+   "levels": [
+    {"name": "the keep", "quote": "The hall", "landmark": {"name": "the broken tower", "sense": "seen", "quote": "A tower with its top fallen"},
+     "rooms": ["passage", "store", "side room", "guardroom", "long room", "landing", "corner room", "back room", "stair head", "pillar room"],
+     "ways": ["door", "arch", "passage"]},
+    {"name": "the crypt", "quote": "The crypt", "landmark": {"name": "the grating overhead", "sense": "seen", "quote": "the crypt's grating"},
+     "rooms": ["niche row", "low vault", "side vault", "bone room", "narrow passage", "round vault", "alcove", "stair foot", "long vault"],
+     "ways": ["passage", "arch", "gap"]},
+    {"name": "the undercroft", "quote": "The undercroft", "landmark": {"name": "the water", "sense": "heard", "quote": "flooded to a human's waist"},
+     "rooms": ["flooded passage", "wet vault", "pool", "dry ledge", "arch room", "drain", "cold vault", "landing"],
+     "ways": ["arch", "wading way", "passage"]}
+   ],
+   "ins": [{"name": "the gatehouse arch", "quote": "A gatehouse arch you duck under"}, {"name": "the yard grating", "quote": "the crypt's grating"}],
+   "deep": {"name": "the dry stair", "quote": "A dry stair at the far end"},
+   "groups": [
+    {"name": "the licence-holders", "quote": "Licence-holders", "creatures": ["Tough"], "level": 0,
+     "want": "the lost toll chest", "want_quote": "find the lost toll chest", "sign": "the scrape of a spade"},
+    {"name": "the dead in livery", "quote": "Skeletons in Orvaline livery", "creatures": ["Skeleton", "Animated Armor"], "level": 1,
+     "want": "what was taken put back", "want_quote": "put back what was taken", "sign": "bone on stone"},
+    {"name": "the rats", "quote": "A Swarm of Rats", "creatures": ["Swarm of Rats"], "level": 0,
+     "want": "food", "sign": "squeaking in the walls"},
+    {"name": "the keepers of the water", "quote": "On the dry stair, a Wight", "creatures": ["Giant Frog", "Wight"], "level": 2,
+     "want": "the toll, one copper", "want_quote": "asks every comer the toll, one copper", "sign": "a croak, and water moving"}
+   ],
+   "items": [
+    {"name": "Potion of Healing", "rarity": "common"},
+    {"name": "Sentinel Shield", "rarity": "uncommon"},
+    {"name": "Weapon of Warning", "rarity": "uncommon"}
+   ]},
+  {"name": "Merriwend", "file": "ruin-merriwend.md",
+   "kind": "a ring of sunken wagons and the burrows under its show tent",
+   "quote": "A fair-town on wheels",
+   "levels": [
+    {"name": "the wagon ring", "quote": "The wagon ring", "landmark": {"name": "the carousel", "sense": "heard", "quote": "It turns every night with nobody winding it"},
+     "rooms": ["wagon", "stall", "cage", "lane", "cart", "tent corner", "pen", "wagon step", "awning"],
+     "ways": ["gap", "lane", "plank"]},
+    {"name": "the burrows", "quote": "An Ankheg has burrowed under", "landmark": {"name": "the canvas overhead", "sense": "seen", "quote": "Canvas fallen over the ring"},
+     "rooms": ["burrow", "tunnel", "hollow", "dug chamber", "root tangle", "collapse", "crawl", "earth room"],
+     "ways": ["tunnel", "crawl", "hole"]}
+   ],
+   "ins": [{"name": "the gap between two wagons", "quote": "Wagons sunk to the hubs"}, {"name": "the burrow mouth", "quote": "An Ankheg has burrowed under"}],
+   "deep": {"name": "the strongbox hollow", "quote": "the strongbox with the last night's takings"},
+   "groups": [
+    {"name": "the rustlers", "quote": "Rustlers hide in empty ones", "creatures": ["Bandit", "Scout"], "level": 0,
+     "want": "an empty wagon to hide in, and something to carry off", "sign": "low voices and a cart creaking"},
+    {"name": "the boars", "quote": "Giant Boars", "creatures": ["Giant Boar"], "level": 0,
+     "want": "the menagerie to themselves", "want_quote": "The menagerie", "sign": "grunting and trampling"},
+    {"name": "the burrower", "quote": "An Ankheg has burrowed under", "creatures": ["Ankheg"], "level": 1,
+     "want": "food", "sign": "earth shifting under your feet"}
+   ],
+   "items": [
+    {"name": "Bag of Tricks", "rarity": "uncommon"},
+    {"name": "Cape of the Mountebank", "rarity": "rare"}
+   ]},
+  {"name": "Kingsummer", "file": "ruin-kingsummer.md",
+   "kind": "an unroofed hall and a half-built tower in scaffold",
+   "quote": "a hall's walls to the first storey",
+   "levels": [
+    {"name": "the hall", "quote": "The hall", "landmark": {"name": "the stone throne", "sense": "seen", "quote": "a stone throne facing the wrong wall"},
+     "rooms": ["wall gap", "roofless room", "stair stub", "corner", "doorway", "court", "footings", "rubble room", "side hall"],
+     "ways": ["gap", "doorway", "wall walk"]},
+    {"name": "the tower", "quote": "Scaffold and half a stair", "landmark": {"name": "the wind in the scaffold", "sense": "heard", "quote": "Scaffold and half a stair"},
+     "rooms": ["platform", "half stair", "ledge", "scaffold walk", "plank bridge", "window gap", "landing", "boarded floor"],
+     "ways": ["plank", "ladder", "ledge"]}
+   ],
+   "ins": [{"name": "the end of the paving", "quote": "A mile of fine paving that stops in grass"}, {"name": "the foot of the scaffold", "quote": "Scaffold and half a stair"}],
+   "deep": {"name": "the top of the tower", "quote": "A Griffon nests on top"},
+   "groups": [
+    {"name": "the goblins", "quote": "One Goblin Warrior on the throne", "creatures": ["Goblin Warrior", "Goblin Minion", "Goblin Boss"], "level": 0,
+     "want": "a turn on the throne", "want_quote": "waiting their turn", "sign": "shouting, and someone giving advice"},
+    {"name": "the ogre", "quote": "an Ogre that has moved in", "creatures": ["Ogre"], "level": 0,
+     "want": "the hall to itself", "sign": "heavy steps and something dragged"},
+    {"name": "the griffon", "quote": "A Griffon nests on top", "creatures": ["Griffon"], "level": 1,
+     "want": "its nest left alone", "sign": "a screech from above"}
+   ],
+   "items": [
+    {"name": "Potion of Giant Strength (hill)", "rarity": "uncommon"},
+    {"name": "Eyes of the Eagle", "rarity": "uncommon"}
+   ]},
+  {"name": "The Rider-Mounds", "file": "ruin-rider-mounds.md",
+   "kind": "a field of barrows and the passages inside the great mounds",
+   "quote": "Low mounds by the hundred",
+   "levels": [
+    {"name": "the barrow field", "quote": "The riders' barrows", "landmark": {"name": "the horse-stones", "sense": "seen", "quote": "Horse-stones ring the field"},
+     "rooms": ["barrow", "opened barrow", "hollow", "ditch", "mound top", "stone circle", "grass walk", "low barrow", "cutting"],
+     "ways": ["ditch", "path", "gap"]},
+    {"name": "inside the great mounds", "quote": "The great mounds", "landmark": {"name": "the hoofbeats of the ring", "sense": "heard", "quote": "walk their horses round the field"},
+     "rooms": ["burial room", "passage", "horse room", "low chamber", "bone room", "earth stair", "side chamber", "fallen passage"],
+     "ways": ["passage", "crawl", "doorway"]}
+   ],
+   "ins": [{"name": "the edge of the field", "quote": "The edge"}, {"name": "the opened great mound", "quote": "The great mounds"}],
+   "deep": {"name": "the last mound", "quote": "The last mound"},
+   "groups": [
+    {"name": "the riders in the mounds", "quote": "Riders and their horses", "creatures": ["Skeleton", "Warhorse Skeleton"], "level": 0,
+     "want": "their barrows left shut", "want_quote": "Rise only if the barrow is opened", "sign": "hooves on bone"},
+    {"name": "the burrower", "quote": "an Ankheg tunnels here", "creatures": ["Ankheg"], "level": 0,
+     "want": "food", "sign": "the ground trembling"},
+    {"name": "the Urghos", "quote": "Every Urgho still mounted", "creatures": ["Wight", "Warhorse Skeleton"], "level": 1,
+     "want": "a case heard to the end", "want_quote": "Hear it to the end", "sign": "a slow ring of hoofbeats"}
+   ],
+   "items": [
+    {"name": "Weapon, +1", "rarity": "uncommon"},
+    {"name": "Horseshoes of Speed", "rarity": "rare"}
+   ]}
+ ],
+ "not_used": {
+  "Lullwatch Priory": "nothing inside it can be talked to: its own creatures are stirges, insects, frogs and marsh lights, and the bandits and the hag are met on the way, not in it",
+  "Coppermere": "the creatures inside the pits (bats, an ooze, a jelly) are not in the fight tables; only a Rust Monster and Harpies on the surface are, and neither is a group to talk to",
+  "Aernys": "its Water Elemental turns back everyone without a paper from the Grove Bench, so a dungeon would have to invent a way past it",
+  "Kaarthax": "the only creature of the fight tables there is the Half-Dragon, which its file puts beyond a lone level 5 hero; its kobolds and wyrmling are not in the tables",
+  "Rukbarr": "its gate stays shut in the first build and its Xorn is never fought; its own creatures are not in the tables",
+  "A swallowed Orvaline town": "it has one paragraph in the forest's file, with no creatures, rooms or treasure of its own to stock it from"
+ }
+}

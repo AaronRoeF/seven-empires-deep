@@ -30,6 +30,6 @@ Sea-folk ask "Which ship?", not "Which city?". At Hopstone the sailor on a bet a
 
 ## Game master only
 
-- Nothing in the first build goes west. The overview gives the Brine no creature list; none is chosen here.
+- West of the Wheel, only the Saltings has encounter tables, for levels 6 to 10, in a file of its own. The overview gives the Brine no creature list; none is chosen here.
 - Whether a ship's deck is a threshold, and who holds it, is the Keysworn's kind of argument. Leave it to them, and never settle it in play.
 - The sailor's bet is lost at Hopstone. He staked his boots.

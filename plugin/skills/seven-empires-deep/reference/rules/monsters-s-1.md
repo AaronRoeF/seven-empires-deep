@@ -1,4 +1,4 @@
-# Monsters, challenge rating 5 and lower: Saber-Toothed Tiger to Specter
+# Monsters, challenge rating 10 and lower: Saber-Toothed Tiger to Sphinx of Wonder
 
 ## Saber-Toothed Tiger
 
@@ -398,6 +398,51 @@
 
 ***Engulf.*** *Strength Saving Throw:* DC 15, one Medium or smaller creature within 5 feet. *Failure:* The target is pulled into the shambling mound’s space and has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Blinded and Restrained conditions, and it takes 10 (3d6) Lightning damage at the start of each of its turns. When the shambling mound moves, the Grappled target moves with it, costing it no extra movement. The shambling mound can have only one creature Grappled by this action at a time.
 
+## Shield Guardian
+
+*Large Construct, Unaligned*
+
+**AC** 17 **Initiative** −1 (9)
+
+**HP** 142 (15d10 + 60)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +4 |
+| Dex | 8 | −1 | −1 |
+| Con | 18 | +4 | +4 |
+| Int | 7 | −2 | −2 |
+| Wis | 10 | +0 | +0 |
+| Cha | 3 | −4 | −4 |
+
+**Immunities** Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+
+**Senses** Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Understands commands given in any language but can’t speak
+
+**CR** 7 (XP 2,900; PB +3)
+
+**Traits**
+
+***Bound.*** The guardian is magically bound to an amulet. While the guardian and its amulet are on the same plane of existence, the amulet’s wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60 feet of the amulet’s wearer, half of any damage the wearer takes (round up) is transferred to the guardian.
+
+***Regeneration.*** The guardian regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point.
+
+***Spell Storing.*** A spellcaster who wears the guardian’s amulet can cause the guardian to store one spell of level 4 or lower. To do so, the wearer must cast the spell on the guardian while within 5 feet of it. The spell has no effect but is stored within the guardian. Any previously stored spell is lost when a new spell is stored. The guardian can cast the spell stored with any parameters set by the original caster, requiring no spell components and using the caster’s spellcasting ability. The stored spell is then lost.
+
+**Actions**
+
+***Multiattack.*** The guardian makes two Fist attacks.
+
+***Fist.*** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 11 (2d6 + 4) Bludgeoning damage plus 7 (2d6) Force damage.
+
+**Reactions**
+
+***Protection.*** *Trigger:* An attack roll hits the wearer of the guardian’s amulet while the wearer is within 5 feet of the guardian. *Response:* The wearer gains a +5 bonus to AC, including against the triggering attack and possibly causing it to miss, until the start of the guardian’s next turn.
+
 ## Shrieker Fungus
 
 *Medium Plant, Unaligned*
@@ -464,7 +509,7 @@
 
 ***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (1d10 + 4) Piercing damage.
 
-***Cold Breath (Recharge 5–6)***. *Constitution Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:* 18 (4d8) Cold damage. *Success:* Half damage.
+***Cold Breath (Recharge 5–6).*** *Constitution Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:* 18 (4d8) Cold damage. *Success:* Half damage.
 
 ***Paralyzing Breath.*** *Constitution Saving Throw:* DC 13, each creature in a 15-foot Cone. *First Failure:* The target has the Incapacitated condition until the end of its next turn, when it repeats the save. *Second Failure:* The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
 
@@ -543,6 +588,47 @@
 **Actions**
 
 ***Life Drain.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (2d6) Necrotic damage. If the target is a creature, its Hit Point maximum decreases by an amount equal to the damage taken.
+
+## Sphinx of Wonder
+
+*Tiny Celestial, Lawful Good*
+
+**AC** 13 **Initiative** +3 (13)
+
+**HP** 24 (7d4 + 7)
+
+**Speed** 20 ft., Fly 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 6 | −2 | −2 |
+| Dex | 17 | +3 | +3 |
+| Con | 13 | +1 | +1 |
+| Int | 15 | +2 | +2 |
+| Wis | 12 | +1 | +1 |
+| Cha | 11 | +0 | +0 |
+
+**Skills** Arcana +4, Religion +4, Stealth +5
+
+**Resistances** Necrotic, Psychic, Radiant
+
+**Senses** Darkvision 60 ft.; Passive Perception 11
+
+**Languages** Celestial, Common
+
+**CR** 1 (XP 200; PB +2)
+
+**Traits**
+
+***Magic Resistance.*** The sphinx has Advantage on saving throws against spells and other magical effects.
+
+**Actions**
+
+***Rend.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
+
+**Reactions**
+
+***Burst of Ingenuity (2/Day).*** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.
 
 ---
 

@@ -29,13 +29,18 @@ You have learned to channel the magical essence of nature to cast spells. See �
 
 **Ranger Features**
 
-| Level | Proficiency Bonus | Class Features | Favored Enemy | Prepared Spells | Spell Slots per Spell Level: 1 | 2 |
-|---|---|---|---|---|---|---|
-| 1 | +2 | Spellcasting, Favored Enemy, Weapon Mastery | 2 | 2 | 2 | — |
-| 2 | +2 | Deft Explorer, Fighting Style | 2 | 3 | 2 | — |
-| 3 | +2 | Ranger Subclass | 2 | 4 | 3 | — |
-| 4 | +2 | Ability Score Improvement | 2 | 5 | 3 | — |
-| 5 | +3 | Extra Attack | 3 | 6 | 4 | 2 |
+| Level | Proficiency Bonus | Class Features | Favored Enemy | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
+|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Favored Enemy, Weapon Mastery | 2 | 2 | 2 | — | — |
+| 2 | +2 | Deft Explorer, Fighting Style | 2 | 3 | 2 | — | — |
+| 3 | +2 | Ranger Subclass | 2 | 4 | 3 | — | — |
+| 4 | +2 | Ability Score Improvement | 2 | 5 | 3 | — | — |
+| 5 | +3 | Extra Attack | 3 | 6 | 4 | 2 | — |
+| 6 | +3 | Roving | 3 | 6 | 4 | 2 | — |
+| 7 | +3 | Subclass feature | 3 | 7 | 4 | 3 | — |
+| 8 | +3 | Ability Score Improvement | 3 | 7 | 4 | 3 | — |
+| 9 | +4 | Expertise | 4 | 9 | 4 | 3 | 2 |
+| 10 | +4 | Tireless | 4 | 9 | 4 | 3 | 2 |
 
 ***Prepared Spells of Level 1+***. You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Ranger spells. *Cure Wounds* and *Ensnaring Strike* are recommended.
 
@@ -86,6 +91,22 @@ You gain the Ability Score Improvement feat (see “Feats”) or another feat of
 ### Level 5: Extra Attack
 
 You can attack twice instead of once whenever you take the Attack action on your turn.
+
+### Level 6: Roving
+
+Your Speed increases by 10 feet while you aren’t wearing Heavy armor. You also have a Climb Speed and a Swim Speed equal to your Speed.
+
+### Level 9: Expertise
+
+Choose two of your skill proficiencies with which you lack Expertise. You gain Expertise in those skills.
+
+### Level 10: Tireless
+
+Primal forces now help fuel you on your journeys, granting you the following benefits.
+
+***Temporary Hit Points.*** As a Magic action, you can give yourself a number of Temporary Hit Points equal to 1d8 plus your Wisdom modifier (minimum of 1). You can use this action a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+
+***Decrease Exhaustion.*** Whenever you finish a Short Rest, your Exhaustion level, if any, decreases by 1.
 
 ## Ranger Spell List
 
@@ -163,6 +184,14 @@ You gain one of the following feature options of your choice. Whenever you finis
 ***Colossus Slayer.*** Your tenacity can wear down even the most resilient foes. When you hit a creature with a weapon, the weapon deals an extra 1d8 damage to the target if it’s missing any of its Hit Points. You can deal this extra damage only once per turn.
 
 ***Horde Breaker.*** Once on each of your turns when you make an attack with a weapon, you can make another attack with the same weapon against a different creature that is within 5 feet of the original target, that is within the weapon’s range, and that you haven’t attacked this turn.
+
+### Level 7: Defensive Tactics
+
+You gain one of the following feature options of your choice. Whenever you finish a Short or Long Rest, you can replace the chosen option with the other one.
+
+***Escape the Horde.*** Opportunity Attacks have Disadvantage against you.
+
+***Multiattack Defense.*** When a creature hits you with an attack roll, that creature has Disadvantage on all other attack rolls against you this turn.
 
 ---
 

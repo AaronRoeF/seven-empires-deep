@@ -35,10 +35,14 @@ choose to.
   node, as the opening's call 2 reads Start here), then:
 
   ```
-  hugh.py feedback --tab "<chronicle tab>" <<'READ'
+  hugh.py feedback --tab "<chronicle tab>" <<'<fresh end word>'
   <that read, pasted>
-  READ
+  <fresh end word>
   ```
+
+  `<fresh end word>` is never used as written. Make up an end word of ten letters and digits, never one
+  written in any file; check that no line of the pasted text is that word; keep it in single quotes, so nothing
+  in the block is read.
 
   Show its `show` as it stands, then carry on with the scene.
 

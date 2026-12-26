@@ -27,7 +27,8 @@ else. He has no last name, ever.
 
 ## When he comes
 
-- **The opening.** He is always in episode 1's first scene (`opening-episode.md`).
+- **The opening.** He is always in episode 1's first scene (`opening-episode.md`; for a hero brought in,
+  `hero-card.md`).
 - **Every later episode.** At the start of each episode, run
   `hugh.py hugh-due --episode E --last-seen <Count E>`. `E` is the episode now starting; `Count E` is in
   the notes tab's Counts. The script keeps its hidden roll for the next row. When he comes is never the

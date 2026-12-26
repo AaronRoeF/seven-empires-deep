@@ -42,6 +42,100 @@ def newer_than_running(book_version) -> bool:
     return mine is not None and theirs is not None and theirs > mine
 
 
+# Task 10 of 0.7.0. A book last saved before 0.7.0 may hold rulings its game master made up on matters this build
+# settles by rule; they would now fight the rules. At its first opening under this build the check gives one Ruling,
+# word for word, and one plain sentence for the player; the first save writes the Ruling after any the book holds,
+# under its own topic (session.py, `talk_ops`), and the same save writes this build's version, so it is given once.
+RETIRED_FROM = "0.7.0"
+RETIRED_TOPIC = "Settled by the rules"
+RETIRED = ("From build 0.7.0 the game's own rules settle experience and what pays it, when a level takes hold, a foe "
+           "driven off, a foe leaving reach, gunpowder, and when a dungeon is offered. Earlier rulings on these no "
+           "longer apply.")
+UPDATED = "This game has been updated, and some rulings made along the way are now part of the game itself."
+_NO_RULINGS_YET = "None yet. Each ruling is one line, under a heading for its topic."
+_RULINGS_HOW = "Each ruling is one line, under a heading for its topic."
+
+
+def retired_owed(book_version, talk=None) -> bool:
+    """Whether the book is owed the Ruling: it was last saved before 0.7.0, or says no version (before 0.4.0) or one
+    that is not numbers, and the choices table, when read, does not already name the Ruling's topic on its Rulings
+    row (a book this build saved and an older build saved again)."""
+    theirs = _version_key(book_version)
+    if theirs is not None and theirs >= _version_key(RETIRED_FROM):
+        return False
+    cell = rulings_cell(talk)
+    return not (cell and RETIRED_TOPIC.lower() in cell[1].lower())
+
+
+def rulings_cell(talk):
+    """The Rulings row of a choices table as read: (its row number counted from 1 below the heading, its cell's text),
+    or None."""
+    for i, r in enumerate((talk or {}).get("rows") or [], 1):
+        if r and " ".join(str(r[0]).split()) == RULINGS_ON:
+            return i, " ".join(str(r[1] if len(r) > 1 else "").split())
+    return None
+
+
+def retired_ops(talk) -> tuple:
+    """The ops on How you like to play that write the Ruling, as `talk_ops` takes them, and the Rulings row's cell
+    after them (None when it is not written). No op in them can be refused by the book's text, whatever shape the
+    book is in (task 10, fix round 1):
+    - the heading and the Ruling go at the end of the tab, after every ruling the book holds; that op finds no text;
+    - the Rulings cell is written only from its words exactly as the read showed them (`rulings`, from
+      `rulings_read`), never a copy with its spaces closed up: a cell that says there are none (`none yet`,
+      `None yet.`, `-`, in any case) becomes the topic; any other gets the topic after its last words, found by
+      the shortest end of the cell that is there once; a cell the read did not show, or one no such end can be
+      found in, is left as it is;
+    - the sentence that says there are none is replaced only when the read showed it (`sentence`);
+    - after a save that carried the Ruling went missing (`plain`), the Ruling goes again by the first op alone.
+    No ruling the book holds is changed or removed."""
+    talk = talk or {}
+    insert = {"op": "insert", "target": {"kind": "root"}, "side": "end", "source": {"as": "markdown", "from": {
+        "kind": "inline", "content": f"### {RETIRED_TOPIC}\n\n{RETIRED}"}}}
+    if talk.get("plain") or not talk.get("id"):
+        return [insert], None
+    ops, after, cell = [], None, rulings_cell(talk)
+    found = _rulings_find(talk.get("rulings")) if cell else None
+    if found:
+        text, content, after = found
+        ops.append({"op": "replace", "target": {"kind": "find", "text": text, "within": {
+            "kind": "cell", "table": talk["id"], "row": cell[0], "col": 1}},
+            "with": {"from": {"kind": "inline", "content": content}, "as": "text"}})
+    if talk.get("sentence"):
+        ops.append({"op": "replace", "target": {"kind": "find", "text": _NO_RULINGS_YET},
+                    "with": {"from": {"kind": "inline", "content": _RULINGS_HOW}, "as": "text"}})
+    return ops + [insert], after
+
+
+_BREAK = re.compile(r"\s|\\n")     # a space, or a line break as a read may show it in a cell ("\n")
+
+
+def _rulings_find(paras):
+    """From the Rulings cell's paragraphs as read: (the text to find, word for word as read; what it becomes; the
+    cell after, its spaces closed up), or None to leave the cell alone. A cell that says there are none is found
+    whole and becomes the topic; any other is found by the shortest end of its last paragraph, cut where a word
+    starts, that is in the cell once and holds no line break, and gets the topic after it."""
+    if not paras or not isinstance(paras, list):
+        return None
+    whole = "".join(str(p) for p in paras)
+    words = " ".join(_BREAK.sub(" ", whole).split())
+    if not words:
+        return None
+    last = str(paras[-1])
+    if words.lower() in (NO_RULINGS, NO_RULINGS + ".", "-"):
+        bare = last.strip()
+        if len(paras) == 1 and bare and "\n" not in bare and "\\n" not in bare:
+            return bare, RETIRED_TOPIC, RETIRED_TOPIC
+    tail = last.rstrip()
+    for at in sorted({m.end() for m in _BREAK.finditer(tail)} | {0}, reverse=True):
+        end = tail[at:]
+        if "\n" in end or "\\n" in end:
+            break
+        if end and whole.count(end) == 1:
+            return end, f"{end}, {RETIRED_TOPIC}", f"{words}, {RETIRED_TOPIC}"
+    return None
+
+
 def normalise(cell: str):
     """Cell text to a comparable value: a whole number becomes an int, anything else stays text.
 
@@ -85,7 +179,7 @@ FIRST_LINE = {
                                     "Nothing here is for you to read or change.",
 }
 GM_HEADING = "For the game master (ignore this)"
-# The last row of the choices table names the headings under Rulings, so an opening reads the headings
+# The Rulings row of the choices table names the headings under Rulings, so an opening reads the headings
 # without reading the rulings themselves (design save rule 4).
 RULINGS_ON = "Rulings so far, by topic"
 NO_RULINGS = "none yet"
@@ -95,7 +189,7 @@ CHRONICLE_HEAD = {"#": "#", "What is now true": "Now true", "Dice": "Rolls", "Wh
                   "Kind": "Kind", "Check": "Stamp"}
 SHEET_HEAD = ("Saved as", "Now", "What it means")
 # The quick reference at the top of Your hero and companions, for a player planning a turn: every weapon, spell and
-# item that can be used, what it costs, and what it does (Aaron, 2026-12-22). It holds nothing that changes in play
+# item that can be used, what it costs, and what it does (the owner, 2026-12-22). It holds nothing that changes in play
 # (that is in the sheet's own table below it), so it is written at the making and at a level or a new item only.
 QUICK = "Ready for a fight"
 QUICK_HEAD = ("What", "Costs", "What it does")
@@ -104,7 +198,7 @@ SHEET_TAB = "Your hero and companions"
 # What a sheet row means, for the fields every hero has. A companion's fields carry the companion's
 # name first ("Wren hp"), so each field name is used once in the whole book (ruling R17).
 MEANS = {
-    "level": "Level: rises as experience grows, and makes the hero stronger",
+    "level": "Level: the level in effect, which makes the hero stronger; a new level takes hold after a long rest",
     "xp": "Experience points, earned in play",
     "hp": "Hit points: harm the hero can take; at 0 they fall",
     "hp max": "The most hit points there can be",
@@ -122,6 +216,15 @@ MEANS = {
                 "ability check and roll that check with advantage. - until he gives it; ready, used, or not working",
     "bond": "How close they are to the hero, from 0 to 5",
     "weight": "How much they count when a fight is sized: 1, or a half",
+    "inspiration": "Heroic Inspiration: yes while the hero has it. Spend it to roll one die again and keep the new "
+                   "roll; there is never more than one",
+    # A hero brought in on a hero card (task 9b of 0.7.0, herocard.py) has these rows too.
+    "subclass": "The path the hero took in their class",
+    "attacks": "How many attacks one Attack action makes, by the rules",
+    "magic": "Magic things carried, each with what it does",
+    "spells": "The spells the hero has ready",
+    "look": "How the hero looks",
+    "known for": "What the hero is known for",
 }
 _PROGRESS = ("level", "xp")
 
@@ -188,6 +291,7 @@ RESUME = (
     ("save", "save number", int),
     ("close_stamp", "stamp at last close", str),
     ("carry", "experience carried", int),
+    ("owed", "experience held", list),
     ("chronicle", "chronicle tab", str),
     ("table", "episode table", str),
     ("threads", "open business table", str),
@@ -203,9 +307,23 @@ RESUME = (
 # save number counts the saves of this book. tab versions holds each tab's revision as the last accepted
 # write or read before this save left it, by node id (the document tools keep one revision per tab, none for
 # the whole doc): "node rev, node rev". Both from design 6.6.
+# experience held (0.7.0) is the experience record's `owed`: the half of a fight's pay held under a foe that got away
+# or was got past, as `the bandit: 113; the toll guards: 100`; a book made before 0.7.0 has no such line, and holds none.
 # game version is the plugin's version that last saved the book: written at its making and at every save and close
 # by the script (never by the game master), so a later build can tell an old book. A book made before 0.4.0 has no
 # such line: it reads as None, and its first save writes it.
+# A hero brought in on a card (0.7.0, task 9b) has no line of its own here: what it holds that the rules have no
+# place for (a town, a ship) is said once in its first situation, `HOLDS_SAID`, and kept as People and places rows,
+# so every block, old and new, keeps the same lines.
+HOLDS_SAID = "Beyond the sheet the hero holds {}."
+# Start here's words above the roads: a book that plays the opening, and one begun with a hero brought in, whose roads
+# open at episode 1's close.
+ROADS_FROM = ("After the opening, from the end of episode 3, three roads are open. Each says what it could bring you, "
+              "what it could cost, and what may happen if you leave it alone. Before then the table is a first draw, "
+              "made again when episode 3 ends.")
+ROADS_FROM_CARD = ("From the end of episode 1, three roads are open. Each says what it could bring you, what it could "
+                   "cost, and what may happen if you leave it alone. Before then the table is a first draw, made again "
+                   "when episode 1 ends.")
 _LABEL = {label: (key, kind) for key, label, kind in RESUME}
 RESUME_OPEN = "```text"
 RESUME_CLOSE = "```"
@@ -242,6 +360,8 @@ def resume_block(state: dict) -> str:
             text = str(v)
         elif kind is dict:
             text = _versions_text(v) or "-"
+        elif kind is list:
+            text = _owed_text(v) or "-"
         else:
             text = " ".join(str(full_id(v) if key in _ID_KEYS else v).replace("`", "'").split()) or "-"
         lines.append(f"{label}: {text}")
@@ -259,6 +379,29 @@ def _versions_text(v) -> str:
             raise ValueError(f"not a usable tab version: {node!r} {rev!r}")
         parts.append(f"{node} {rev}")
     return ", ".join(parts)
+
+
+def _owed_text(v) -> str:
+    """`experience held`: each foe's name and the experience held under it, `the bandit: 113; the toll guards: 100`."""
+    import xp
+    if not isinstance(v, list):
+        raise ValueError("experience held must be a list of {\"name\", \"amount\"}")
+    return "; ".join(f"{o['name'].replace('`', chr(39))}: {o['amount']}" for o in xp.owed_list(v))
+
+
+def _read_owed(value: str):
+    import xp
+    out = []
+    for part in value.split(";"):
+        name, _, amount = part.strip().rpartition(":")
+        try:
+            out.append({"name": name.strip(), "amount": int(amount.strip().replace(",", ""))})
+        except ValueError:
+            raise ValueError(f"the resume block's experience held cannot be read at {part.strip()!r}") from None
+    try:
+        return xp.owed_list(out) or None
+    except ValueError:
+        raise ValueError(f"the resume block's experience held cannot be read: {value!r}") from None
 
 
 def _read_versions(value: str) -> dict:
@@ -322,6 +465,8 @@ def _read_resume(lines) -> dict:
                 raise ValueError(f"the resume block's {label!r} is not a whole number: {value!r}") from None
         elif kind is dict:
             out[key] = _read_versions(value)
+        elif kind is list:
+            out[key] = _read_owed(value)
         else:
             out[key] = value
     return out
@@ -398,13 +543,23 @@ def ready_book(settings: dict, rng) -> dict:
     if not isinstance(settings, dict):
         raise ValueError("settings must be an object")
     hero = json.loads(READY_HERO.read_text(encoding="utf-8"))["hero"]
-    return new_book(hero, [], {**READY_SETTINGS, **settings}, rng)
+    return new_book(hero, [], {**READY_SETTINGS, **settings}, rng,
+                    set_by_game=tuple(k for k in READY_SETTINGS if k not in settings))
 
 
-def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
-    """A new campaign book: {"title", "tabs"}, the tabs an ordered map of tab name to Markdown."""
+# A setting the player never chose (the ready hero's How dangerous) is labelled so: the settings card and the
+# `settings` reply leave it out (task 6 of 0.7.0).
+BY_GAME = " (set by the game)"
+
+
+def new_book(hero: dict, companions: list, settings: dict, rng, set_by_game=(), arrival: dict = None) -> dict:
+    """A new campaign book: {"title", "tabs"}, the tabs an ordered map of tab name to Markdown. `set_by_game`: the
+    settings the player did not choose, labelled so in How you like to play. `arrival`: what a hero brought in on a
+    card holds besides its sheet (herocard.arrive's `book`): rulings, People and places rows, the line for what it
+    holds beyond the sheet, and where it stands."""
     import dice
     import hughvisits
+    import names
     import rules
     import threats
     import worldturn
@@ -421,7 +576,7 @@ def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
     name = " ".join(str(hero["name"]).split())
     level = int(hero.get("level", 1))
     total = int(hero.get("xp", 0))
-    # When Brother Hugh comes is never the player's to set or to see (Aaron, 2026-12-16: "a spontaneous
+    # When Brother Hugh comes is never the player's to set or to see (the owner, 2026-12-16: "a spontaneous
     # surprise"). A chat still running the older text may pass the old "hugh" setting: it is dropped.
     settings = {k: v for k, v in settings.items() if k != "hugh"}
     roads = _roads(level, _weight(companions), rng)
@@ -431,7 +586,7 @@ def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
     import xp
     nxt = xp.next_level_xp(level)
     progress = [("level", level, MEANS["level"]),
-                ("xp", total, MEANS["xp"] + (f"; {nxt:,} reaches level {level + 1}" if nxt else ""))]
+                ("xp", total, MEANS["xp"] + (f"; {nxt:,} reaches level {level + 1}" if nxt else f"; {xp.TOP}"))]
     cards = [worldturn.lead_card(r["plan"]) for r in roads]
     lead_rows = [(f"Road {i}", c["offers"], c["risks"], c["cost_of_ignoring"]) for i, c in enumerate(cards, 1)]
     item = rumoured_item(roads)
@@ -441,14 +596,17 @@ def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
              "chronicle": CHRONICLE, "table": None, "threads": None, "names": None, "talk": None,
              "story_from": None, "versions": None,  # versions: first written at the first save
              "game_version": version()}
+    arrival = arrival or {}
+    if arrival.get("place"):
+        state["place"] = arrival["place"]
+    if arrival.get("holds"):
+        state["situation"] += " " + HOLDS_SAID.format(arrival["holds"])
     start = "\n\n".join([
         FIRST_LINE["Start here"],
         "## Your progress",
         _table(SHEET_HEAD, progress),
         "## Where you could go next",
-        "After the opening, from the end of episode 3, three roads are open. Each says what it could bring you, "
-        "what it could cost, and what may happen if you leave it alone. Before then the table is a first draw, "
-        "made again when episode 3 ends.",
+        (ROADS_FROM_CARD if arrival.get("card") else ROADS_FROM),
         _table(("Road", "What it offers", "What it risks", "If you leave it alone"), lead_rows),
         "## A rumoured item",
         rumour(item),
@@ -462,11 +620,21 @@ def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
 
     # Your hero and companions. Every hero carries the pamphlet row from the start, empty until Brother Hugh gives
     # it, so giving it is an ordinary change of a cell that is already there.
+    # The hero's limits (limits.py) are lines under the hero's table, `Limit: <tag>: <plain words>`, never rows; and
+    # every hero has an inspiration row. A new hero starts with what the open rules give its kind: "Human characters
+    # start each day with Heroic Inspiration" (rules/core.md, Heroic Inspiration; Resourceful, rules/species.md), so
+    # a Human starts `yes` and any other `no`, unless the hero object says otherwise.
+    import limits
     pamphlet = rules.data()["pamphlet"]
-    hero_fields = {k: v for k, v in hero.items() if k not in _PROGRESS and k not in (pamphlet["field"], "quick")}
+    lines = limits.sheet_lines(hero.get("limits"))
+    hero_fields = {k: v for k, v in hero.items()
+                   if k not in _PROGRESS and k not in (pamphlet["field"], "quick", "limits", limits.INSPIRATION)}
+    human = re.match(r"human\b", str(hero.get("species", "")).strip().lower()) is not None
+    hero_fields[limits.INSPIRATION] = hero.get(limits.INSPIRATION, "yes" if human else "no")
     hero_fields[pamphlet["field"]] = pamphlet["states"][0]
     quick = [f"## {QUICK}", _table(QUICK_HEAD, _quick_rows(hero["quick"]))] if hero.get("quick") else []
-    party = [FIRST_LINE["Your hero and companions"], *quick, f"## {name}", _table(SHEET_HEAD, _sheet_rows(hero_fields))]
+    party = [FIRST_LINE["Your hero and companions"], *quick, f"## {name}", _table(SHEET_HEAD, _sheet_rows(hero_fields)),
+             *lines]
     for c in companions:
         cname = " ".join(str(c["name"]).split())
         party += [f"## {cname}", _table(SHEET_HEAD, _sheet_rows(c, prefix=cname + " "))]
@@ -480,21 +648,32 @@ def new_book(hero: dict, companions: list, settings: dict, rng) -> dict:
         _table(("What", "How it ended", "Episode"), []),
     ])
     world = "\n\n".join([FIRST_LINE["People and places"],
-                         "## Everyone so far", _table(("Name",), []),
-                         "## What your hero knows", _table(("Name", "Who or what", "Where", "Notes"), [])])
+                         "## Everyone so far", _table(tuple(h for h, _ in names.COLUMNS), arrival.get("names", [])),
+                         "## What your hero knows", _table(("Name", "Who or what", "Where", "Notes"),
+                                                           arrival.get("knows", []))])
     story = "\n\n".join([FIRST_LINE["The story so far"], "Nothing yet: the story begins with your first episode."])
 
     labels = {"tone": "Tone", "pace": "Pace", "stakes": "How dangerous",
               "avoid": "Things you don't want in your game", "enjoys": "What you enjoy"}
-    talk_rows = [(labels.get(k, k), v) for k, v in settings.items() if k not in ("start_place",)]
-    talk_rows.append((RULINGS_ON, NO_RULINGS))
+    talk_rows = [(labels.get(k, k) + (BY_GAME if k in set_by_game else ""), v) for k, v in settings.items()
+                 if k not in ("start_place",)]
+    import herocard
+    brought = [" ".join(str(r).split()) for r in arrival.get("rulings", []) if str(r).strip()]
+    talk_rows.append((RULINGS_ON, herocard.RULINGS_TOPIC if brought else NO_RULINGS))
+    rulings = (["Each ruling is one line, under a heading for its topic.", f"### {herocard.RULINGS_TOPIC}", *brought]
+               if brought else ["None yet. Each ruling is one line, under a heading for its topic."])
     talk = "\n\n".join([FIRST_LINE["How you like to play"], _table(("About", "Your choice"), talk_rows),
-                        "## Rulings", "None yet. Each ruling is one line, under a heading for its topic."])
+                        "## Rulings", *rulings])
 
     sealed = json.loads((Path(__file__).resolve().parent / "data" / "sealed.json").read_text(encoding="utf-8"))
     ladder = hughvisits.ladder(rng)
-    taker = dice.draw(6, rng) + 1  # who takes the stones: drawn last, so the roads and the ladder keep their draws
-    opening = worldturn.opening_plans(taker, _weight(companions))
+    if arrival.get("card"):
+        # A hero brought in (the owner's ruling, 2026-12-26): no opening at Hopstone. Episode 1 is a plan drawn at the
+        # hero's level, as any later episode's is, and the roads open at its close.
+        opening = [{"episode": 1, **worldturn.draw_plan(level, _weight(companions), 1, {}, 0, "none", rng)}]
+    else:
+        taker = dice.draw(6, rng) + 1  # who takes the stones: drawn last, so the roads and the ladder keep their draws
+        opening = worldturn.opening_plans(taker, _weight(companions))
     opened = threats.open_clocks(rng)  # the slow threats this game opens: drawn after everything else
     letters = "ABC"[:len(opened)]
     notes = "\n\n".join([
@@ -859,6 +1038,147 @@ def _resume_from(blocks, markdown: str):
     return None if resume is None else {k: resume.get(k) for k, _, _ in RESUME}
 
 
+def _id_tables(text: str) -> list:
+    """Every table in the reads of a paste, with its full id and its rows' full ids (the heading row first):
+    [{"id", "head", "rows", "row_ids"}]. A read's short ids (`.357`) take that read's prefix. Markdown has no ids,
+    so a paste with no xml gives []."""
+    if not _DOC.search(str(text)):
+        return []
+    out = []
+    for doc in _xml_docs(str(text)):
+        prefix = next((el.get("id").split(".")[0] for el in doc.iter()
+                       if el.get("id") and not el.get("id").startswith(".")), "")
+
+        def full(i):
+            return (prefix + i) if i and i.startswith(".") else i
+        for table in doc.iter("table"):
+            if table.find(".//gap") is not None:
+                continue
+            head, rows, ids = [], [], []
+            for row in table.iter("row"):
+                cells = [" ".join(" ".join(_xml_text(par).replace("\\n", " ").split()) for par in cell)
+                         for cell in row.findall("cell")]
+                ids.append(full(row.get("id")))
+                if not head and not rows and row.find("cell") is not None and row.find("cell").get("header") == "true":
+                    head = [_head(c) for c in cells]
+                else:
+                    rows.append(cells)
+            out.append({"id": full(table.get("id")), "head": head, "rows": rows, "row_ids": ids})
+    return out
+
+
+NAMES_HEAD, KNOWS_COL, TALK_HEAD = "Name", "Who or what", ("About", "Your choice")
+
+
+def _is_names(table) -> bool:
+    return bool(table["head"]) and table["head"][0] == NAMES_HEAD and KNOWS_COL not in table["head"]
+
+
+def names_table(text: str, table_id=None):
+    """The names table (People and places, Everyone so far) in a paste: by the resume block's id when it is
+    there, else the one table headed Name without Who or what. Rows as lists of cells; None when not read."""
+    tables = _id_tables(text)
+    found = [t for t in tables if table_id and t["id"] == table_id and _is_names(t)] or \
+        [t for t in tables if _is_names(t)]
+    if found:
+        return found[0]
+    for b in _blocks(text):                       # Markdown: no ids, so nothing can be written from it
+        if b[0] == "table" and b[1] and b[1][0] == NAMES_HEAD and KNOWS_COL not in b[1]:
+            return {"id": None, "head": list(b[1]), "rows": [cells for _, cells in b[2]], "row_ids": []}
+    return None
+
+
+def talk_table(text: str, table_id=None):
+    """The choices table on How you like to play, as names_table reads the names table."""
+    tables = [t for t in _id_tables(text) if tuple(t["head"][:2]) == TALK_HEAD]
+    found = [t for t in tables if table_id and t["id"] == table_id] or tables
+    if found:
+        return found[0]
+    for b in _blocks(text):
+        if b[0] == "table" and tuple(b[1][:2]) == TALK_HEAD:
+            return {"id": None, "head": list(b[1]), "rows": [cells for _, cells in b[2]], "row_ids": []}
+    return None
+
+
+def _inner(el) -> str:
+    """An element's words as the read shows them, without the text after it."""
+    return (el.text or "") + "".join(_xml_text(child) for child in el)
+
+
+def rulings_read(text: str):
+    """The choices table's Rulings cell in a paste, word for word as read (its paragraphs' text, nothing closed up),
+    for the Ruling's op (task 10, fix round 1); None when the paste shows no such cell with ids."""
+    if not _DOC.search(str(text)):
+        return None
+    for doc in _xml_docs(str(text)):
+        for table in doc.iter("table"):
+            rows = table.findall("row")
+            if not rows or table.find(".//gap") is not None:
+                continue
+            head = [" ".join(_inner(c).split()) for c in rows[0].findall("cell")]
+            if tuple(head[:2]) != TALK_HEAD:     # one choices table in a book: found by its heading row
+                continue
+            for row in rows[1:]:
+                cells = row.findall("cell")
+                if len(cells) > 1 and " ".join(_inner(cells[0]).split()) == RULINGS_ON:
+                    return [_inner(par) for par in cells[1]] or [_inner(cells[1])]
+    return None
+
+
+def sentence_shown(text: str) -> bool:
+    """Whether a paste shows, word for word in one paragraph, the sentence that says there are no rulings yet."""
+    if _NO_RULINGS_YET not in str(text):
+        return False
+    return any(_NO_RULINGS_YET in _inner(el) for doc in _xml_docs(str(text)) for el in doc.iter()
+               if el.tag not in ("doc", "table", "row", "cell"))
+
+
+STEPS_HEAD, DUNGEON_ROW = ("Label", "Code"), "Dungeon"
+
+
+def steps_table(text: str):
+    """The notes tab's Steps table in a paste, with its id and rows, for the Dungeon row (task 9 of 0.7.0); None
+    when the paste holds no ids."""
+    found = [t for t in _id_tables(text) if tuple(t["head"][:2]) == STEPS_HEAD]
+    return found[0] if found else None
+
+
+def dungeon_cell(tab: str, markdown: str):
+    """The Dungeon row's Code in the notes tab as pasted, or None: a book that has never been offered a dungeon has
+    no such row."""
+    for t in parse(tab, markdown)["tables"]:
+        if t["heading"] == "Steps":
+            for r in t["rows"]:
+                if " ".join(str(r.get("Label") or "").split()) == DUNGEON_ROW:
+                    return " ".join(str(r.get("Code") or "").split()) or None
+    return None
+
+
+def party(text: str):
+    """Who the sheets in a paste belong to: the hero (the heading over the table holding `hp`), the companions
+    (each heading over a table holding `<heading> hp`), and every sheet value. None with no hero's table."""
+    hero, companions, heading = None, [], None
+    for b in _blocks(text):
+        if b[0] == "heading":
+            heading = b[1]
+        elif b[0] == "table" and b[1][:2] == list(SHEET_HEAD[:2]) and heading:
+            fields = {" ".join(c[0].split()) for _, c in b[2] if c}
+            if "hp" in fields and hero is None:
+                hero = heading
+            elif f"{heading} hp" in fields and heading not in companions:
+                companions.append(heading)
+    if hero is None:
+        return None
+    return {"hero": hero, "companions": companions, "sheet": _sheet(_blocks(text))}
+
+
+def limit_tags(markdown: str) -> list:
+    """The tags of the hero's limit lines (`Limit: <tag>: <plain words>`) in a paste, in order; [] when it holds
+    none, as in any book made before 0.7.0."""
+    import limits
+    return limits.read_lines(b[1] for b in _blocks(markdown) if b[0] == "text")
+
+
 def is_chronicle_tab(name: str) -> bool:
     """What happened, or one of its later tabs ("What happened, episodes 11 to 20")."""
     return name == CHRONICLE or str(name).startswith(CHRONICLE + ", episodes ")
@@ -965,7 +1285,8 @@ def verify_tab(markdown: str, anchor: str = None, sheet: dict = None, tab: str =
     companions read (no sheets to check the entries against, unless `--sheet` gives them), is never `ok`;
     `chain_ok` is the chain's own result either way. Also gives each tab's revision read (`versions`), for the
     next save; `game_version`, the version the book was last saved with and the one running; and `note`, only when
-    the book's is the newer, to say to the player once.
+    the book's is the newer, to say to the player once. A book last saved before 0.7.0 (`retired_owed`) also gets
+    `ruling`, the one Ruling its first save writes, and `note` is then the plain sentence UPDATED.
     """
     import entry
     if sheet is not None and not isinstance(sheet, dict):
@@ -998,11 +1319,15 @@ def verify_tab(markdown: str, anchor: str = None, sheet: dict = None, tab: str =
     res["anchor"] = anchor or entry.START
     res["checked_against_resume"] = bool(resume)
     res["versions"] = versions(markdown)
+    res["limits"] = limit_tags(markdown)  # the sheet's limit tags, for each turn's "limits" and award's --limits
     # The version that last saved the book and the one running, for the scripts (never said); a plain note to say
     # once when the book's is newer. A later build that must mend an old book at the opening reads it here.
     res["game_version"] = {"book": (resume or {}).get("game_version"), "running": version()}
     if newer_than_running(res["game_version"]["book"]):
         res["note"] = NEWER
+    elif resume and retired_owed(res["game_version"]["book"], talk_table(markdown)):
+        res["ruling"] = RETIRED      # task 10: the first save's talk_ops write it (session.py)
+        res["note"] = UPDATED
     return res
 
 
@@ -1163,7 +1488,7 @@ def opening_batch(text: str) -> dict:
 
     Whole: Your hero and companions; Game master's notes, in code. Narrow, by the ids the resume block keeps:
     the chronicle tab from the episode's table (after a close that is the old table, then the new heading and
-    its empty table), the open business table, the names table, the choices table (its last row names the
+    its empty table), the open business table, the names table, the choices table (its Rulings row names the
     rulings' topics) and The story so far from the second-to-last paragraph. An id given as `-` reads that
     tab whole; write the id in at the next save.
     """

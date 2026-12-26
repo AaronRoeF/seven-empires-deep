@@ -1,45 +1,4 @@
-# Monsters, challenge rating 5 and lower: Sphinx of Wonder to Swarm of Venomous Snakes
-
-## Sphinx of Wonder
-
-*Tiny Celestial, Lawful Good*
-
-**AC** 13 **Initiative** +3 (13)
-
-**HP** 24 (7d4 + 7)
-
-**Speed** 20 ft., Fly 40 ft.
-
-|  |  | MOD | SAVE |
-|---|---|---|---|
-| Str | 6 | −2 | −2 |
-| Dex | 17 | +3 | +3 |
-| Con | 13 | +1 | +1 |
-| Int | 15 | +2 | +2 |
-| Wis | 12 | +1 | +1 |
-| Cha | 11 | +0 | +0 |
-
-**Skills** Arcana +4, Religion +4, Stealth +5
-
-**Resistances** Necrotic, Psychic, Radiant
-
-**Senses** Darkvision 60 ft.; Passive Perception 11
-
-**Languages** Celestial, Common
-
-**CR** 1 (XP 200; PB +2)
-
-**Traits**
-
-***Magic Resistance.*** The sphinx has Advantage on saving throws against spells and other magical effects.
-
-**Actions**
-
-***Rend.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
-
-**Reactions**
-
-***Burst of Ingenuity (2/Day).*** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.
+# Monsters, challenge rating 10 and lower: Spider to Swarm of Venomous Snakes
 
 ## Spider
 
@@ -77,6 +36,51 @@
 **Actions**
 
 ***Bite.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 1 Piercing damage plus 2 (1d4) Poison damage.
+
+## Spirit Naga
+
+*Large Fiend, Chaotic Evil*
+
+**AC** 17 **Initiative** +3 (13)
+
+**HP** 135 (18d10 + 36)
+
+**Speed** 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 18 | +4 | +4 |
+| Dex | 17 | +3 | +6 |
+| Con | 14 | +2 | +5 |
+| Int | 16 | +3 | +3 |
+| Wis | 15 | +2 | +5 |
+| Cha | 16 | +3 | +6 |
+
+**Immunities** Poison; Charmed, Poisoned
+
+**Senses** Darkvision 60 ft.; Passive Perception 12
+
+**Languages** Abyssal, Common
+
+**CR** 8 (XP 3,900; PB +3)
+
+**Traits**
+
+***Fiendish Restoration.*** If it dies, the naga returns to life in 1d6 days and regains all its Hit Points. Only a *Wish* spell can prevent this trait from functioning.
+
+**Actions**
+
+***Multiattack.*** The naga makes three attacks, using Bite or Necrotic Ray in any combination.
+
+***Bite.*** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 7 (1d6 + 4) Piercing damage plus 14 (4d6) Poison damage.
+
+***Necrotic Ray.*** *Ranged Attack Roll:* +6, range 60 ft. *Hit:* 21 (6d6) Necrotic damage.
+
+***Spellcasting.*** The naga casts one of the following spells, requiring no Somatic or Material components and using Intelligence as the spellcasting ability (spell save DC 14):
+
+**At Will:** *Detect Magic*, *Mage Hand*, *Minor Illusion*, *Water Breathing*
+
+**2/Day Each:** *Detect Thoughts*, *Dimension Door*, *Hold Person* (level 3 version), *Lightning Bolt* (level 4 version)
 
 ## Sprite
 
@@ -225,6 +229,90 @@
 ***Proboscis.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can’t make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge’s turns.
 
 The stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action.
+
+## Stone Giant
+
+*Huge Giant, Neutral*
+
+**AC** 17 **Initiative** +5 (15)
+
+**HP** 126 (11d12 + 55)
+
+**Speed** 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 23 | +6 | +6 |
+| Dex | 15 | +2 | +5 |
+| Con | 20 | +5 | +8 |
+| Int | 10 | +0 | +0 |
+| Wis | 12 | +1 | +4 |
+| Cha | 9 | −1 | −1 |
+
+**Skills** Athletics +12, Perception +4, Stealth +5
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Giant
+
+**CR** 7 (XP 2,900; PB +3)
+
+**Actions**
+
+***Multiattack.*** The giant makes two attacks, using Stone Club or Boulder in any combination.
+
+***Stone Club.*** *Melee Attack Roll:* +9, reach 15 ft. *Hit:* 22 (3d10 + 6) Bludgeoning damage.
+
+***Boulder.*** *Ranged Attack Roll:* +9, range 60/240 ft. *Hit:* 15 (2d8 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.
+
+**Reactions**
+
+***Deflect Missile (Recharge 5–6).*** *Trigger:* The giant is hit by a ranged attack roll and takes Bludgeoning, Piercing, or Slashing damage from it. *Response:* The giant reduces the damage it takes from the attack by 11 (1d10 + 6), and if that damage is reduced to 0, the giant can redirect some of the attack’s force. *Dexterity Saving Throw:* DC 17, one creature the giant can see within 60 feet. *Failure:* 11 (1d10 + 6) Force damage.
+
+## Stone Golem
+
+*Large Construct, Unaligned*
+
+**AC** 18 **Initiative** +3 (13)
+
+**HP** 220 (21d10 + 105)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 22 | +6 | +6 |
+| Dex | 9 | −1 | −1 |
+| Con | 20 | +5 | +5 |
+| Int | 3 | −4 | −4 |
+| Wis | 11 | +0 | +0 |
+| Cha | 1 | −5 | −5 |
+
+**Immunities** Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+
+**Senses** Darkvision 120 ft.; Passive Perception 10
+
+**Languages** Understands Common plus two other languages but can’t speak
+
+**CR** 10 (XP 5,900; PB +4)
+
+**Traits**
+
+***Immutable Form.*** The golem can’t shape-shift.
+
+***Magic Resistance.*** The golem has Advantage on saving throws against spells and other magical effects.
+
+**Actions**
+
+***Multiattack.*** The golem makes two attacks, using Slam or Force Bolt in any combination.
+
+***Slam.*** *Melee Attack Roll:* +10, reach 5 ft. *Hit:* 15 (2d8 + 6) Bludgeoning damage plus 9 (2d8) Force damage.
+
+***Force Bolt.*** *Ranged Attack Roll:* +9, range 120 ft. *Hit:* 22 (4d10) Force damage.
+
+**Bonus Actions**
+
+***Slow (Recharge 5–6).*** The golem casts the *Slow* spell, requiring no spell components and using Constitution as the spellcasting ability (spell save DC 17).
 
 ## Succubus
 

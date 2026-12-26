@@ -29,13 +29,18 @@ As a student of arcane magic, you have learned to cast spells. See “Spells” 
 
 **Wizard Features**
 
-| Level | Proficiency Bonus | Class Features | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
-|---|---|---|---|---|---|---|---|
-| 1 | +2 | Spellcasting, Ritual Adept, Arcane Recovery | 3 | 4 | 2 | — | — |
-| 2 | +2 | Scholar | 3 | 5 | 3 | — | — |
-| 3 | +2 | Wizard Subclass | 3 | 6 | 4 | 2 | — |
-| 4 | +2 | Ability Score Improvement | 4 | 7 | 4 | 3 | — |
-| 5 | +3 | Memorize Spell | 4 | 9 | 4 | 3 | 2 |
+| Level | Proficiency Bonus | Class Features | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Ritual Adept, Arcane Recovery | 3 | 4 | 2 | — | — | — | — |
+| 2 | +2 | Scholar | 3 | 5 | 3 | — | — | — | — |
+| 3 | +2 | Wizard Subclass | 3 | 6 | 4 | 2 | — | — | — |
+| 4 | +2 | Ability Score Improvement | 4 | 7 | 4 | 3 | — | — | — |
+| 5 | +3 | Memorize Spell | 4 | 9 | 4 | 3 | 2 | — | — |
+| 6 | +3 | Subclass feature | 4 | 10 | 4 | 3 | 3 | — | — |
+| 7 | +3 | — | 4 | 11 | 4 | 3 | 3 | 1 | — |
+| 8 | +3 | Ability Score Improvement | 4 | 12 | 4 | 3 | 3 | 2 | — |
+| 9 | +4 | — | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 10 | +4 | Subclass feature | 5 | 15 | 4 | 3 | 3 | 3 | 2 |
 
 When you reach Wizard levels 4 and 10, you learn another Wizard cantrip of your choice, as shown in the Cantrips column of the Wizard Features table.
 
@@ -228,6 +233,66 @@ This section presents the Wizard spell list. The spells are organized by spell l
 | Vampiric Touch | Necromancy | C |
 | Water Breathing | Transmutation | R |
 
+**Level 4 Wizard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Arcane Eye | Divination | C |
+| Banishment | Abjuration | C |
+| Black Tentacles | Conjuration | C |
+| Blight | Necromancy | — |
+| Charm Monster | Enchantment | — |
+| Confusion | Enchantment | C |
+| Conjure Minor Elementals | Conjuration | C |
+| Control Water | Transmutation | C |
+| Dimension Door | Conjuration | — |
+| Divination | Divination | R, M |
+| Fabricate | Transmutation | — |
+| Faithful Hound | Conjuration | — |
+| Fire Shield | Evocation | — |
+| Greater Invisibility | Illusion | C |
+| Hallucinatory Terrain | Illusion | — |
+| Ice Storm | Evocation | — |
+| Locate Creature | Divination | C |
+| Phantasmal Killer | Illusion | C |
+| Polymorph | Transmutation | C |
+| Private Sanctum | Abjuration | — |
+| Resilient Sphere | Abjuration | C |
+| Secret Chest | Conjuration | M |
+| Stone Shape | Transmutation | — |
+| Stoneskin | Transmutation | C, M |
+| Vitriolic Sphere | Evocation | — |
+| Wall of Fire | Evocation | C |
+
+**Level 5 Wizard Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Animate Objects | Transmutation | C |
+| Arcane Hand | Evocation | C |
+| Cloudkill | Conjuration | C |
+| Cone of Cold | Evocation | — |
+| Conjure Elemental | Conjuration | C |
+| Contact Other Plane | Divination | R |
+| Creation | Illusion | — |
+| Dominate Person | Enchantment | C |
+| Dream | Illusion | — |
+| Geas | Enchantment | — |
+| Hold Monster | Enchantment | C |
+| Legend Lore | Divination | M |
+| Mislead | Illusion | C |
+| Modify Memory | Enchantment | C |
+| Passwall | Transmutation | — |
+| Planar Binding | Abjuration | M |
+| Scrying | Divination | C, M |
+| Seeming | Illusion | — |
+| Summon Dragon | Conjuration | C, M |
+| Telekinesis | Transmutation | C |
+| Telepathic Bond | Divination | R |
+| Teleportation Circle | Conjuration | M |
+| Wall of Force | Evocation | C |
+| Wall of Stone | Evocation | C |
+
 ## Wizard Subclass: Evoker
 
 *Create Explosive Elemental Effects*
@@ -243,6 +308,14 @@ In addition, whenever you gain access to a new level of spell slots in this clas
 ### Level 3: Potent Cantrip
 
 Your damaging cantrips affect even creatures that avoid the brunt of the effect. When you cast a cantrip at a creature and you miss with the attack roll or the target succeeds on a saving throw against the cantrip, the target takes half the cantrip’s damage (if any) but suffers no additional effect from the cantrip.
+
+### Level 6: Sculpt Spells
+
+You can create pockets of relative safety within the effects of your evocations. When you cast an Evocation spell that affects other creatures that you can see, you can choose a number of them equal to 1 plus the spell’s level. The chosen creatures automatically succeed on their saving throws against the spell, and they take no damage if they would normally take half damage on a successful save.
+
+### Level 10: Empowered Evocation
+
+Whenever you cast a Wizard spell from the Evocation school, you can add your Intelligence modifier to one damage roll of that spell.
 
 ---
 

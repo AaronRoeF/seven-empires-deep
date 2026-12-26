@@ -14,7 +14,8 @@
   "The SRD's typical difficulty ladder is 10, 15, 20 (p.6); the sheet's ladder is 10, 13, 16, 20.",
   "fight_limits.min_share_of_budget is this game's own rule, not the SRD's: a fight must be worth at least this share of its declared size's budget.",
   "audit.window_rolls (60) is this game's own number: the sheet says 'the last thirty rolls or more', and this is how many more.",
-  "play_save_every, episode_scenes and the journey's road_die and meetings are this game's own numbers and words (0.5.0, from the first player's notes)."
+  "play_save_every, episode_scenes and the journey's road_die and meetings are this game's own numbers and words (0.5.0, from the first player's notes).",
+  "xp.levels is this game's table, not the open rules' (0.7.0, the owner's figures): levels 1 to 4 as the open rules have them; from level 5 each level costs a third more than the open rules' step: 7,750 to 84,400 at levels 5 to 10 as approved, and from level 11 the level before plus four thirds of the open rules' step, to the nearest 100. Proficiency bonus is the open rules'."
  ],
  "ladder": {
   "easy": 10,
@@ -176,82 +177,82 @@
    },
    {
     "level": 5,
-    "xp": 6500,
+    "xp": 7750,
     "prof": 3
    },
    {
     "level": 6,
-    "xp": 14000,
+    "xp": 17750,
     "prof": 3
    },
    {
     "level": 7,
-    "xp": 23000,
+    "xp": 29750,
     "prof": 3
    },
    {
     "level": 8,
-    "xp": 34000,
+    "xp": 44400,
     "prof": 3
    },
    {
     "level": 9,
-    "xp": 48000,
+    "xp": 63100,
     "prof": 4
    },
    {
     "level": 10,
-    "xp": 64000,
+    "xp": 84400,
     "prof": 4
    },
    {
     "level": 11,
-    "xp": 85000,
+    "xp": 112400,
     "prof": 4
    },
    {
     "level": 12,
-    "xp": 100000,
+    "xp": 132400,
     "prof": 4
    },
    {
     "level": 13,
-    "xp": 120000,
+    "xp": 159100,
     "prof": 5
    },
    {
     "level": 14,
-    "xp": 140000,
+    "xp": 185800,
     "prof": 5
    },
    {
     "level": 15,
-    "xp": 165000,
+    "xp": 219100,
     "prof": 5
    },
    {
     "level": 16,
-    "xp": 195000,
+    "xp": 259100,
     "prof": 5
    },
    {
     "level": 17,
-    "xp": 225000,
+    "xp": 299100,
     "prof": 6
    },
    {
     "level": 18,
-    "xp": 265000,
+    "xp": 352400,
     "prof": 6
    },
    {
     "level": 19,
-    "xp": 305000,
+    "xp": 405700,
     "prof": 6
    },
    {
     "level": 20,
-    "xp": 355000,
+    "xp": 472400,
     "prof": 6
    }
   ],

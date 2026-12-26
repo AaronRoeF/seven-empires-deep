@@ -1,4 +1,55 @@
-# Monsters, challenge rating 5 and lower: Magma Mephit to Owlbear
+# Monsters, challenge rating 10 and lower: Mage to Owlbear
+
+## Mage
+
+*Medium or Small Humanoid (Wizard), Neutral*
+
+**AC** 15 **Initiative** +2 (12)
+
+**HP** 81 (18d8)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 9 | −1 | −1 |
+| Dex | 14 | +2 | +2 |
+| Con | 11 | +0 | +0 |
+| Int | 17 | +3 | +6 |
+| Wis | 12 | +1 | +4 |
+| Cha | 11 | +0 | +0 |
+
+**Skills** Arcana +6, History +6, Perception +4
+
+**Gear** Wand
+
+**Senses** Passive Perception 14
+
+**Languages** Common plus three other languages
+
+**CR** 6 (XP 2,300; PB +3)
+
+**Actions**
+
+***Multiattack.*** The mage makes three Arcane Burst attacks.
+
+***Arcane Burst.*** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 120 ft. *Hit:* 16 (3d8 + 3) Force damage.
+
+***Spellcasting.*** The mage casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 14):
+
+**At Will:** *Detect Magic*, *Light*, *Mage Armor* (included in AC), *Mage Hand*, *Prestidigitation*
+
+**2/Day Each:** *Fireball* (level 4 version), *Invisibility*
+
+**1/Day Each:** *Cone of Cold*, *Fly*
+
+**Bonus Actions**
+
+***Misty Step (3/Day).*** The mage casts *Misty Step*, using the same spellcasting ability as Spellcasting.
+
+**Reactions**
+
+***Protective Magic (3/Day).*** The mage casts *Counterspell* or *Shield* in response to the spell’s trigger, using the same spellcasting ability as Spellcasting.
 
 ## Magma Mephit
 
@@ -80,6 +131,41 @@
 
 ***Ignited Illumination.*** The magmin sets itself ablaze or extinguishes its flames. While ablaze, the magmin sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.
 
+## Mammoth
+
+*Huge Beast, Unaligned*
+
+**AC** 13 **Initiative** +2 (12)
+
+**HP** 126 (11d12 + 55)
+
+**Speed** 50 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 24 | +7 | +10 |
+| Dex | 9 | −1 | −1 |
+| Con | 21 | +5 | +8 |
+| Int | 3 | −4 | −4 |
+| Wis | 11 | +0 | +0 |
+| Cha | 6 | −2 | −2 |
+
+**Senses** Passive Perception 10
+
+**Languages** None
+
+**CR** 6 (XP 2,300; PB +3)
+
+**Actions**
+
+***Multiattack.*** The mammoth makes two Gore attacks.
+
+***Gore.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:* 18 (2d10 + 7) Piercing damage. If the target is a Huge or smaller creature and the mammoth moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition.
+
+**Bonus Actions**
+
+***Trample.*** *Dexterity Saving Throw:* DC 18, one creature within 5 feet that has the Prone condition. *Failure:* 29 (4d10 + 7) Bludgeoning damage. *Success:* Half damage.
+
 ## Manticore
 
 *Large Monstrosity, Lawful Evil*
@@ -143,6 +229,47 @@
 **Actions**
 
 ***Bite.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition.
+
+## Medusa
+
+*Medium Monstrosity, Lawful Evil*
+
+**AC** 15 **Initiative** +6 (16)
+
+**HP** 127 (17d8 + 51)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 10 | +0 | +0 |
+| Dex | 17 | +3 | +3 |
+| Con | 16 | +3 | +3 |
+| Int | 12 | +1 | +1 |
+| Wis | 13 | +1 | +4 |
+| Cha | 15 | +2 | +2 |
+
+**Skills** Deception +5, Perception +4, Stealth +6
+
+**Senses** Darkvision 150 ft.; Passive Perception 14
+
+**Languages** Common plus one other language
+
+**CR** 6 (XP 2,300; PB +3)
+
+**Actions**
+
+***Multiattack.*** The medusa makes two Claw attacks and one Snake Hair attack, or it makes three Poison Ray attacks.
+
+***Claw.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 10 (2d6 + 3) Slashing damage.
+
+***Snake Hair.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 14 (4d6) Poison damage.
+
+***Poison Ray.*** *Ranged Attack Roll:* +5, range 150 ft. *Hit:* 11 (2d8 + 2) Poison damage.
+
+**Bonus Actions**
+
+***Petrifying Gaze (Recharge 5–6).*** *Constitution Saving Throw:* DC 13, each creature in a 30-foot Cone. If the medusa sees its reflection in the Cone, the medusa must make this save. *First Failure:* The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. *Second Failure:* The target has the Petrified condition instead of the Restrained condition.
 
 ## Merfolk Skirmisher
 
@@ -489,7 +616,7 @@ If the target takes damage from the *Dream* spell, the target’s Hit Point maxi
 
 ***Confer Fire Resistance.*** The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare.
 
-***Illumination.*** The nightmare sheds Bright Light in a 10- foot radius and Dim Light for an additional 10 feet.
+***Illumination.*** The nightmare sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.
 
 **Actions**
 
@@ -685,6 +812,57 @@ If the target takes damage from the *Dream* spell, the target’s Hit Point maxi
 **Actions**
 
 ***Slam.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage.
+
+## Oni
+
+*Large Fiend, Lawful Evil*
+
+**AC** 17 **Initiative** +0 (10)
+
+**HP** 119 (14d10 + 42)
+
+**Speed** 30 ft., Fly 30 ft. (hover)
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 19 | +4 | +4 |
+| Dex | 11 | +0 | +3 |
+| Con | 16 | +3 | +6 |
+| Int | 14 | +2 | +2 |
+| Wis | 12 | +1 | +4 |
+| Cha | 15 | +2 | +5 |
+
+**Skills** Arcana +5, Deception +8, Perception +4
+
+**Resistances** Cold
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Common, Giant
+
+**CR** 7 (XP 2,900; PB +3)
+
+**Traits**
+
+***Regeneration.*** The oni regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point.
+
+**Actions**
+
+***Multiattack.*** The oni makes two Claw or Nightmare Ray attacks. It can replace one attack with a use of Spellcasting.
+
+***Claw.*** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 10 (1d12 + 4) Slashing damage plus 9 (2d8) Necrotic damage.
+
+***Nightmare Ray.*** *Ranged Attack Roll:* +5, range 60 ft. *Hit:* 9 (2d6 + 2) Psychic damage, and the target has the Frightened condition until the start of the oni’s next turn.
+
+***Shape-Shift.*** The oni shape-shifts into a Small or Medium Humanoid or a Large Giant, or it returns to its true form. Other than its size, its game statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed.
+
+***Spellcasting.*** The oni casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):
+
+**1/Day Each:** *Charm Person* (level 2 version), *Darkness*, *Gaseous Form*, *Sleep*
+
+**Bonus Actions**
+
+***Invisibility.*** The oni casts *Invisibility* on itself, requiring no spell components and using the same spellcasting ability as Spellcasting.
 
 ## Otyugh
 

@@ -27,13 +27,18 @@ Your blessed touch can heal wounds. You have a pool of healing power that replen
 
 **Paladin Features**
 
-| Level | Proficiency Bonus | Class Features | Channel Divinity | Prepared Spells | Spell Slots per Spell Level: 1 | 2 |
-|---|---|---|---|---|---|---|
-| 1 | +2 | Lay On Hands, Spellcasting, Weapon Mastery | — | 2 | 2 | — |
-| 2 | +2 | Fighting Style, Paladin’s Smite | — | 3 | 2 | — |
-| 3 | +2 | Channel Divinity, Paladin Subclass | 2 | 4 | 3 | — |
-| 4 | +2 | Ability Score Improvement | 2 | 5 | 3 | — |
-| 5 | +3 | Extra Attack, Faithful Steed | 2 | 6 | 4 | 2 |
+| Level | Proficiency Bonus | Class Features | Channel Divinity | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
+|---|---|---|---|---|---|---|---|
+| 1 | +2 | Lay On Hands, Spellcasting, Weapon Mastery | — | 2 | 2 | — | — |
+| 2 | +2 | Fighting Style, Paladin’s Smite | — | 3 | 2 | — | — |
+| 3 | +2 | Channel Divinity, Paladin Subclass | 2 | 4 | 3 | — | — |
+| 4 | +2 | Ability Score Improvement | 2 | 5 | 3 | — | — |
+| 5 | +3 | Extra Attack, Faithful Steed | 2 | 6 | 4 | 2 | — |
+| 6 | +3 | Aura of Protection | 2 | 6 | 4 | 2 | — |
+| 7 | +3 | Subclass feature | 2 | 7 | 4 | 3 | — |
+| 8 | +3 | Ability Score Improvement | 2 | 7 | 4 | 3 | — |
+| 9 | +4 | Abjure Foes | 2 | 9 | 4 | 3 | 2 |
+| 10 | +4 | Aura of Courage | 2 | 9 | 4 | 3 | 2 |
 
 As a Bonus Action, you can touch a creature (which could be yourself) and draw power from the pool of healing to restore a number of Hit Points to that creature, up to the maximum amount remaining in the pool.
 
@@ -109,6 +114,22 @@ You can call on the aid of an otherworldly steed. You always have the *Find Stee
 
 You can also cast the spell once without expending a spell slot, and you regain the ability to do so when you finish a Long Rest.
 
+### Level 6: Aura of Protection
+
+You radiate a protective, unseeable aura in a 10-foot Emanation that originates from you. The aura is inactive while you have the Incapacitated condition.
+
+You and your allies in the aura gain a bonus to saving throws equal to your Charisma modifier (minimum bonus of +1).
+
+If another Paladin is present, a creature can benefit from only one Aura of Protection at a time; the creature chooses which aura while in them.
+
+### Level 9: Abjure Foes
+
+As a Magic action, you can expend one use of this class’s Channel Divinity to overwhelm foes with awe. As you present your Holy Symbol or weapon, you can target a number of creatures equal to your Charisma modifier (minimum of one creature) that you can see within 60 feet of yourself. Each target must succeed on a Wisdom saving throw or have the Frightened condition for 1 minute or until it takes any damage. While Frightened in this way, a target can do only one of the following on its turns: move, take an action, or take a Bonus Action.
+
+### Level 10: Aura of Courage
+
+You and your allies have Immunity to the Frightened condition while in your Aura of Protection. If a Frightened ally enters the aura, that condition has no effect on that ally while there.
+
 ## Paladin Spell List
 
 This section presents the Paladin spell list. The spells are organized by spell level and then alphabetized, and each spell’s school of magic is listed. In the Special column, *C* means the spell requires Concentration, *R* means it’s a Ritual, and *M* means it requires a specific Material component.
@@ -182,6 +203,7 @@ The magic of your oath ensures you always have certain spells ready; when you re
 |---|---|
 | 3 | Protection from Evil and Good, Shield of Faith |
 | 5 | Aid, Zone of Truth |
+| 9 | Beacon of Hope, Dispel Magic |
 
 ### Level 3: Sacred Weapon
 
@@ -190,6 +212,10 @@ When you take the Attack action, you can expend one use of your Channel Divinity
 The weapon also emits Bright Light in a 20-foot radius and Dim Light 20 feet beyond that.
 
 You can end this effect early (no action required). This effect also ends if you aren’t carrying the weapon.
+
+### Level 7: Aura of Devotion
+
+You and your allies have Immunity to the Charmed condition while in your Aura of Protection. If a Charmed ally enters the aura, that condition has no effect on that ally while there.
 
 ---
 

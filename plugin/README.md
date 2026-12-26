@@ -7,7 +7,7 @@ A fantasy adventure you play alone, by talking. A game master tells the story an
 1. Add the game to the Claude app. It comes as a zip file.
    - A plugin is an add-on that teaches Claude something new.
    - This game is a plugin, and the zip is all of it.
-   - It is named with its version, like `seven-empires-deep-0.6.0.zip`.
+   - It is named with its version, like `seven-empires-deep-0.7.0.zip`.
    - Keep the file where your phone or tablet can reach it.
    - In the Claude app, open the settings.
    - Find the place in the app's settings where plugins are added.
@@ -30,6 +30,21 @@ Your character sheet is a page of your saved game: what you can do in a fight, w
 To leave feedback for the game's maker, say "feedback:" and your words, any time.
 
 Your saved game has one tab written in code, so the story is not spoiled for you. That is on purpose.
+
+## What is new in 0.7.0
+
+- Heroes can now reach level 10, the top level.
+- Levels come more slowly after level 4, and a level your hero earns takes hold after the next long rest.
+- New words you can say any time: `settings`, `help`, `status`, and "Where can I go?".
+- A hit point bar, green, yellow or red, shows at a glance how your hero is doing.
+- Hits and damage are easier to read at a glance.
+- Richer people and places: each name carries a few words that say who or what it is, and you meet them at the pace you choose (brisk, steady or slow).
+- Dungeons, with a map of what your hero has found, kept in your saved game.
+- A new stretch of coast in the far west of the world.
+- No gunpowder anywhere in the world.
+- Bring your hero: a new game can begin with a hero from another game. Paste that hero's card.
+- Heroes can meet: paste another player's hero card and their hero visits your game. A "word back" carries the news to theirs.
+- The game keeps its secrets better: what the game master works out behind the screen stays out of the story you are told. If you open the code Claude runs, you can still see behind the screen.
 
 ## Updating the game
 

@@ -1297,6 +1297,534 @@
      "named": false
     }
    ]
+  },
+  {
+   "size": "moderate",
+   "ground": "The tops of the Goatbacks in sleet, on a goat-path above the high folds",
+   "aim": "Something to eat: a goat, the pack mule or the hero. Way out: leave a goat on the tops, and it takes the goat",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Hill Giant",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "A Hivek fold on the tops of the Goatbacks in the first snow, the flock penned for the night",
+   "aim": "The penned flock, then whoever stands between it and the fold",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Hill Giant",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "low",
+   "ground": "A goat-path on the Goatbacks' tops: an Ogre in a goat-tax man's coat, and a Hill Giant behind it",
+   "aim": "One kid in ten for the king crowned at Kingsummer, and more when they are hungry. Way out: pay a copper and be written down as one goat",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Hill Giant",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Ogre",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "Far out on Skirlmoor past the last pony-catchers' pound, the wind dropped and the mist down",
+   "aim": "The caught ponies first, then whoever holds their string. Way out: let the string go, and it runs down the ponies",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Troll",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "The only dry way across a bog far out on Skirlmoor, on a day of strong wind",
+   "aim": "Whatever comes along the dry way. Its wounds close unless burned, and in this wind no torch stays lit",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Troll",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "The keeper's ledge under the eyrie's lip at Kaarthax, over the climb",
+   "aim": "Nothing, until it is struck; then whoever struck it. Way out: ask to be heard; it hears anyone who comes to swear, once asked",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Half-Dragon",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": true
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "low",
+   "ground": "A pony-catchers' turf house far out on Skirlmoor at night, the door on the lee side broken in",
+   "aim": "The winter meat hung inside, then whoever is still in the house",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Troll",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "A deep channel far into the Sallows, the punt low with the day's catch",
+   "aim": "Whatever is in the water, then the punt. Way out: throw it the catch, and it takes that under first",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Crocodile",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "A willow channel deep in the Sallows at dusk, the reeds closed overhead",
+   "aim": "Whatever comes within reach: it pulls one in and carries it off. Way out: pole away hard; it swims slower than a punt is poled",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Shambling Mound",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "The channels deep in the Sallows, a day past the eel-men's landing, in morning fog",
+   "aim": "Anything on the water: the mound drags it in, and the crocodile takes whatever falls",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Giant Crocodile",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Shambling Mound",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "A channel deep in the Sallows at night, marsh lights hanging over the deep water",
+   "aim": "The lights lead whoever follows into the deep channel, where the Giant Crocodile waits. Way out: hood the lamp, as eel-men do, and the lights drift past",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Will-o’-Wisp",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Will-o’-Wisp",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Giant Crocodile",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "The Hoofmarch grass beside Zorghun's Spoke, the ground lifting in a line toward a herd",
+   "aim": "Whatever walks on the grass: the herd's stragglers, then the hero. Way out: when the ground moves, leave",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Bulette",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "A cart track across the Hoofmarch, a cart sunk to its axle where the ground gave way under it",
+   "aim": "The cart horse, then whoever tries to dig the cart out. Way out: cut the horse loose and leave the cart",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Bulette",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "low",
+   "ground": "A ring of dead grass on the Hoofmarch where a camp stood, the ground moving in two places",
+   "aim": "Whatever stands on the grass when it moves. Way out: keep off the ring",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Bulette",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Ankheg",
+     "cr": 2.0,
+     "xp": 450,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "One breath down from the edge of the lake over Aernys, at the doorway of grown wood",
+   "aim": "To turn back everyone without a paper of the Grove Bench, every time. Way out: carry any paper of the Bench, even a lapsed one, and it lets you pass; or go back up",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Water Elemental",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "Inside Ixarrath's walls after dark, where only the clan sleeps, and the watch out tonight",
+   "aim": "Every outsider out of the walls tonight, and the hero is an outsider. Way out: go out by the Thousand-Lock Gate",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Guard Captain",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Guard",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "The hall of judgments in Aernys, under the lake, a judgment carried toward the door",
+   "aim": "The judgment back on its shelf: it takes over whoever carries one and walks them back, then says sorry. Way out: put the judgment back",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Ghost",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": true,
+     "named": true
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "The hoard-vault under the gate at Maroveth, at night, the kobolds' count short",
+   "aim": "The hoard, eaten from below; it rises where the coin lies thickest. Way out: feed it coin and step back, or seal the vault on it",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Xorn",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "The Tavessar's audit court in Old Tavers' inner city, a case before it and a Gorgon standing bailiff",
+   "aim": "Order in court: it charges whoever strikes, shouts the court down or walks out before judgment. Way out: sit down and argue the case to the end",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Gorgon",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": true,
+     "named": false
+    }
+   ],
+   "from_level": 8
+  },
+  {
+   "size": "moderate",
+   "ground": "Old Tavers' inner city: two brass bulls standing in harness before a tithe wagon",
+   "aim": "Whoever lays a hand on the wagon or the harness. Way out: leave the wagon be and go round",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Gorgon",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": true,
+     "named": false
+    },
+    {
+     "name": "Gorgon",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": true,
+     "named": false
+    }
+   ],
+   "from_level": 8
+  },
+  {
+   "size": "moderate",
+   "ground": "The coin vaults of Old Tavers' inner city, by the light of the hero's lamp",
+   "aim": "Any coin that comes into the vaults, and whoever carries it: they sense precious metal sixty feet off. Way out: leave every coin outside the vaults",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Xorn",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Xorn",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 8
+  },
+  {
+   "size": "low",
+   "ground": "The door of the Tavessar's audit court in Old Tavers' inner city, its guard never relieved, a Ghost on either side of it",
+   "aim": "To keep the door until the guard is relieved. Way out: an order of relief signed in the city's true name, and whoever signs takes on the city's arrears",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Wight",
+     "cr": 3.0,
+     "xp": 700,
+     "takes_turns": false,
+     "named": true
+    },
+    {
+     "name": "Ghost",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": true,
+     "named": false
+    },
+    {
+     "name": "Ghost",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": true,
+     "named": false
+    }
+   ],
+   "from_level": 8
+  },
+  {
+   "size": "moderate",
+   "ground": "A counting-hall in Old Tavers' inner city, where the floor has broken through to bare earth",
+   "aim": "Whoever crosses the broken floor: an Earth Elemental rises out of the earth beneath, and Xorn come up after any coin that falls",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Earth Elemental",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Xorn",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Xorn",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 8
+  },
+  {
+   "size": "high",
+   "ground": "A Kindlers' safe house in Maroveth at night, a hired bruisers' boss and a Tough waiting on the step",
+   "aim": "The debtor inside, the moment he steps off the threshold. Way out: keep him behind the threshold; inside, no Telar can call a debt",
+   "takes_prisoners": true,
+   "creatures": [
+    {
+     "name": "Tough Boss",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Tough",
+     "cr": 0.5,
+     "xp": 100,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "high",
+   "ground": "A toll post on the Rim kept by Maroveth, where the post weighs your coin and the hero's is light",
+   "aim": "The shortfall on the hero's light coin, before the hero goes by. Way out: pay the posted toll and the shortfall",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Guard Captain",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Guard",
+     "cr": 0.125,
+     "xp": 25,
+     "takes_turns": false,
+     "named": false
+    }
+   ],
+   "from_level": 6
+  },
+  {
+   "size": "moderate",
+   "ground": "The record stacks of Old Tavers' inner city, by the Orvaline roll on which Maroveth's claim to Bregdur rests",
+   "aim": "Whoever takes a roll from its shelf. Way out: put the roll back",
+   "takes_prisoners": false,
+   "creatures": [
+    {
+     "name": "Earth Elemental",
+     "cr": 5.0,
+     "xp": 1800,
+     "takes_turns": false,
+     "named": false
+    },
+    {
+     "name": "Ghost",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": true,
+     "named": false
+    },
+    {
+     "name": "Ghost",
+     "cr": 4.0,
+     "xp": 1100,
+     "takes_turns": true,
+     "named": false
+    }
+   ],
+   "from_level": 8
   }
  ],
  "moments": [

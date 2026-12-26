@@ -1,0 +1,1378 @@
+{
+ "about": "Built by tools/build_places.py from the world files and tools/places_hand.json: never edited by hand. Days are on foot, a day being eight hours, unless a route's `by` says otherwise. A route's figure is `stated` (the world gives it), `worked` (worked out from what it gives, by the rule named) or `derived` (the world gives nothing exact; the rule says what was assumed).",
+ "rules": {
+  "day": {
+   "kind": "stated",
+   "says": "A day on the road is eight hours on foot at the open rules' normal pace; an hour is an eighth of a day.",
+   "rests_on": "roads-and-travel.md: A day is eight hours on foot at the open rules' normal pace."
+  },
+  "long morning": {
+   "kind": "worked",
+   "says": "A long morning is half a day: four days in by a Spoke, a long morning to the gate, a long morning back and four days out make the nine days' rations the text gives.",
+   "rests_on": "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+  },
+  "midday": {
+   "kind": "worked",
+   "says": "Midday is half a day out: Twogates is 'half a day out' in the Sites table and 'by midday' in the table of days, so the two say the same.",
+   "rests_on": "hopstone-wadings.md: The Long Rows; Twogates by midday"
+  },
+  "mid-morning": {
+   "kind": "derived",
+   "says": "Mid-morning is read as a quarter of the day out (two hours), halfway between setting out and midday. The text gives no hour for it.",
+   "rests_on": "hopstone-wadings.md: Spanfall in the first half hour; Neverdry by mid-morning"
+  },
+  "mid-afternoon": {
+   "kind": "derived",
+   "says": "Mid-afternoon is read as three quarters of the day out (six hours), halfway between midday and nightfall. The text gives no hour for it.",
+   "rests_on": "hopstone-wadings.md: a fallen Orvaline toll post at the fourteenth milestone"
+  },
+  "unstated junction": {
+   "kind": "derived",
+   "says": "Where a place lies off a road 'between' two cities and the text does not say where along the road its way leaves, the way is put at the middle of that stretch (of a Spoke, the middle of its four days to the Stillmile's edge), rounded up to the half day.",
+   "rests_on": "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+  },
+  "at the edge": {
+   "kind": "derived",
+   "says": "A place at the Stillmile's edge is four days up its Spoke, the Spoke's figure to the edge; the text says the edge creeps a mile a year, which the data does not count.",
+   "rests_on": "region-stillmile.md: The edge creeps a mile a year"
+  },
+  "along the road first": {
+   "kind": "derived",
+   "says": "'A day west of Veskery's Spoke, two days out from Veskery' is read as two days along the Spoke, then a day west, as the other files say it ('a day out of Tinnick toward Zorghun', then off the road): three days in all. Read as two days in all, it would be one day shorter.",
+   "rests_on": "ruin-merriwend.md: half a day east of the Rim, a day out of Tinnick toward Zorghun"
+  },
+  "rest of the run": {
+   "kind": "worked",
+   "says": "A punt that stops on the way to Tinnick has the rest of the punt's two days left to run.",
+   "rests_on": "region-sallows.md: By eel-punt downriver to Tinnick, 2 days"
+  },
+  "punt to foot": {
+   "kind": "derived",
+   "says": "Walking where only the punt's time is given takes as much longer as the walk to Tinnick takes over the punt: three days against two, half as long again.",
+   "rests_on": "region-sallows.md: Nobody punts the Tamble upriver: back from anywhere in the marsh, you walk home with the eel-man, who carries the pole."
+  }
+ },
+ "places": [
+  {
+   "name": "Hopstone",
+   "kind": "city",
+   "tag": "a halfling ford town",
+   "from": "overview-wheel.md: a halfling ford town",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Tinnick",
+   "kind": "city",
+   "tag": "a gnome lock city",
+   "from": "overview-wheel.md: a gnome lock city",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Zorghun",
+   "kind": "city",
+   "tag": "an orc fair city",
+   "from": "overview-wheel.md: an orc fair city",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Naelrith",
+   "kind": "city",
+   "tag": "an elven wood-city",
+   "from": "overview-wheel.md: an elven wood-city",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Veskery",
+   "kind": "city",
+   "tag": "a human lamp city",
+   "from": "overview-wheel.md: a human lamp city",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Bregdur",
+   "kind": "city",
+   "tag": "a dwarven hold",
+   "from": "overview-wheel.md: a dwarven hold",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Maroveth",
+   "kind": "city",
+   "tag": "a human bankers' town",
+   "from": "overview-wheel.md: a human bankers' town",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Ixarrath",
+   "kind": "city",
+   "tag": "a dragonborn citadel",
+   "from": "overview-wheel.md: a dragonborn citadel",
+   "common": true,
+   "why": "overview-wheel.md: Eight free cities sit round it, rich, rival and arguing, joined by the Rim"
+  },
+  {
+   "name": "Old Tavers",
+   "kind": "dead capital",
+   "tag": "the dead capital at the hub",
+   "from": "overview-wheel.md: the dead capital at the hub",
+   "common": true,
+   "why": "overview-wheel.md: You can walk there any day. Walking back is what costs.",
+   "through": false
+  },
+  {
+   "name": "Spanfall",
+   "kind": "ruin",
+   "tag": "the Knights of the Span's keep",
+   "from": "hopstone-wadings.md: The Knights of the Span's keep",
+   "common": true,
+   "why": "overview-wheel.md: Episode 1 needs six names: Hopstone, the Fordmoot, Brother Hugh, Sister Ferry, the Sallows, Spanfall."
+  },
+  {
+   "name": "Neverdry",
+   "kind": "village",
+   "tag": "a village round a Lethren well",
+   "from": "hopstone-wadings.md: A village that has never moved, round a Lethren well",
+   "common": true,
+   "why": "hopstone-wadings.md: Neverdry pays 3 tavars to know where"
+  },
+  {
+   "name": "The Long Rows",
+   "kind": "farm",
+   "tag": "a halfling bean farm",
+   "from": "hopstone-wadings.md: A halfling bean farm of eleven long rows",
+   "common": true,
+   "why": "hopstone-wadings.md: The road south, from the south bank | The Wadings | The Long Rows"
+  },
+  {
+   "name": "Twogates",
+   "kind": "farm",
+   "tag": "a halfling farm on the road south",
+   "from": "hopstone-wadings.md: One halfling family that split the farm forty years ago",
+   "common": true,
+   "why": "hopstone-wadings.md: The Long Rows; Twogates by midday"
+  },
+  {
+   "name": "The fourteenth milestone",
+   "kind": "milestone",
+   "tag": "a fallen Orvaline toll post",
+   "from": "hopstone-wadings.md: A fallen Orvaline toll post",
+   "common": true,
+   "why": "hopstone-wadings.md: A farmer swears the fourteenth milestone's Skeleton walked his copper north"
+  },
+  {
+   "name": "The eel-men's landing",
+   "kind": "landing",
+   "tag": "where punts leave for Tinnick",
+   "from": "region-sallows.md: Half a day below the ford: punts, smoked eel, and which channels are open.",
+   "common": true,
+   "why": "hopstone-wadings.md: by midday the eel-men's landing, where punts leave for Tinnick"
+  },
+  {
+   "name": "Lullwatch Priory",
+   "kind": "ruin",
+   "tag": "a priory on a gravel island",
+   "from": "ruin-lullwatch-priory.md: on a gravel island",
+   "common": true,
+   "why": "region-sallows.md: Eel-men stop within sight; the causeway is walked."
+  },
+  {
+   "name": "Merriwend",
+   "kind": "ruin",
+   "tag": "a fair-town on wheels",
+   "from": "ruin-merriwend.md: A fair-town on wheels",
+   "common": true,
+   "why": "ruin-merriwend.md: it went round the Rim and held a fair-day in each city"
+  },
+  {
+   "name": "The Rider-Mounds",
+   "kind": "ruin",
+   "tag": "the barrow field of the herd-lords",
+   "from": "ruin-rider-mounds.md: The barrow field of the herd-lords",
+   "common": true,
+   "why": "ruin-rider-mounds.md: its edge is open to anyone"
+  },
+  {
+   "name": "The barn strongroom",
+   "kind": "barn",
+   "tag": "a waystation in an Okhur barn",
+   "from": "region-hoofmarch.md: a waystation went into an Okhur barn",
+   "common": true,
+   "why": "region-hoofmarch.md: The Telars, the Spade and the Vurlings want in"
+  },
+  {
+   "name": "The horse-stone at the spring",
+   "kind": "standing stone",
+   "tag": "a carved stone at a spring",
+   "from": "region-hoofmarch.md: at a spring below a long rise",
+   "common": true,
+   "why": "region-hoofmarch.md: in a ring of grass no camp will graze"
+  },
+  {
+   "name": "A foresters' holding",
+   "kind": "holding",
+   "tag": "a licensed clearing on the Rim",
+   "from": "region-nelwood.md: On the Rim, two days out of Zorghun: a licensed clearing",
+   "common": true,
+   "why": "region-nelwood.md: A druid priest of Mother Bramble keeps the tally-post."
+  },
+  {
+   "name": "A swallowed Orvaline town",
+   "kind": "ruin",
+   "tag": "an Orvaline town the forest took",
+   "from": "region-nelwood.md: an Orvaline town the forest took",
+   "common": true,
+   "why": "region-nelwood.md: The Spade sells licences to dig it"
+  },
+  {
+   "name": "Aernys",
+   "kind": "ruin",
+   "tag": "a city under a forest lake",
+   "from": "ruin-aernys.md: A Seinaeli city under a forest lake",
+   "common": false,
+   "why": "ruin-aernys.md: then an hour off the road through the wild. It is not the moon-pool beside the road."
+  },
+  {
+   "name": "Kingsummer",
+   "kind": "ruin",
+   "tag": "a half-built palace on a hill",
+   "from": "region-goatbacks.md: a half-built palace, walls to the first storey",
+   "common": true,
+   "why": "region-goatbacks.md: The tax-men keep their office in its gatehouse"
+  },
+  {
+   "name": "Rukbarr",
+   "kind": "ruin",
+   "tag": "Bregdur's sister-hold, sealed from inside",
+   "from": "ruin-rukbarr.md: Bregdur's sister-hold, under the Goatbacks, sealed from inside",
+   "common": false,
+   "why": "region-goatbacks.md: A Maroveth survey crew dug into a Thakduran under-road there and has not reported back."
+  },
+  {
+   "name": "Coppermere",
+   "kind": "ruin",
+   "tag": "flooded copper and silver pits",
+   "from": "ruin-coppermere.md: The flooded pit",
+   "common": true,
+   "why": "ruin-coppermere.md: Most of the miners walked to Zorghun"
+  },
+  {
+   "name": "The anchor",
+   "kind": "chain-anchor",
+   "tag": "a Vezkhari chain-anchor in a hollow",
+   "from": "region-skirlmoor.md: A Vezkhari chain-anchor in a hollow",
+   "common": true,
+   "why": "region-skirlmoor.md: Vurling file-crews camp beside it; Turfwardens come to argue."
+  },
+  {
+   "name": "Kaarthax",
+   "kind": "ruin",
+   "tag": "a Wing-King's eyrie on a crag",
+   "from": "ruin-kaarthax.md: A Wing-King's eyrie on a crag",
+   "common": true,
+   "why": "region-skirlmoor.md: Moor folk see lights on the height"
+  },
+  {
+   "name": "The hut the quiet took",
+   "kind": "road-hut",
+   "tag": "the last Spokewrights' road-hut",
+   "from": "region-stillmile.md: the last Spokewrights' road-hut",
+   "common": true,
+   "why": "region-stillmile.md: The door is open, the measuring chain on its hook, the kettle cold."
+  }
+ ],
+ "waypoints": [
+  "the Rim, 1 day from Tinnick toward Zorghun",
+  "the Rim, 1.5 days from Tinnick toward Zorghun",
+  "the Rim, 3 days from Zorghun toward Naelrith",
+  "the Rim, 1.5 days from Veskery toward Bregdur",
+  "the Rim, 1 day from Bregdur toward Maroveth",
+  "the Rim, 2 days from Bregdur toward Maroveth",
+  "the Rim, 1.5 days from Maroveth toward Ixarrath",
+  "Veskery's Spoke, 2 days from Veskery toward Old Tavers",
+  "the Stillmile's edge on Veskery's Spoke",
+  "the Stillmile's edge on Bregdur's Spoke",
+  "the Stillmile's edge on Maroveth's Spoke",
+  "the Stillmile's edge on Ixarrath's Spoke",
+  "the Stillmile's edge on Tinnick's Spoke",
+  "Zorghun's Spoke, 2 days from Zorghun toward Old Tavers",
+  "the Stillmile's edge on Zorghun's Spoke",
+  "Naelrith's Spoke, 2 days from Naelrith toward Old Tavers",
+  "the Stillmile's edge on Naelrith's Spoke"
+ ],
+ "ring": {
+  "road": "round the Stillmile",
+  "order": [
+   "Veskery",
+   "Bregdur",
+   "Maroveth",
+   "Ixarrath",
+   "Hopstone",
+   "Tinnick",
+   "Zorghun",
+   "Naelrith"
+  ],
+  "edges": {
+   "Veskery": "the Stillmile's edge on Veskery's Spoke",
+   "Bregdur": "the Stillmile's edge on Bregdur's Spoke",
+   "Maroveth": "the Stillmile's edge on Maroveth's Spoke",
+   "Ixarrath": "the Stillmile's edge on Ixarrath's Spoke",
+   "Hopstone": "The hut the quiet took",
+   "Tinnick": "the Stillmile's edge on Tinnick's Spoke",
+   "Zorghun": "the Stillmile's edge on Zorghun's Spoke",
+   "Naelrith": "the Stillmile's edge on Naelrith's Spoke"
+  },
+  "hub": "Old Tavers",
+  "rim": "the Rim"
+ },
+ "routes": [
+  {
+   "ends": [
+    "Hopstone",
+    "The eel-men's landing"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-sallows.md: Half a day below the ford"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "The eel-men's landing",
+    "Tinnick"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 2.5,
+   "figure": "worked",
+   "rests_on": [
+    "region-sallows.md: Half a day below the ford",
+    "roads-and-travel.md: | Hopstone to Tinnick | 3"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1 day from Tinnick toward Zorghun",
+    "Merriwend"
+   ],
+   "road": "a track",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-merriwend.md: half a day east of the Rim"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Tinnick toward Zorghun",
+    "The Rider-Mounds"
+   ],
+   "road": "the old herd road",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-rider-mounds.md: A day east of the Rim"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Tinnick",
+    "the Rim, 1 day from Tinnick toward Zorghun"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-merriwend.md: a day out of Tinnick toward Zorghun"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1 day from Tinnick toward Zorghun",
+    "the Rim, 1.5 days from Tinnick toward Zorghun"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "ruin-merriwend.md: a day out of Tinnick toward Zorghun",
+    "ruin-rider-mounds.md: a day and a half out of Zorghun toward Tinnick",
+    "roads-and-travel.md: | Tinnick to Zorghun | 3"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Tinnick toward Zorghun",
+    "The barn strongroom"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "ruin-rider-mounds.md: a day and a half out of Zorghun toward Tinnick",
+    "region-hoofmarch.md: On the Rim a day out of Zorghun toward Tinnick"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "The barn strongroom",
+    "Zorghun"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "region-hoofmarch.md: On the Rim a day out of Zorghun toward Tinnick"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 3 days from Zorghun toward Naelrith",
+    "Aernys"
+   ],
+   "road": "the green road",
+   "by": "foot",
+   "days": 2.125,
+   "figure": "worked",
+   "rests_on": [
+    "ruin-aernys.md: Two days in along the green road",
+    "ruin-aernys.md: then an hour off the road through the wild"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Zorghun",
+    "A foresters' holding"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "stated",
+   "rests_on": [
+    "region-nelwood.md: On the Rim, two days out of Zorghun"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "A foresters' holding",
+    "the Rim, 3 days from Zorghun toward Naelrith"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "worked",
+   "rests_on": [
+    "region-nelwood.md: On the Rim, two days out of Zorghun",
+    "ruin-aernys.md: which leaves the Rim a day south of Naelrith",
+    "roads-and-travel.md: | Zorghun to Naelrith | 4"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 3 days from Zorghun toward Naelrith",
+    "Naelrith"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-aernys.md: which leaves the Rim a day south of Naelrith"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Naelrith",
+    "Veskery"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 3.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: | Naelrith to Veskery | 3"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Veskery toward Bregdur",
+    "Rukbarr"
+   ],
+   "road": "the hills",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-rukbarr.md: a day south of the Rim"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Veskery",
+    "the Rim, 1.5 days from Veskery toward Bregdur"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.5,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-rukbarr.md: the Rim between Veskery and Bregdur",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Veskery to Bregdur | 3"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Veskery toward Bregdur",
+    "Bregdur"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.5,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-rukbarr.md: the Rim between Veskery and Bregdur",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Veskery to Bregdur | 3"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Rim, 1 day from Bregdur toward Maroveth",
+    "Coppermere"
+   ],
+   "road": "a side valley",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-coppermere.md: then half a day up a side valley"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 2 days from Bregdur toward Maroveth",
+    "The anchor"
+   ],
+   "road": "the anchor track",
+   "by": "foot",
+   "days": 1.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-skirlmoor.md: a day and a half off the Rim"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Bregdur",
+    "the Rim, 1 day from Bregdur toward Maroveth"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-coppermere.md: A day down the Rim from Bregdur toward Maroveth"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Rim, 1 day from Bregdur toward Maroveth",
+    "the Rim, 2 days from Bregdur toward Maroveth"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-coppermere.md: A day down the Rim from Bregdur toward Maroveth",
+    "region-skirlmoor.md: off the Rim between Bregdur and Maroveth",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Bregdur to Maroveth | 4"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Rim, 2 days from Bregdur toward Maroveth",
+    "Maroveth"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "derived",
+   "rests_on": [
+    "region-skirlmoor.md: off the Rim between Bregdur and Maroveth",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Bregdur to Maroveth | 4"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Maroveth toward Ixarrath",
+    "Kaarthax"
+   ],
+   "road": "the moor",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-kaarthax.md: Two days into the moor"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Maroveth",
+    "the Rim, 1.5 days from Maroveth toward Ixarrath"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.5,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-kaarthax.md: from the Rim between Maroveth and Ixarrath",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Maroveth to Ixarrath | 3"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Rim, 1.5 days from Maroveth toward Ixarrath",
+    "Ixarrath"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 1.5,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-kaarthax.md: from the Rim between Maroveth and Ixarrath",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "roads-and-travel.md: | Maroveth to Ixarrath | 3"
+   ],
+   "rules": [
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "Ixarrath",
+    "Hopstone"
+   ],
+   "road": "the Rim",
+   "by": "foot",
+   "days": 3.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: | Ixarrath to Hopstone | 3"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Veskery's Spoke, 2 days from Veskery toward Old Tavers",
+    "Kingsummer"
+   ],
+   "road": "the hills",
+   "by": "foot",
+   "days": 1.0,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-kingsummer.md: a day west of Veskery's Spoke"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Veskery",
+    "Veskery's Spoke, 2 days from Veskery toward Old Tavers"
+   ],
+   "road": "Veskery's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-kingsummer.md: two days out from Veskery",
+    "ruin-merriwend.md: half a day east of the Rim, a day out of Tinnick toward Zorghun"
+   ],
+   "rules": [
+    "along the road first"
+   ]
+  },
+  {
+   "ends": [
+    "Veskery's Spoke, 2 days from Veskery toward Old Tavers",
+    "the Stillmile's edge on Veskery's Spoke"
+   ],
+   "road": "Veskery's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-kingsummer.md: two days out from Veskery",
+    "ruin-merriwend.md: half a day east of the Rim, a day out of Tinnick toward Zorghun",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": [
+    "along the road first"
+   ]
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Veskery's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Veskery's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Bregdur",
+    "the Stillmile's edge on Bregdur's Spoke"
+   ],
+   "road": "Bregdur's Spoke",
+   "by": "foot",
+   "days": 4.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Bregdur's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Bregdur's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Maroveth",
+    "the Stillmile's edge on Maroveth's Spoke"
+   ],
+   "road": "Maroveth's Spoke",
+   "by": "foot",
+   "days": 4.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Maroveth's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Maroveth's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Ixarrath",
+    "the Stillmile's edge on Ixarrath's Spoke"
+   ],
+   "road": "Ixarrath's Spoke",
+   "by": "foot",
+   "days": 4.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Ixarrath's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Ixarrath's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Hopstone",
+    "Spanfall"
+   ],
+   "road": "Hopstone's Spoke",
+   "by": "foot",
+   "days": 0.0625,
+   "figure": "stated",
+   "rests_on": [
+    "hopstone-wadings.md: Half an hour up the Spoke"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Spanfall",
+    "Neverdry"
+   ],
+   "road": "Hopstone's Spoke",
+   "by": "foot",
+   "days": 0.1875,
+   "figure": "derived",
+   "rests_on": [
+    "hopstone-wadings.md: Half an hour up the Spoke",
+    "hopstone-wadings.md: On the Spoke, mid-morning north",
+    "hopstone-wadings.md: Spanfall in the first half hour; Neverdry by mid-morning"
+   ],
+   "rules": [
+    "mid-morning"
+   ]
+  },
+  {
+   "ends": [
+    "Neverdry",
+    "The fourteenth milestone"
+   ],
+   "road": "Hopstone's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "derived",
+   "rests_on": [
+    "hopstone-wadings.md: On the Spoke, mid-morning north",
+    "hopstone-wadings.md: Spanfall in the first half hour; Neverdry by mid-morning",
+    "hopstone-wadings.md: The Spoke, mid-afternoon north",
+    "hopstone-wadings.md: a fallen Orvaline toll post at the fourteenth milestone"
+   ],
+   "rules": [
+    "mid-afternoon",
+    "mid-morning"
+   ]
+  },
+  {
+   "ends": [
+    "The fourteenth milestone",
+    "The hut the quiet took"
+   ],
+   "road": "Hopstone's Spoke",
+   "by": "foot",
+   "days": 3.25,
+   "figure": "derived",
+   "rests_on": [
+    "hopstone-wadings.md: The Spoke, mid-afternoon north",
+    "hopstone-wadings.md: a fallen Orvaline toll post at the fourteenth milestone",
+    "region-stillmile.md: On Hopstone's Spoke, the last Spokewrights' road-hut stood outside the edge until last spring",
+    "region-stillmile.md: The edge creeps a mile a year",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": [
+    "at the edge",
+    "mid-afternoon"
+   ]
+  },
+  {
+   "ends": [
+    "The hut the quiet took",
+    "Old Tavers"
+   ],
+   "road": "Hopstone's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "derived",
+   "rests_on": [
+    "region-stillmile.md: On Hopstone's Spoke, the last Spokewrights' road-hut stood outside the edge until last spring",
+    "region-stillmile.md: The edge creeps a mile a year",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "at the edge",
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Tinnick",
+    "the Stillmile's edge on Tinnick's Spoke"
+   ],
+   "road": "Tinnick's Spoke",
+   "by": "foot",
+   "days": 4.0,
+   "figure": "stated",
+   "rests_on": [
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Tinnick's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Tinnick's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Zorghun's Spoke, 2 days from Zorghun toward Old Tavers",
+    "The horse-stone at the spring"
+   ],
+   "road": "the grass",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-hoofmarch.md: then half a day south"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Zorghun",
+    "Zorghun's Spoke, 2 days from Zorghun toward Old Tavers"
+   ],
+   "road": "Zorghun's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "stated",
+   "rests_on": [
+    "region-hoofmarch.md: Two days out of Zorghun along its Spoke"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Zorghun's Spoke, 2 days from Zorghun toward Old Tavers",
+    "the Stillmile's edge on Zorghun's Spoke"
+   ],
+   "road": "Zorghun's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "worked",
+   "rests_on": [
+    "region-hoofmarch.md: Two days out of Zorghun along its Spoke",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days."
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Zorghun's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Zorghun's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Naelrith's Spoke, 2 days from Naelrith toward Old Tavers",
+    "A swallowed Orvaline town"
+   ],
+   "road": "the wood",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-nelwood.md: Half a day west of Naelrith's Spoke"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Naelrith",
+    "Naelrith's Spoke, 2 days from Naelrith toward Old Tavers"
+   ],
+   "road": "Naelrith's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "derived",
+   "rests_on": [
+    "region-nelwood.md: Half a day west of Naelrith's Spoke",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning",
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "Naelrith's Spoke, 2 days from Naelrith toward Old Tavers",
+    "the Stillmile's edge on Naelrith's Spoke"
+   ],
+   "road": "Naelrith's Spoke",
+   "by": "foot",
+   "days": 2.0,
+   "figure": "derived",
+   "rests_on": [
+    "region-nelwood.md: Half a day west of Naelrith's Spoke",
+    "roads-and-travel.md: Any Spoke reaches the Stillmile in four days.",
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning",
+    "unstated junction"
+   ]
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Naelrith's Spoke",
+    "Old Tavers"
+   ],
+   "road": "Naelrith's Spoke",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "overview-wheel.md: Crossing the Stillmile to the gate is a long morning more, and a long morning back, so a round trip to the gate is nine days' rations"
+   ],
+   "rules": [
+    "long morning"
+   ]
+  },
+  {
+   "ends": [
+    "Hopstone",
+    "The Long Rows"
+   ],
+   "road": "the road south",
+   "by": "foot",
+   "days": 0.25,
+   "figure": "stated",
+   "rests_on": [
+    "hopstone-wadings.md: South bank, two hours out"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "The Long Rows",
+    "Twogates"
+   ],
+   "road": "the road south",
+   "by": "foot",
+   "days": 0.25,
+   "figure": "worked",
+   "rests_on": [
+    "hopstone-wadings.md: South bank, two hours out",
+    "hopstone-wadings.md: South bank, half a day out"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Veskery's Spoke",
+    "the Stillmile's edge on Bregdur's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Bregdur's Spoke",
+    "the Stillmile's edge on Maroveth's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Maroveth's Spoke",
+    "the Stillmile's edge on Ixarrath's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Ixarrath's Spoke",
+    "The hut the quiet took"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "The hut the quiet took",
+    "the Stillmile's edge on Tinnick's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Tinnick's Spoke",
+    "the Stillmile's edge on Zorghun's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Zorghun's Spoke",
+    "the Stillmile's edge on Naelrith's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "the Stillmile's edge on Naelrith's Spoke",
+    "the Stillmile's edge on Veskery's Spoke"
+   ],
+   "road": "round the Stillmile",
+   "by": "foot",
+   "days": 0.5,
+   "figure": "stated",
+   "rests_on": [
+    "region-stillmile.md: Round the inside, Spoke to Spoke | Half a day"
+   ],
+   "rules": []
+  },
+  {
+   "ends": [
+    "Hopstone",
+    "Tinnick"
+   ],
+   "road": "the Tamble",
+   "by": "eel-punt",
+   "days": 2.0,
+   "figure": "stated",
+   "rests_on": [
+    "region-sallows.md: By eel-punt downriver to Tinnick, 2 days"
+   ],
+   "rules": [],
+   "one_way": true
+  },
+  {
+   "ends": [
+    "Hopstone",
+    "Lullwatch Priory"
+   ],
+   "road": "the Tamble",
+   "by": "eel-punt",
+   "days": 1.5,
+   "figure": "stated",
+   "rests_on": [
+    "ruin-lullwatch-priory.md: on a gravel island a day and a half in by punt from Hopstone"
+   ],
+   "rules": [],
+   "one_way": true
+  },
+  {
+   "ends": [
+    "Lullwatch Priory",
+    "Tinnick"
+   ],
+   "road": "the Tamble",
+   "by": "eel-punt",
+   "days": 0.5,
+   "figure": "worked",
+   "rests_on": [
+    "region-sallows.md: By eel-punt downriver to Tinnick, 2 days",
+    "ruin-lullwatch-priory.md: on a gravel island a day and a half in by punt from Hopstone"
+   ],
+   "rules": [
+    "rest of the run"
+   ],
+   "one_way": true
+  },
+  {
+   "ends": [
+    "Hopstone",
+    "Lullwatch Priory"
+   ],
+   "road": "the Sallows",
+   "by": "foot",
+   "days": 2.25,
+   "figure": "derived",
+   "rests_on": [
+    "ruin-lullwatch-priory.md: on a gravel island a day and a half in by punt from Hopstone",
+    "roads-and-travel.md: | Hopstone to Tinnick | 3",
+    "region-sallows.md: By eel-punt downriver to Tinnick, 2 days",
+    "region-sallows.md: Nobody punts the Tamble upriver: back from anywhere in the marsh, you walk home with the eel-man, who carries the pole."
+   ],
+   "rules": [
+    "punt to foot"
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "name": "The door in the cliff",
+   "file": "region-goatbacks.md",
+   "why": "on the Goatbacks' western side, with no distance from any road"
+  },
+  {
+   "name": "The grave hummocks",
+   "file": "region-sallows.md",
+   "why": "somewhere in the marsh, with no distance"
+  },
+  {
+   "name": "The oath-stone hills",
+   "file": "region-skirlmoor.md",
+   "why": "hilltops on the moor, with no distance"
+  },
+  {
+   "name": "A herd camp",
+   "file": "region-hoofmarch.md",
+   "why": "the camps move with the herds"
+  },
+  {
+   "name": "The last milestone",
+   "file": "region-stillmile.md",
+   "why": "one on each Spoke, inside the quiet, with no distance"
+  },
+  {
+   "name": "The broken road",
+   "file": "region-goatbacks.md",
+   "why": "the same cliff fall as Rukbarr, whose first area it is: kept once, as Rukbarr"
+  },
+  {
+   "name": "The foot of Kaarthax",
+   "file": "region-skirlmoor.md",
+   "why": "the same spot as Kaarthax, where the climb begins: kept once, as Kaarthax"
+  },
+  {
+   "name": "The green road",
+   "file": "region-nelwood.md",
+   "why": "a road, not a place: kept as the road to Aernys"
+  },
+  {
+   "name": "The Thirst, the Greybars, the Ivesk, the Brine, Kelpmouth, Gullwick and the rest beyond the Wheel",
+   "file": "beyond-west.md",
+   "why": "the text gives only weeks, never a figure to work from"
+  }
+ ]
+}

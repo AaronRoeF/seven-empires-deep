@@ -1,5 +1,8 @@
 # The opening episode
 
+A book whose notes' Plans table has one `Episode` row began with a hero brought in: its episode 1 is in
+`hero-card.md`, "Episode 1", not here.
+
 How to run episode 1: four scenes at Hopstone, the morning the first stone goes. Run it from two sources and
 point to their rows; never retell them, and never read them out. Tell what happens in your own words.
 
@@ -19,12 +22,12 @@ Brother Hugh is in scene 1 and, briefly, scene 2. Read `hugh.md` first.
   through.
 - No twist check and no `hugh-due`. The plan's twist is scene 1's sermon, played there.
 - A scene pays a little, once, whatever the dice do; the rest is earned. A fight pays its own (`award --kind
-  fight`), and each planned moment its own (`award --kind planned`), as `game-master.md` says. The fourth scene
-  pays whatever is left of the episode's total, so the hero always ends it at level 2.
-- Each scene ends with its pay: the `award` call under it, where `X` is the hero's `xp` on Start here and `F` what fights have
-  paid so far (0 with none).
-  Show its `line` to the player as printed, on a line of its own in the reply that ends the scene, before
-  that reply's decision, and write `xp: X → <new_total>` in that scene's save.
+  fight`), and each planned moment its own (`award --kind planned`), as `book.md`, "Paying experience", says. The
+  fourth scene pays whatever is left of the episode's total, so the hero always ends it with level 2 earned.
+- Each scene ends with its pay: the `award` call under it. One record runs through the episode, as in any other:
+  `--state` is the last award's `state`, the first from `{"total": <xp on Start here>, "episode": 1, "level": 1,
+  "plan": "<Playing>"}`. Show its `line` to the player as printed, on a line of its own in the reply that ends the scene, before
+  that reply's decision, and put its `changes` in that scene's save.
 - Never read out the piece's "Game master only" section, or plan text: who took the stones, a fight's aim,
   the lasting step. Tell only what the hero finds out, in your own words.
 - Saves follow `book.md`, as always.
@@ -53,7 +56,7 @@ The piece's `Dawn at the ford, market day` row.
 - Pay the scene.
 
 ```text
-hugh.py award --kind opening-scene --level 1 --state '{"total": X, "episode": 1, "paid_this_episode": X-F, "fights_paid_this_episode": F}'
+hugh.py award --kind opening-scene --level 1 --state '<the last award's state>'
 ```
 
 ## 2. The sitting
@@ -67,7 +70,7 @@ emergency sitting, and this week's matter.
 - Pay the scene.
 
 ```text
-hugh.py award --kind opening-scene --level 1 --state '{"total": X, "episode": 1, "paid_this_episode": X-F, "fights_paid_this_episode": F}'
+hugh.py award --kind opening-scene --level 1 --state '<the last award's state>'
 ```
 
 ## 3. The first night
@@ -85,7 +88,7 @@ hero watches; play the table's row for that choice.
 - Pay the scene.
 
 ```text
-hugh.py award --kind opening-scene --level 1 --state '{"total": X, "episode": 1, "paid_this_episode": X-F, "fights_paid_this_episode": F}'
+hugh.py award --kind opening-scene --level 1 --state '<the last award's state>'
 ```
 
 ## 4. The eel-punts' landing
@@ -93,10 +96,14 @@ hugh.py award --kind opening-scene --level 1 --state '{"total": X, "episode": 1,
 The plan's landing moment, played on the terms the first night row gives the eel-men: the punts, and the
 bell toward the Sallows.
 
-- Pay the scene. Its line says level 2 is reached.
+- Pay the scene. Its `level_line` says level 2 is earned.
 
 ```text
-hugh.py award --kind opening-scene --level 1 --amount last --state '{"total": X, "episode": 1, "paid_this_episode": X-F, "fights_paid_this_episode": F}'
+hugh.py award --kind opening-scene --level 1 --amount last --state '<the last award's state>'
 ```
 
-- The episode closes after this scene, by the close recipe in `reference/open-and-close.md`.
+- The episode closes after this scene, by the close recipe in `reference/open-and-close.md`. Episode 2 is
+  played at level 2, so the close tells the night's long rest where the episode ends, as story, never offered:
+  `hugh.py rest --long --state '<the last award's state>'`, with `--companion` for each companion, made before
+  the close's last row. That row carries its `changes` and the Level-ups writes (`game-master.md`); the close's
+  `--level` is 2. The close's world turn is the night's clock.

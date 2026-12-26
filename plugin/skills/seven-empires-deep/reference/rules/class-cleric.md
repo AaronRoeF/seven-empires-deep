@@ -31,13 +31,18 @@ Whenever you gain a Cleric level, you can replace one of your cantrips with anot
 
 **Cleric Features**
 
-| Level | Proficiency Bonus | Class Features | Channel Divinity | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | +2 | Spellcasting, Divine Order | — | 3 | 4 | 2 | — | — |
-| 2 | +2 | Channel Divinity | 2 | 3 | 5 | 3 | — | — |
-| 3 | +2 | Cleric Subclass | 2 | 3 | 6 | 4 | 2 | — |
-| 4 | +2 | Ability Score Improvement | 2 | 4 | 7 | 4 | 3 | — |
-| 5 | +3 | Sear Undead | 2 | 4 | 9 | 4 | 3 | 2 |
+| Level | Proficiency Bonus | Class Features | Channel Divinity | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Divine Order | — | 3 | 4 | 2 | — | — | — | — |
+| 2 | +2 | Channel Divinity | 2 | 3 | 5 | 3 | — | — | — | — |
+| 3 | +2 | Cleric Subclass | 2 | 3 | 6 | 4 | 2 | — | — | — |
+| 4 | +2 | Ability Score Improvement | 2 | 4 | 7 | 4 | 3 | — | — | — |
+| 5 | +3 | Sear Undead | 2 | 4 | 9 | 4 | 3 | 2 | — | — |
+| 6 | +3 | Subclass feature | 3 | 4 | 10 | 4 | 3 | 3 | — | — |
+| 7 | +3 | Blessed Strikes | 3 | 4 | 11 | 4 | 3 | 3 | 1 | — |
+| 8 | +3 | Ability Score Improvement | 3 | 4 | 12 | 4 | 3 | 3 | 2 | — |
+| 9 | +4 | — | 3 | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 10 | +4 | Divine Intervention | 3 | 5 | 15 | 4 | 3 | 3 | 3 | 2 |
 
 When you reach Cleric levels 4 and 10, you learn another cantrip of your choice from the Cleric spell list, as shown in the Cantrips column of the Cleric Features table.
 
@@ -88,6 +93,18 @@ You gain the Ability Score Improvement feat (see “Feats”) or another feat of
 ### Level 5: Sear Undead
 
 Whenever you use Turn Undead, you can roll a number of d8s equal to your Wisdom modifier (minimum of 1d8) and add the rolls together. Each Undead that fails its saving throw against that use of Turn Undead takes Radiant damage equal to the roll’s total. This damage doesn’t end the turn effect.
+
+### Level 7: Blessed Strikes
+
+Divine power infuses you in battle. You gain one of the following options of your choice (if you get either option from a Cleric subclass in an older book, use only the option you choose for this feature).
+
+***Divine Strike.*** Once on each of your turns when you hit a creature with an attack roll using a weapon, you can cause the target to take an extra 1d8 Necrotic or Radiant damage (your choice).
+
+***Potent Spellcasting.*** Add your Wisdom modifier to the damage you deal with any Cleric cantrip.
+
+### Level 10: Divine Intervention
+
+You can call on your deity or pantheon to intervene on your behalf. As a Magic action, choose any Cleric spell of level 5 or lower that doesn’t require a Reaction to cast. As part of the same action, you cast that spell without expending a spell slot or needing Material components. You can’t use this feature again until you finish a Long Rest.
 
 ## Cleric Spell List
 
@@ -171,6 +188,38 @@ This section presents the Cleric spell list. The spells are organized by spell l
 | Tongues | Divination | — |
 | Water Walk | Transmutation | R |
 
+**Level 4 Cleric Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Aura of Life | Abjuration | C |
+| Banishment | Abjuration | C |
+| Control Water | Transmutation | C |
+| Death Ward | Abjuration | — |
+| Divination | Divination | R, M |
+| Freedom of Movement | Abjuration | — |
+| Guardian of Faith | Conjuration | — |
+| Locate Creature | Divination | C |
+| Stone Shape | Transmutation | — |
+
+**Level 5 Cleric Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Commune | Divination | R |
+| Contagion | Necromancy | — |
+| Dispel Evil and Good | Abjuration | C |
+| Flame Strike | Evocation | — |
+| Geas | Enchantment | — |
+| Greater Restoration | Abjuration | M |
+| Hallow | Abjuration | M |
+| Insect Plague | Conjuration | C |
+| Legend Lore | Divination | M |
+| Mass Cure Wounds | Abjuration | — |
+| Planar Binding | Abjuration | M |
+| Raise Dead | Necromancy | M |
+| Scrying | Divination | C, M |
+
 ## Cleric Subclass: Life Domain
 
 *Soothe the Hurts of the World*
@@ -193,10 +242,16 @@ Your connection to this divine domain ensures you always have certain spells rea
 |---|---|
 | 3 | Aid, Bless, Cure Wounds, Lesser Restoration |
 | 5 | Mass Healing Word, Revivify |
+| 7 | Aura of Life, Death Ward |
+| 9 | Greater Restoration, Mass Cure Wounds |
 
 ### Level 3: Preserve Life
 
 As a Magic action, you present your Holy Symbol and expend a use of your Channel Divinity to evoke healing energy that can restore a number of Hit Points equal to five times your Cleric level. Choose Bloodied creatures within 30 feet of yourself (which can include you), and divide those Hit Points among them. This feature can restore a creature to no more than half its Hit Point maximum.
+
+### Level 6: Blessed Healer
+
+The healing spells you cast on others heal you as well. Immediately after you cast a spell with a spell slot that restores Hit Points to one or more creatures other than yourself, you regain Hit Points equal to 2 plus the spell slot’s level.
 
 ---
 

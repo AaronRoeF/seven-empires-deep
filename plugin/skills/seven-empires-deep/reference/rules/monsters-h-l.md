@@ -1,4 +1,4 @@
-# Monsters, challenge rating 5 and lower: Half-Dragon to Lizard
+# Monsters, challenge rating 10 and lower: Half-Dragon to Lizard
 
 ## Half-Dragon
 
@@ -147,6 +147,53 @@
 ***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage plus 3 (1d6) Fire damage.
 
 ***Fire Breath (Recharge 5–6).*** *Dexterity Saving Throw:* DC 12, each creature in a 15-foot Cone. *Failure:* 17 (5d6) Fire damage. *Success:* Half damage.
+
+## Hezrou
+
+*Large Fiend (Demon), Chaotic Evil*
+
+**AC** 18 **Initiative** +6 (16)
+
+**HP** 157 (15d10 + 75)
+
+**Speed** 30 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 19 | +4 | +7 |
+| Dex | 17 | +3 | +3 |
+| Con | 20 | +5 | +8 |
+| Int | 5 | −3 | −3 |
+| Wis | 12 | +1 | +4 |
+| Cha | 13 | +1 | +1 |
+
+**Resistances** Cold, Fire, Lightning
+
+**Immunities** Poison; Poisoned
+
+**Senses** Darkvision 120 ft.; Passive Perception 11
+
+**Languages** Abyssal; telepathy 120 ft.
+
+**CR** 8 (XP 3,900; PB +3)
+
+**Traits**
+
+***Demonic Restoration.*** If the hezrou dies outside the home plane of demons, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the home plane of demons.
+
+***Magic Resistance.*** The hezrou has Advantage on saving throws against spells and other magical effects.
+
+***Stench.*** *Constitution Saving Throw:* DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. *Failure:* The target has the Poisoned condition until the start of its next turn.
+
+**Actions**
+
+***Multiattack.*** The hezrou makes three Rend attacks.
+
+***Rend.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage.
+
+**Bonus Actions**
+
+***Leap.*** The hezrou jumps up to 30 feet by spending 10 feet of movement.
 
 ## Hill Giant
 
@@ -403,6 +450,49 @@
 
 ***Bite.*** *Melee Attack Roll:* +6 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. *Hit:* 14 (3d6 + 4) Piercing damage.
 
+## Hydra
+
+*Huge Monstrosity, Unaligned*
+
+**AC** 15 **Initiative** +4 (14)
+
+**HP** 184 (16d12 + 80)
+
+**Speed** 40 ft., Swim 40 ft.
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 20 | +5 | +5 |
+| Dex | 12 | +1 | +1 |
+| Con | 20 | +5 | +5 |
+| Int | 2 | −4 | −4 |
+| Wis | 10 | +0 | +0 |
+| Cha | 7 | −2 | −2 |
+
+**Skills** Perception +6
+
+**Immunities** Blinded, Charmed, Deafened, Frightened, Stunned, Unconscious
+
+**Senses** Darkvision 60 ft.; Passive Perception 16
+
+**Languages** None
+
+**CR** 8 (XP 3,900; PB +3)
+
+**Traits**
+
+***Hold Breath.*** The hydra can hold its breath for 1 hour.
+
+***Multiple Heads.*** The hydra has five heads. Whenever the hydra takes 25 damage or more on a single turn, one of its heads dies. The hydra dies if all its heads are dead. At the end of each of its turns when it has at least one living head, the hydra grows two heads for each of its heads that died since its last turn, unless it has taken Fire damage since its last turn. The hydra regains 20 Hit Points when it grows new heads.
+
+***Reactive Heads.*** For each head the hydra has beyond one, it gets an extra Reaction that can be used only for Opportunity Attacks.
+
+**Actions**
+
+***Multiattack.*** The hydra makes as many Bite attacks as it has heads.
+
+***Bite.*** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 10 (1d10 + 5) Piercing damage.
+
 ## Hyena
 
 *Medium Beast, Unaligned*
@@ -572,6 +662,51 @@
 **Bonus Actions**
 
 ***Nightmare (Recharge 6).*** *Wisdom Saving Throw:* DC 15, one creature the incubus can see within 60 feet. *Failure:* If the target has 20 Hit Points or fewer, it has the Unconscious condition for 1 hour, until it takes damage, or until a creature within 5 feet of it takes an action to wake it. Otherwise, the target takes 18 (4d8) Psychic damage.
+
+## Invisible Stalker
+
+*Large Elemental, Neutral*
+
+**AC** 14 **Initiative** +7 (22)
+
+**HP** 97 (13d10 + 26)
+
+**Speed** 50 ft., Fly 50 ft. (hover)
+
+|  |  | MOD | SAVE |
+|---|---|---|---|
+| Str | 16 | +3 | +3 |
+| Dex | 19 | +4 | +4 |
+| Con | 14 | +2 | +2 |
+| Int | 10 | +0 | +0 |
+| Wis | 15 | +2 | +2 |
+| Cha | 11 | +0 | +0 |
+
+**Skills** Perception +8, Stealth +10
+
+**Resistances** Bludgeoning, Piercing, Slashing
+
+**Immunities** Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious
+
+**Senses** Darkvision 60 ft.; Passive Perception 18
+
+**Languages** Common, Primordial (Auran)
+
+**CR** 6 (XP 2,300; PB +3)
+
+**Traits**
+
+***Air Form.*** The stalker can enter an enemy’s space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so.
+
+***Invisibility.*** The stalker has the Invisible condition.
+
+**Actions**
+
+***Multiattack.*** The stalker makes three Wind Swipe attacks. It can replace one attack with a use of Vortex.
+
+***Wind Swipe.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 11 (2d6 + 4) Force damage.
+
+***Vortex.*** *Constitution Saving Throw:* DC 14, one Large or smaller creature in the stalker’s space. *Failure:* 7 (1d8 + 3) Thunder damage, and the target has the Grappled condition (escape DC 13). Until the grapple ends, the target can’t cast spells with a Verbal component and takes 7 (2d6) Thunder damage at the start of each of the stalker’s turns.
 
 ## Jackal
 

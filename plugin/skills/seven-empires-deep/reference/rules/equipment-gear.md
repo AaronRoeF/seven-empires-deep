@@ -107,7 +107,6 @@ Ammunition is required by a weapon that has the Ammunition property. A weapon’
 |---|---|---|---|---|
 | Arrows | 20 | Quiver | 1 lb. | 1 GP |
 | Bolts | 20 | Case | 1½ lb. | 1 GP |
-| Bullets, Firearm | 10 | Pouch | 2 lb. | 3 GP |
 | Bullets, Sling | 20 | Pouch | 1½ lb. | 4 CP |
 | Needles | 50 | Pouch | 1 lb. | 1 GP |
 
@@ -305,7 +304,7 @@ A Ladder is 10 feet tall. You must climb to move up or down it.
 
 ### Lamp (5 SP)
 
-A Lamp burns Oil as fuel to cast Bright Light in a 15- foot radius and Dim Light for an additional 30 feet.
+A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.
 
 ### Lantern, Bullseye (10 GP)
 

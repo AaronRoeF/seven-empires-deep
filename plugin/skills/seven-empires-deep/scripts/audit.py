@@ -308,7 +308,22 @@ def _unsaved(rows, narrated) -> list:
     return unmatched
 
 
-def _card(rows, plan, audit, episode) -> dict:
+def _level_in_effect(rows, plan, level):
+    """The level on Start here when the caller gives it; else the last `level` the rows wrote; else the plan's, which
+    was drawn at the level in effect."""
+    if level is not None:
+        return xp.in_effect({}, level)
+    for e in reversed(rows):
+        for c in reversed(e["changes"]):
+            if c["field"] == "level":
+                try:
+                    return xp.in_effect({}, int(c["after"]))
+                except (TypeError, ValueError, OverflowError):
+                    break
+    return plan["level"]
+
+
+def _card(rows, plan, audit, episode, level=None) -> dict:
     a = _a()
     gained = sum(g for g in _gains(rows, a["xp_field"]) if g > 0)
     ends = [c["after"] for e in rows for c in e["changes"] if c["field"] == a["xp_field"]]
@@ -318,19 +333,22 @@ def _card(rows, plan, audit, episode) -> dict:
         raise ValueError(f"the last {a['xp_field']} entry is not a whole number: {ends[-1]!r}")
     before = total - gained if total is not None else None
     step = plan.get("lasting_step", {})
+    held = _level_in_effect(rows, plan, level)
     return {"episode": episode, "scenes_played": len({e.get("scene", 0) for e in rows}),
             "experience_gained": gained, "experience_total": total,
             "level": xp.level_for(total) if total is not None else None,
             "level_gained": bool(total is not None and xp.level_for(total) > xp.level_for(before)),
-            "carry": xp.carry(plan["level"], episode, gained),
+            "level_in_effect": held, "next_level": xp.standing(total, held) if total is not None else None,
+            "carry": xp.carry(held, episode, gained, worldturn.is_opening(plan)),   # the budget it was paid against
             "moments_rolled": audit["rolled"], "moments_bypassed": audit["bypassed"],
             "lasting_step_offered": {"kind": step.get("kind"), "text": step.get("text")}}
 
 
-def close_check(rows: list, sheet: dict, plan: dict, narrated=None, plans=None, anchor=None) -> dict:
+def close_check(rows: list, sheet: dict, plan: dict, narrated=None, plans=None, anchor=None, level=None) -> dict:
     """The chain check, the plan audit, the softness audit and the closing card's facts, from the rows.
 
-    `rows` are the Chronicle as just read; the last entry of play's episode is the one closing. `plans` are the
+    `rows` are the Chronicle as just read; the last entry of play's episode is the one closing. `level` is the level
+    on Start here, the level in effect: the card's `next_level` says how far the next one is, or that one waits. `plans` are the
     plans of the last few episodes for the bypass count (the closing plan alone when not given). The chain is
     checked whole, notes for the maker included; everything else reads the play alone. The card's
     `before_the_question`, when the maker's line can be made, is the line for the notes this close sends.
@@ -351,7 +369,7 @@ def close_check(rows: list, sheet: dict, plan: dict, narrated=None, plans=None, 
     episode_rows = [e for e in rows if e.get("episode", 0) == episode]
     mine = entry.play_rows(episode_rows)
     audit = plan_audit(plan, mine)
-    card = _card(mine, plan, audit, episode)
+    card = _card(mine, plan, audit, episode, level)
     notes = _closing_notes(rows, episode)
     if notes is not None:
         card["before_the_question"] = notes["show"]
@@ -380,7 +398,7 @@ def audit_command(rows: list, plan_refs: list) -> dict:
     return softness(rows, [worldturn.read_plan(r) for r in plan_refs])
 
 
-def close_command(rows: list, sheet: dict, plan_ref: str, narrated, plan_refs: list, anchor) -> dict:
+def close_command(rows: list, sheet: dict, plan_ref: str, narrated, plan_refs: list, anchor, level=None) -> dict:
     _check_rows(rows)
     if not isinstance(sheet, dict):
         raise ValueError("sheet must be an object")
@@ -389,4 +407,4 @@ def close_command(rows: list, sheet: dict, plan_ref: str, narrated, plan_refs: l
     if not isinstance(plan_ref, str):
         raise ValueError("plan must be a plan reference")
     plans = [worldturn.read_plan(r) for r in plan_refs] if plan_refs else None
-    return close_check(rows, sheet, worldturn.read_plan(plan_ref), narrated, plans, anchor)
+    return close_check(rows, sheet, worldturn.read_plan(plan_ref), narrated, plans, anchor, level)

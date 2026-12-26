@@ -166,8 +166,6 @@ If you hit a creature with this weapon and deal damage to the creature, you have
 | Hand Crossbow | 1d6 Piercing | Ammunition (Range 30/120; Bolt), Light, Loading | Vex | 3 lb. | 75 GP |
 | Heavy Crossbow | 1d10 Piercing | Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed | Push | 18 lb. | 50 GP |
 | Longbow | 1d8 Piercing | Ammunition (Range 150/600; Arrow), Heavy, Two-Handed | Slow | 2 lb. | 50 GP |
-| Musket | 1d12 Piercing | Ammunition (Range 40/120; Bullet), Loading, Two-Handed | Slow | 10 lb. | 500 GP |
-| Pistol | 1d10 Piercing | Ammunition (Range 30/90; Bullet), Loading | Vex | 3 lb. | 250 GP |
 
 ## Armor
 
@@ -379,7 +377,7 @@ Artisan’s Tools are each focused on crafting items and pursuing a trade. Each 
 
 **Utilize:** Pry open a door or container (DC 20)
 
-**Craft:** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets
+**Craft:** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets
 
 #### Tinker’s Tools (50 GP)
 
@@ -389,7 +387,7 @@ Artisan’s Tools are each focused on crafting items and pursuing a trade. Each 
 
 **Utilize:** Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)
 
-**Craft:** Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox
+**Craft:** Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox
 
 #### Weaver’s Tools (1 GP)
 
@@ -409,7 +407,7 @@ Artisan’s Tools are each focused on crafting items and pursuing a trade. Each 
 
 **Utilize:** Carve a pattern in wood (DC 10)
 
-**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles
+**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles
 
 ### Other Tools
 

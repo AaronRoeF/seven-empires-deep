@@ -27,9 +27,9 @@ Roll a six-sided die each travel day.
 
 | Roll | What happens |
 |---|---|
-| 1 | An encounter (a meeting that may become a fight) from the region's band for the hero's level: 1 to 2, or 3 to 5. Or use the strangers from beyond the Wheel |
+| 1 | An encounter (a meeting that may become a fight) from the region's band for the hero's level: 1 to 2, or 3 to 5; on the Saltings, 6 to 7 or 8 to 10. Or use the strangers from beyond the Wheel |
 | 2 to 5 | The road; nothing to roll |
-| 6 | A true Orvaline milestone: the exact distance home, and one rumour, scratched on it by the last traveller. One rumour in three is from outside the Wheel |
+| 6 | A true Orvaline milestone: the exact distance home, and one rumour, scratched on it by the last traveller. One rumour in three is from outside the Wheel. The Saltings has no milestones: there, a rumour heard in harbour |
 
 In the Stillmile a 1 brings nothing that fights: a cart still loaded, a carter coming back scored, one of the Polite walking past on an errand.
 

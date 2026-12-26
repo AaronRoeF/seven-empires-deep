@@ -31,6 +31,11 @@ As a Monk, you gain the following class features when you reach the specified Mo
 | 3 | +2 | Deflect Attacks, Monk Subclass | 1d6 | 3 | +10 ft. |
 | 4 | +2 | Ability Score Improvement, Slow Fall | 1d6 | 4 | +10 ft. |
 | 5 | +3 | Extra Attack, Stunning Strike | 1d8 | 5 | +10 ft. |
+| 6 | +3 | Empowered Strikes, Subclass feature | 1d8 | 6 | +15 ft. |
+| 7 | +3 | Evasion | 1d8 | 7 | +15 ft. |
+| 8 | +3 | Ability Score Improvement | 1d8 | 8 | +15 ft. |
+| 9 | +4 | Acrobatic Movement | 1d8 | 9 | +15 ft. |
+| 10 | +4 | Heightened Focus, Self-Restoration | 1d8 | 10 | +20 ft. |
 
 ### Level 1: Martial Arts
 
@@ -103,6 +108,36 @@ You can attack twice instead of once whenever you take the Attack action on your
 
 Once per turn when you hit a creature with a Monk weapon or an Unarmed Strike, you can expend 1 Focus Point to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the Stunned condition until the start of your next turn. On a successful save, the target’s Speed is halved until the start of your next turn, and the next attack roll made against the target before then has Advantage.
 
+### Level 6: Empowered Strikes
+
+Whenever you deal damage with your Unarmed Strike, it can deal your choice of Force damage or its normal damage type.
+
+### Level 7: Evasion
+
+When you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.
+
+You don’t benefit from this feature if you have the Incapacitated condition.
+
+### Level 9: Acrobatic Movement
+
+While you aren’t wearing armor or wielding a Shield, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the movement.
+
+### Level 10: Heightened Focus
+
+Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.
+
+***Flurry of Blows.*** You can expend 1 Focus Point to use Flurry of Blows and make three Unarmed Strikes with it instead of two.
+
+***Patient Defense.*** When you expend a Focus Point to use Patient Defense, you gain a number of Temporary Hit Points equal to two rolls of your Martial Arts die.
+
+***Step of the Wind.*** When you expend a Focus Point to use Step of the Wind, you can choose a willing creature within 5 feet of yourself that is Large or smaller. You move the creature with you until the end of your turn. The creature’s movement doesn’t provoke Opportunity Attacks.
+
+### Level 10: Self-Restoration
+
+Through sheer force of will, you can remove one of the following conditions from yourself at the end of each of your turns: Charmed, Frightened, or Poisoned.
+
+In addition, forgoing food and drink doesn’t give you levels of Exhaustion.
+
 ## Monk Subclass: Warrior of the Open Hand
 
 *Master Unarmed Combat Techniques*
@@ -118,6 +153,12 @@ Whenever you hit a creature with an attack granted by your Flurry of Blows, you 
 ***Push.*** The target must succeed on a Strength saving throw or be pushed up to 15 feet away from you.
 
 ***Topple.*** The target must succeed on a Dexterity saving throw or have the Prone condition.
+
+### Level 6: Wholeness of Body
+
+You gain the ability to heal yourself. As a Bonus Action, you can roll your Martial Arts die. You regain a number of Hit Points equal to the number rolled plus your Wisdom modifier (minimum of 1 Hit Point regained).
+
+You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
 
 ---
 

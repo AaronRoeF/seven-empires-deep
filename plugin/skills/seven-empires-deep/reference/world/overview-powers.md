@@ -85,7 +85,7 @@ Five threats are written; a game opens two or three, and which ones is the scrip
 
 ## 9. Beyond the Wheel
 
-None of this is mapped, and none of it will be. It is where foreign coin, odd travellers and a hero's past come from. Scholars call the whole world Aumeral.
+None of this is mapped, and none of it will be, except the Saltings, the Brine's coast down from Kelpmouth. It is where foreign coin, odd travellers and a hero's past come from. Scholars call the whole world Aumeral.
 
 | Which way | What is said in Hopstone |
 |---|---|

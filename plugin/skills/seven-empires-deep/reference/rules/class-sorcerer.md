@@ -33,13 +33,18 @@ When you reach Sorcerer levels 4 and 10, you learn another Sorcerer cantrip of y
 
 **Sorcerer Features**
 
-| Level | Proficiency Bonus | Class Features | Sorcery Points | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | +2 | Spellcasting, Innate Sorcery | — | 4 | 2 | 2 | — | — |
-| 2 | +2 | Font of Magic, Metamagic | 2 | 4 | 4 | 3 | — | — |
-| 3 | +2 | Sorcerer Subclass | 3 | 4 | 6 | 4 | 2 | — |
-| 4 | +2 | Ability Score Improvement | 4 | 5 | 7 | 4 | 3 | — |
-| 5 | +3 | Sorcerous Restoration | 5 | 5 | 9 | 4 | 3 | 2 |
+| Level | Proficiency Bonus | Class Features | Sorcery Points | Cantrips | Prepared Spells | Spell Slots per Spell Level: 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | +2 | Spellcasting, Innate Sorcery | — | 4 | 2 | 2 | — | — | — | — |
+| 2 | +2 | Font of Magic, Metamagic | 2 | 4 | 4 | 3 | — | — | — | — |
+| 3 | +2 | Sorcerer Subclass | 3 | 4 | 6 | 4 | 2 | — | — | — |
+| 4 | +2 | Ability Score Improvement | 4 | 5 | 7 | 4 | 3 | — | — | — |
+| 5 | +3 | Sorcerous Restoration | 5 | 5 | 9 | 4 | 3 | 2 | — | — |
+| 6 | +3 | Subclass feature | 6 | 5 | 10 | 4 | 3 | 3 | — | — |
+| 7 | +3 | Sorcery Incarnate | 7 | 5 | 11 | 4 | 3 | 3 | 1 | — |
+| 8 | +3 | Ability Score Improvement | 8 | 5 | 12 | 4 | 3 | 3 | 2 | — |
+| 9 | +4 | — | 9 | 5 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 10 | +4 | Metamagic | 10 | 6 | 15 | 4 | 3 | 3 | 3 | 2 |
 
 ***Prepared Spells of Level 1+.*** You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Sorcerer spells. *Burning Hands* and *Detect Magic* are recommended.
 
@@ -105,6 +110,12 @@ You gain the Ability Score Improvement feat (see “Feats”) or another feat of
 ### Level 5: Sorcerous Restoration
 
 When you finish a Short Rest, you can regain expended Sorcery Points, but no more than a number equal to half your Sorcerer level (round down). Once you use this feature, you can’t do so again until you finish a Long Rest.
+
+### Level 7: Sorcery Incarnate
+
+If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.
+
+In addition, while your Innate Sorcery feature is active, you can use up to two of your Metamagic options on each spell you cast.
 
 ## Metamagic Options
 
@@ -283,6 +294,41 @@ This section presents the Sorcerer spell list. The spells are organized by spell
 | Water Breathing | Transmutation | R |
 | Water Walk | Transmutation | R |
 
+**Level 4 Sorcerer Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Banishment | Abjuration | C |
+| Blight | Necromancy | — |
+| Charm Monster | Enchantment | — |
+| Confusion | Enchantment | C |
+| Dimension Door | Conjuration | — |
+| Dominate Beast | Enchantment | C |
+| Fire Shield | Evocation | — |
+| Greater Invisibility | Illusion | C |
+| Ice Storm | Evocation | — |
+| Polymorph | Transmutation | C |
+| Stoneskin | Transmutation | C, M |
+| Vitriolic Sphere | Evocation | — |
+| Wall of Fire | Evocation | C |
+
+**Level 5 Sorcerer Spells**
+
+| Spell | School | Special |
+|---|---|---|
+| Animate Objects | Transmutation | C |
+| Arcane Hand | Evocation | C |
+| Cloudkill | Conjuration | C |
+| Cone of Cold | Evocation | — |
+| Creation | Illusion | — |
+| Dominate Person | Enchantment | C |
+| Hold Monster | Enchantment | C |
+| Insect Plague | Conjuration | C |
+| Seeming | Illusion | — |
+| Telekinesis | Transmutation | C |
+| Teleportation Circle | Conjuration | M |
+| Wall of Stone | Evocation | C |
+
 ## Sorcerer Subclass: Draconic Sorcery
 
 *Breathe the Magic of Dragons*
@@ -305,6 +351,14 @@ When you reach a Sorcerer level specified in the Draconic Spells table, you ther
 |---|---|
 | 3 | Alter Self, Chromatic Orb, Command, Dragon’s Breath |
 | 5 | Fear, Fly |
+| 7 | Arcane Eye, Charm Monster |
+| 9 | Legend Lore, Summon Dragon |
+
+### Level 6: Elemental Affinity
+
+Your draconic magic has an affinity with a damage type associated with dragons. Choose one of those types: Acid, Cold, Fire, Lightning, or Poison.
+
+You have Resistance to that damage type, and when you cast a spell that deals damage of that type, you can add your Charisma modifier to one damage roll of that spell.
 
 ---
 

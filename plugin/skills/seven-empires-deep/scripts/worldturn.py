@@ -33,7 +33,8 @@ Row numbers are 1-based positions in a table's list, and a reference stores only
       {"problem": int, "culprits": [6 ints],      # the stolen stones: one problem; the takers in the piece's d6 order
        "episodes": [{"level": int, "twist": int, "fights": [[int, size], ...], "moments": [[int, rung], ...],
                      "gold": int, "lasting": int}, x3]}
-      Episodes 1 to 3 are fixed, not drawn. The rows they name follow each table's drawable rows and are never drawn.
+      Episodes 1 to 3 are fixed, not drawn. The rows they name followed each table's drawable rows at 0.6.0 and are never drawn;
+      rows added since come after them, and are drawn (the fights from row 48 open at level 6 or later).
 
 REFERENCE FORM (letters, digits, dots and hyphens only):
   L2W10.P3.C7.T2.F4-low.F9-mod.M2-mod.M5-hard.V3-hard.G3.L2.Sw14.K150
@@ -210,6 +211,14 @@ def opening_rows() -> dict:
             "moments": {row for e in eps for row, _ in e["moments"]},
             "gold": {e["gold"] for e in eps},
             "lasting_steps": {e["lasting"] for e in eps}}
+
+
+def is_opening(plan) -> bool:
+    """Whether a plan (its reference, or as read) is one of the opening's episodes: they alone use the opening's
+    problem, which a drawn plan never draws (opening_rows). A book begun with a hero brought in plays none."""
+    problem = (_decode(plan)["problem"] if isinstance(plan, str)
+               else (plan.get("rows") or {}).get("problem") if isinstance(plan, dict) else None)
+    return problem in opening_rows()["problems"]
 
 
 def _check_weight(weight) -> None:
@@ -417,7 +426,7 @@ def lead_card(plan: dict) -> dict:
 
 def journey(rng, days: int = 0) -> dict:
     """A journey, behind the screen: one roll for its one event, then a road die for each day of `days`. A day the die
-    brings a meeting gets a row of the meetings table (Aaron, 2026-12-22: "use random encounters while players
+    brings a meeting gets a row of the meetings table (the owner, 2026-12-22: "use random encounters while players
     travel"). Gives `meetings`, each {"day", "meets"}: the day counted from setting out, never said as a number."""
     if not _is_int(days) or not 0 <= days <= 60:
         raise ValueError("days must be a whole number, from 0 to 60")
