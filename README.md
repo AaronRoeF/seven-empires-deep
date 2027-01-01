@@ -25,7 +25,7 @@ lives in a document in your own Claude account, so you can stop tonight and pick
 your phone.
 
 New here? Read [seven teasers and a warning](docs/seven-teasers.md). In a hurry?
-[Install](#install) is four steps.
+[Install](#install) is five steps.
 
 ## The world
 
@@ -80,7 +80,8 @@ you can play anywhere, phone included.
 2. **Open your Claude plugins page:**
    [claude.ai/customize/plugins/yours](https://claude.ai/customize/plugins/yours).
 3. **Choose Add, then Upload plugin,** and pick the file you downloaded.
-4. **Open a new chat and type:** `Brother Hugh says the hardest part is to begin. I'm ready.`
+4. **Open a new chat and set the model:** choose Opus, and set effort to medium.
+5. **Type:** `Brother Hugh says the hardest part is to begin. I'm ready.`
 
 It worked if the game offers you three ways to start.
 
