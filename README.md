@@ -24,6 +24,9 @@ You talk. The game master tells the story, rolls real dice and remembers everyth
 lives in a document in your own Claude account, so you can stop tonight and pick it up next week on
 your phone.
 
+New here? Read [seven teasers and a warning](docs/seven-teasers.md). In a hurry?
+[Install](#install) is four steps.
+
 ## The world
 
 The country is called the Wheel. Eight free cities sit around its rim, rich, rival and arguing.
@@ -66,19 +69,42 @@ reached.
           ||       / \
 ```
 
-You need a paid Claude plan. I play on Opus at medium effort.
+The game is free. You need a paid Claude plan. I play on Opus at medium effort.
 
-1. Download the newest `seven-empires-deep-<version>.zip` from
-   [Releases](https://github.com/AaronRoeF/seven-empires-deep/releases/latest). Do not unzip it.
-2. In a browser, open claude.ai/customize/plugins/yours. Choose Add, then Upload plugin, and pick
-   the zip.
-3. In Claude's settings, let Claude run code (for the dice) and make and edit docs (for your saved
-   game). If one is off, the game will tell you.
-4. Open a new chat and type: `Brother Hugh says the hardest part is to begin. I'm ready.`
+You do this once, on a computer or a tablet. It takes about five minutes and no coding. After that
+you can play anywhere, phone included.
 
-To come back another day, open a new chat, paste the link the game gave you and say "continue".
-To update, remove the old one and upload the newer zip the same way. Your saved game carries over.
-What changed in each version is in [`CHANGELOG.md`](CHANGELOG.md).
+1. **Download the game:**
+   [seven-empires-deep-0.7.0.zip](https://github.com/AaronRoeF/seven-empires-deep/releases/download/v0.7.0/seven-empires-deep-0.7.0.zip).
+   It is one file. Do not open it or unzip it.
+2. **Open your Claude plugins page:**
+   [claude.ai/customize/plugins/yours](https://claude.ai/customize/plugins/yours).
+3. **Choose Add, then Upload plugin,** and pick the file you downloaded.
+4. **Open a new chat and type:** `Brother Hugh says the hardest part is to begin. I'm ready.`
+
+It worked if the game offers you three ways to start.
+
+If something is in the way:
+
+- **The game says it cannot roll dice or save.** It will name the setting to switch on. Claude
+  needs to run code (for the dice) and make and edit docs (for your saved game).
+- **No Upload plugin on the menu.** You are probably on a work or team account. Use a personal
+  one, or ask the account's owner.
+
+## Come back another day
+
+Open a new chat, paste the link the game gave you and say "continue".
+
+## Upgrade
+
+1. **Download the newest zip** from
+   [Releases](https://github.com/AaronRoeF/seven-empires-deep/releases/latest). Take the file whose
+   name starts with `seven-empires-deep`. Skip the two called Source code.
+2. **Open your Claude plugins page** and delete the old copy: three dots, then Delete.
+3. **Choose Add, then Upload plugin,** and pick the new file.
+4. **Open a new chat,** paste your saved game's link and say "continue".
+
+Your saved game carries over. What changed in each version is in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Tell me what's wrong with it
 
