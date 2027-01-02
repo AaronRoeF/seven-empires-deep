@@ -5,31 +5,64 @@
 
 A solo fantasy role-playing game. It installs as a plugin in Claude, and Claude is the game master.
 
+Another player sent me these two texts.
+
+> "Im arranging armys of thousands, funding schools of magic, murdering my political dissidents,
+> have a unkown 11k year old being in my head, whilst ur making t shirts with bagel money."
+
+> "Ur playing a different game."
+
+They've built an evil empire, conquering about a dozen towns and fielding an army, while I'm
+promoting a movement to free indentured magical creatures with t-shirts and bagels and building a
+bakery chain to feed the hungry children.
+
+That's the interesting part. You have a well-developed game world with 12,000 years of history,
+prebuilt lore and gods, but how you play is up to you.
+
 <img src="docs/img/seven-empires-map.jpg" alt="One player's map of the Wheel and the coast" width="560">
 
-*One player's map from their own campaign, with green where their hero has been. They took two
-cities and renamed them: Old Tavers is now New Liberty, and Maroveth is now Freeventh.*
+*That player's map, with green where their hero has been. They took two cities and renamed them:
+Old Tavers is now New Liberty, and Maroveth is now Freeventh.*
 
-You type what your hero does, and the game master tells the story. [Install](#install) is five
-steps.
+You type what your hero does, and the game master tells the story.
+
+[Install](#install) takes one to two minutes and no coding: download one zip, upload it to Claude
+and open a chat. To [upgrade](#upgrade), upload the newest zip the same way. Your saved game carries
+over.
+
+The full write-up is [on my blog](https://aaronfulkerson.com/2027/01/01/seven-empires-deep/), with
+a [copy here](docs/seven-teasers.md).
+
+## A fight from my game
+
+My hero is Hardrek, a dwarf cleric. Here's a fight from episode 4 of my game. A green hag has the
+clapper from a cloister's waking bell, and nobody inside will wake. Hardrek rings the bell with
+Mercy, his warhammer, until she comes. She knocks him out in the second round, and his companion
+Ruzgho, an orc, brings him back. By round five Ruzgho is the one in trouble. These are from the
+game's record:
+
+> Ruzgho's mace: d20 (1) + 4 = 5 [failed]
+
+> Ruzgho, on one knee, swings wild and nearly drops his mace (natural 1, miss).
+
+The hag claws him across the throat. He drops to 0 and falls on his back, dying. Hardrek's turn.
+
+> Hardrek swings Mercy at the hag: d20 (16) + 4 = 20 [passed]
+
+> The warhammer caves in the side of the Green Hag's skull and she falls dead at the foot of the
+> bell tower. Her body sags into a heap of wet weed, grey skin and black water.
+
+> Ruzgho's death save: d20 (14) = 14 [passed]
+
+Ruzgho lived.
 
 ## Why
 
 I checked out three different solo-play RPGs on iOS. One was good. Two were not. All were very
 expensive. So I built this. And it's pretty amazing.
 
-Another player has built an evil empire, conquering about a dozen towns and fielding an army, while
-I'm promoting a movement to free indentured magical creatures with t-shirts and bagels and building
-a bakery chain to feed the hungry children. That's the interesting part. You have a well-developed
-game world with 12,000 years of history, prebuilt lore and gods, but how you play is up to you.
-
-That player sent me this text:
-
-> "Im arranging armys of thousands, funding schools of magic, murdering my political dissidents,
-> have a unkown 11k year old being in my head, whilst ur making t shirts with bagel money."
-
-The rest is [on my blog](https://aaronfulkerson.com/2027/01/01/seven-empires-deep/), with a
-[copy here](docs/seven-teasers.md).
+The three iOS games were restrictive and basically charged per turn. The game world didn't feel
+very developed as part of an expansive land, and it felt more reactive. Some of them made things up.
 
 ## The world
 
@@ -56,25 +89,6 @@ way. Everyone has a party or dies alone.
 - Your campaign is saved as you play, to a document in your own Claude account. One page, the game
   master's notes, is written in a cipher so a peek doesn't spoil the story.
 - Troubles grow while you're busy somewhere else.
-
-Here's a fight from episode 4 of my game. My hero is Hardrek, a dwarf cleric. A green hag has the
-clapper from a cloister's waking bell, and nobody inside will wake. Hardrek rings the bell with
-Mercy, his warhammer, until she comes. She knocks him out in the second round, and his companion
-Ruzgho, an orc, brings him back. By round five Ruzgho is the one in trouble. These are from the
-game's record:
-
-> Ruzgho's mace: d20 (1) + 4 = 5 [failed]
-
-The hag claws him across the throat. He falls on his back, dying. Hardrek's turn.
-
-> Hardrek swings Mercy at the hag: d20 (16) + 4 = 20 [passed]
-
-> The warhammer caves in the side of the Green Hag's skull and she falls dead at the foot of the
-> bell tower.
-
-> Ruzgho's death save: d20 (14) = 14 [passed]
-
-Ruzgho lived.
 
 ## What it costs
 
@@ -119,11 +133,14 @@ game is under Artifacts in the Claude app.
 
 ## Upgrade
 
-Download the newest zip from
-[Releases](https://github.com/AaronRoeF/seven-empires-deep/releases/latest). Take the file whose
-name starts with `seven-empires-deep` and skip the two called Source code. Upload it the same way.
-If two copies show afterward, delete the older one. Then open a new chat and continue your saved
-game, which carries over.
+To upgrade, upload the newest zip the same way you installed. Your saved game carries over.
+
+1. **Download the newest zip** from
+   [Releases](https://github.com/AaronRoeF/seven-empires-deep/releases/latest). Take the file whose
+   name starts with `seven-empires-deep` and skip the two called Source code.
+2. **Upload it** on your Claude plugins page, as in Install. If two copies show afterward, delete
+   the older one.
+3. **Open a new chat,** paste your saved game's link and say "continue".
 
 What changed in each version is in [`CHANGELOG.md`](CHANGELOG.md).
 
