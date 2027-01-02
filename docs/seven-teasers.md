@@ -12,16 +12,16 @@ They've built an evil empire, conquering about a dozen towns and fielding an arm
 
 That's the interesting part. You have a well-developed game world with 12,000 years of history, prebuilt lore and gods, but how you play is up to you.
 
-Seven Empires Deep is a solo fantasy role-playing game. It installs as a plugin in Claude, and Claude is the game master.
+Seven Empires Deep is a solo fantasy role-playing game. It installs as a plugin in Claude, and Claude is the game master. You type what your hero does, and Claude tells the story.
 
 ![Map](img/seven-empires-map.jpg)
-*Another player's map.*
+*Another player's map: eight cities around a dead capital, green where their hero has been.*
 
 My hero is Hardrek, a dwarf cleric. Here's one turn from episode 13 of my game. A dragon kept kobolds, small lizard-like creatures, to count its hoard. The dragon is dead, and Hardrek tells them they're free to stop. A script rolls the dice and saves every roll. This one is from the game's record:
 
 > Hardrek tells the counters they are free to stop (Persuasion): d20 (19, 14 → 19) + 4 = 23 [passed]
 
-The two younger ones put down their slates. Pim won't walk off, because her order was to count until relieved.
+The two younger ones put down their slates. Another counter, Pim, won't walk off, because her order was to count until relieved.
 
 > She asks Hardrek to relieve her: to say the words and take the slate.
 
@@ -29,16 +29,16 @@ The two younger ones put down their slates. Pim won't walk off, because her orde
 
 I checked out three different solo-play RPGs on iOS. One was good. Two were not. All were very expensive. So I built this. And it's pretty amazing.
 
-They were restrictive and basically charged per turn. The game world didn't feel very developed as part of an expansive land, and it felt more reactive. Some of them hallucinated.
+The three iOS games were restrictive and basically charged per turn. The game world didn't feel very developed as part of an expansive land, and it felt more reactive. Some of them made things up.
 
-Cut out the middleman and deploy this one in your Claude Pro account. The game is free, and you pay for Claude. Pro is $20 a month, or $17 a month billed yearly. There are usage limits, but it seems like you can play all day, I think.
+Cut out the middleman and run this one in your own Claude Pro account. The game is free, and you pay for Claude. Pro is $20 a month, or $17 a month billed yearly. There are usage limits, but it seems like you can play all day, I think.
 
 ## The world
 
-The country is called the Wheel: eight free cities on the rim, and roads to a dead capital at the hub. You can walk to the capital any day, and walking back is the hard part. The last of the seven empires fell three centuries ago, and its roads and debts are still there. Troubles grow while you're busy somewhere else. You start at a river ford with a sword and a few coins.
+The country is called the Wheel: eight free cities on the rim, and roads to a dead capital at the hub. You can walk to the capital any day, and walking back is the hard part. The last of the seven empires fell three centuries ago, and its roads and debts are still there. Troubles grow while you're busy somewhere else. You start at a river ford with a sword and a few coins. Your hero picks up companions along the way. Everyone has a party or dies alone.
 
 ![Tinnick](img/seven-empires-tinnick.jpg)
-*Tinnick, the gnome city of locks.*
+*Tinnick, the gnome city of locks. Another player asked Claude to draw the cities their hero explored.*
 
 The game's page has a warning:
 
@@ -51,7 +51,7 @@ The game's page has a warning:
 
 The plugin is text and scripts, and you can read all of it on GitHub. The game uses the open fifth-edition rules, trimmed for one player.
 
-It saves your campaign to a document in your own Claude account every turn. When a session ends, it gives you a link. To come back, open a new chat, paste the link and say "continue."
+It saves your campaign to a document in your own Claude account every turn. When a session ends, it gives you a link to your saved game. To come back, open a new chat, paste the link and say "continue."
 
 ## Install
 

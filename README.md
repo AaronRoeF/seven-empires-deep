@@ -33,7 +33,8 @@ hub. You can walk to the capital any day, and walking back is the hard part.
 
 Seven empires have held this ground. The last fell three centuries ago, and its roads, laws and
 debts are still there. The gods are real and act only where invited, so they recruit. You start at a
-river ford with a sword and a few coins.
+river ford with a sword and a few coins. Your hero picks up companions along the way. Everyone has
+a party or dies alone.
 
 <img src="docs/img/seven-empires-tinnick.jpg" alt="Plan of Tinnick" width="270"> <img src="docs/img/seven-empires-bregdur.jpg" alt="Plan of Bregdur" width="270">
 
