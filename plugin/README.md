@@ -20,7 +20,7 @@ A fantasy adventure you play alone, by talking. A game master tells the story an
    - Their names can change as the app changes.
    - Look for what each one does.
    - If one is off, the game will tell you.
-3. Open a new chat and type: "Brother Hugh says the hardest part is to begin. I'm ready."
+3. Open a new chat and type: "Let's play Seven Empires Deep."
 4. Answer the game master's questions, or say Start now. The game keeps your adventure in a book in your own account, so you can stop and pick it up another day. Nothing is sent to anyone unless you choose to email your notes to the game's maker.
 
 To come back another day, open a new chat, paste the link the game gave you and say "continue".

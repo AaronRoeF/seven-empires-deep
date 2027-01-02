@@ -1,57 +1,76 @@
-# Seven Empires Deep: Free, and Addictive
+# Seven Empires Deep
 
-*A solo fantasy role-playing game with Claude as the game master. Seven teasers, one warning and a five-minute install.*
-
-A text landed on my phone on New Year's Eve. The spelling is the sender's.
+Another player sent me these three texts.
 
 > "Im arranging armys of thousands, funding schools of magic, murdering my political dissident, have a unkown 11k year old being in my head, whilst ur making t shirts with bagel money."
 
-Two more followed. "Ur playing a different game." Then: "Chew on that."
+> "Ur playing a different game."
 
-We are playing the same game, in the same world and by the same rules. It's called Seven Empires Deep. It's much better and cheaper than the three iOS solo RPG games I've tested. The game is free, but you need a paid Claude plan to play it. I play on Opus at medium effort.
+> "Chew on that."
+
+They've built an evil empire, conquering about a dozen towns and fielding an army, while I'm promoting a movement to free indentured magical creatures with t-shirts and bagels and building a bakery chain to feed the hungry children.
+
+That's the interesting part. You have a well-developed game world with 12,000 years of history, prebuilt lore and gods, but how you play is up to you.
+
+Seven Empires Deep is a solo fantasy role-playing game. It installs as a plugin in Claude, and Claude is the game master.
+
+![Map](img/seven-empires-map.jpg)
+*Another player's map.*
+
+My hero is Hardrek, a dwarf cleric. Here's one turn from episode 13 of my game. A dragon kept kobolds, small lizard-like creatures, to count its hoard. The dragon is dead, and Hardrek tells them they're free to stop. A script rolls the dice and saves every roll. This one is from the game's record:
+
+> Hardrek tells the counters they are free to stop (Persuasion): d20 (19, 14 → 19) + 4 = 23 [passed]
+
+The two younger ones put down their slates. Pim won't walk off, because her order was to count until relieved.
+
+> She asks Hardrek to relieve her: to say the words and take the slate.
 
 ## Why
 
-I wanted a long fantasy campaign I could play alone, a scene at a time, that remembers everything from last time.
+I checked out three different solo-play RPGs on iOS. One was good. Two were not. All were very expensive. So I built this. And it's pretty amazing.
 
-A plain chatbot is bad at this. It forgets what happened last week, makes up the dice rolls and lets you win every argument.
+They were restrictive and basically charged per turn. The game world didn't feel very developed as part of an expansive land, and it felt more reactive. Some of them hallucinated.
 
-So I've been building a game that fixes those problems. It's a personal project.
+Cut out the middleman and deploy this one in your Claude Pro account. The game is free, and you pay for Claude. Pro is $20 a month, or $17 a month billed yearly. There are usage limits, but it seems like you can play all day, I think.
 
-## How
+## The world
 
-You type what your hero does. Claude is the game master. It tells the story, rolls the dice and keeps the record. Three things it is not allowed to make up:
+The country is called the Wheel: eight free cities on the rim, and roads to a dead capital at the hub. You can walk to the capital any day, and walking back is the hard part. The last of the seven empires fell three centuries ago, and its roads and debts are still there. Troubles grow while you're busy somewhere else. You start at a river ford with a sword and a few coins.
 
-1. **The rules.** They are the open fifth-edition rules (System Reference Document 5.2.1), trimmed for one player.
-2. **The dice.** A script rolls them and saves every roll, so the game master isn't making up the numbers.
-3. **Last week.** Your campaign lives in a document in your own Claude account. Every turn is written to it. You can stop tonight and pick it up next week on your phone.
+![Tinnick](img/seven-empires-tinnick.jpg)
+*Tinnick, the gnome city of locks.*
 
-## What: seven teasers
-
-1. **The Wheel.** Eight free cities sit around the rim of the country, rich, rival and arguing. Straight roads run in from every city to a dead capital at the hub. Getting there is easy, and getting back is dangerous.
-2. **Seven empires.** They held this ground over twelve thousand years: builders nobody met, then elves, dwarves, orcs, binder-kings, dragons and, last, clerks. The clerks fell three centuries ago, and people still live with their roads, laws and debts.
-3. **The Guests.** The gods are real and meddlesome. They can act only where someone invites them, so they recruit.
-4. **Brother Hugh.** You start at a river ford with a sword, a few coins and a lot of advice. You will meet him somewhere along the road, and you don't get to pick when.
-5. **A screen.** You see your hero's rolls. The other side of the screen stays hidden, the way it does at a real table. Bad rolls count, and the game master will tell you no.
-6. **A world that moves without you.** Troubles grow while you are busy somewhere else.
-7. **Two players, two games.** The text at the top came from another player's game, and mine looks nothing like it. Heroes run from level 1 to level 10, and two players' heroes can meet.
-
-## The warning
-
-The first line of the game's page says this:
+The game's page has a warning:
 
 > **Warning: this game is addictive.** "One more scene" is a lie you will tell yourself. Plan your evening accordingly.
 
-The game saves every turn, so you can stop whenever you like.
+![Bregdur](img/seven-empires-bregdur.jpg)
+*Bregdur, the dwarf city called the Stair.*
 
-Three more things before you install it:
+## How
 
-1. Playing uses your Claude plan's allowance, like any long chat.
-2. Each game is for one player.
-3. Scripts hold the rules and the dice, but the storyteller is an AI and can still slip. When it does, type `feedback:` and tell it.
+The plugin is text and scripts, and you can read all of it on GitHub. The game uses the open fifth-edition rules, trimmed for one player.
 
-## Install and upgrade
+It saves your campaign to a document in your own Claude account every turn. When a session ends, it gives you a link. To come back, open a new chat, paste the link and say "continue."
 
-Five steps and about five minutes, with no coding: [install](../README.md#install). A newer version is four more: [upgrade](../README.md#upgrade). Your saved game carries over.
+## Install
 
-Tell me what's wrong with it in an [issue](https://github.com/AaronRoeF/seven-empires-deep/issues).
+Install takes one to two minutes. You do it once, in a browser, and then the game plays anywhere you have Claude.
+
+A work or team account may not show Upload plugin, so use a personal one. Claude needs two settings on: running code, and making and editing docs. If one is off, the game tells you which.
+
+1. **Download the newest zip** from the [releases page](https://github.com/AaronRoeF/seven-empires-deep/releases/latest). Take the file whose name starts with `seven-empires-deep` and skip the two called Source code. Do not unzip it.
+2. **Open your Claude plugins page:** [claude.ai/customize/plugins/yours](https://claude.ai/customize/plugins/yours).
+3. **Choose Add, then Upload plugin,** and pick the zip.
+4. **Open a new chat.** Choose the Opus model and set effort to medium, which works fine. It would probably work well on low, but I haven't test played that.
+5. **Type this:** `Let's play Seven Empires Deep.`
+
+You'll know it worked when the game offers you three ways to start.
+
+## Upgrade
+
+To upgrade, just re-upload the newest zip the same way. If two copies show afterward, delete the older one. Your saved game carries over.
+
+## Feedback
+
+You can find the game at [GitHub](https://github.com/AaronRoeF/seven-empires-deep). Send feedback there too, and pull requests if you want to contribute to the game.
