@@ -1,12 +1,10 @@
 # Seven Empires Deep
 
-Another player sent me these three texts.
+Another player sent me these two texts.
 
-> "Im arranging armys of thousands, funding schools of magic, murdering my political dissident, have a unkown 11k year old being in my head, whilst ur making t shirts with bagel money."
+> "Im arranging armys of thousands, funding schools of magic, murdering my political dissidents, have a unkown 11k year old being in my head, whilst ur making t shirts with bagel money."
 
 > "Ur playing a different game."
-
-> "Chew on that."
 
 They've built an evil empire, conquering about a dozen towns and fielding an army, while I'm promoting a movement to free indentured magical creatures with t-shirts and bagels and building a bakery chain to feed the hungry children.
 
@@ -17,13 +15,21 @@ Seven Empires Deep is a solo fantasy role-playing game. It installs as a plugin 
 ![Map](img/seven-empires-map.jpg)
 *Another player's map: eight cities around a dead capital, green where their hero has been.*
 
-My hero is Hardrek, a dwarf cleric. Here's one turn from episode 13 of my game. A dragon kept kobolds, small lizard-like creatures, to count its hoard. The dragon is dead, and Hardrek tells them they're free to stop. A script rolls the dice and saves every roll. This one is from the game's record:
+My hero is Hardrek, a dwarf cleric. Here's a fight from episode 4 of my game. A green hag has the clapper from a cloister's waking bell, and nobody inside will wake. Hardrek rings the bell with Mercy, his warhammer, until she comes. She knocks him out in the second round, and his companion Ruzgho, an orc, brings him back. By round five Ruzgho is the one in trouble. A script rolls the dice and saves every roll. These are from the game's record:
 
-> Hardrek tells the counters they are free to stop (Persuasion): d20 (19, 14 → 19) + 4 = 23 [passed]
+> Ruzgho's mace: d20 (1) + 4 = 5 [failed]
 
-The two younger ones put down their slates. Another counter, Pim, won't walk off, because her order was to count until relieved.
+> Ruzgho, on one knee, swings wild and nearly drops his mace (natural 1, miss).
 
-> She asks Hardrek to relieve her: to say the words and take the slate.
+The hag claws him across the throat. He drops to 0 and falls on his back, dying. Hardrek's turn.
+
+> Hardrek swings Mercy at the hag: d20 (16) + 4 = 20 [passed]
+
+> The warhammer caves in the side of the Green Hag's skull and she falls dead at the foot of the bell tower. Her body sags into a heap of wet weed, grey skin and black water.
+
+> Ruzgho's death save: d20 (14) = 14 [passed]
+
+Ruzgho lived.
 
 ## Why
 
